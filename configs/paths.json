@@ -1,0 +1,13 @@
+{
+  "data": {
+    "brfss_2023_stroke": "data/cdc_brfss_2023_stroke.csv",
+    "brfss_2023_train": "data/cdc_brfss_2023/train.csv",
+    "brfss_2023_val": "data/cdc_brfss_2023/val.csv",
+    "brfss_2023_test": "data/cdc_brfss_2023/test.csv",
+    "brfss_2023_train_clean": "data/cdc_brfss_2023/train_clean.csv"
+  },
+  "results": {
+    "bt1_muc_hat": "results/bt1_muc_hat",
+    "bt1_muc_hat_figures": "results/bt1_muc_hat/figures"
+  }
+}

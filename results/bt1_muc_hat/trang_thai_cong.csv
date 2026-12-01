@@ -1,0 +1,7 @@
+﻿Khía cạnh,Train thô,Train sau làm sạch,Random Oversampling,SMOTE-NC
+Completeness,OK,OK,OK,OK
+Validity,OK,OK,OK,OK
+Uniqueness,CRITICAL,OK,CRITICAL,CRITICAL
+Consistency,WARNING,WARNING,CRITICAL,CRITICAL
+Timeliness,OK,OK,OK,OK
+Accuracy,Không đánh giá,Không đánh giá,Không đánh giá,Không đánh giá

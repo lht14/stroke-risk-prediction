@@ -1,0 +1,2 @@
+﻿Phiên bản,Completeness,Validity,Uniqueness,Consistency,Timeliness,Accuracy,Cổng chất lượng,Số bản ghi,Bản ghi trùng (keep=first),Bản ghi vi phạm Consistency
+Train thô,1.0,1.0,0.7671140342361583,0.973768390878987,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",247224,57575,11839

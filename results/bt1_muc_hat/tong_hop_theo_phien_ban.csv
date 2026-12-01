@@ -1,0 +1,5 @@
+﻿Phiên bản,Completeness,Validity,Uniqueness,Consistency,Timeliness,Accuracy,Cổng chất lượng,Số bản ghi,Bản ghi trùng (keep=first),Bản ghi vi phạm Consistency
+Train thô,1.0,1.0,0.7671140342361583,0.973768390878987,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",247224,57575,11839
+Train sau làm sạch,1.0,1.0,1.0,0.9892123669948617,0.75,,PASS có cảnh báo – ghi nhận và theo dõi,189623,0,3574
+Random Oversampling,1.0,1.0,0.5285304955208572,0.9515593381906158,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,169151,29649
+SMOTE-NC,1.0,1.0,0.7587311232140568,0.9317056141191948,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,86561,40831

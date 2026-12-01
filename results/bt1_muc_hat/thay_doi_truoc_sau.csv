@@ -1,0 +1,6 @@
+﻿Mốc,Phiên bản,Completeness,Validity,Uniqueness,Consistency,Timeliness
+Train thô,Train sau làm sạch,0.0,0.0,23.28859657638417,1.544397611587467,0.0
+Train thô,Random Oversampling,0.0,0.0,-23.858353871530113,-2.2209052688371256,0.0
+Train thô,SMOTE-NC,0.0,0.0,-0.8382911022101536,-4.206277675979219,0.0
+Train sau làm sạch,Random Oversampling,0.0,0.0,-47.14695044791428,-3.7653028804245925,0.0
+Train sau làm sạch,SMOTE-NC,0.0,0.0,-24.126887678594322,-5.750675287566686,0.0

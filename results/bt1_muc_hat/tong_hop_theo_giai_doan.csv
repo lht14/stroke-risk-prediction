@@ -1,0 +1,4 @@
+﻿Giai đoạn,Completeness,Validity,Uniqueness,Consistency,Timeliness,Accuracy,Cổng chất lượng
+0. Train thô,1.0,1.0,0.7671140342361583,0.973768390878987,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước"
+1. Sau khử trùng lặp (B3),1.0,1.0,1.0,0.9891540864087515,0.75,,PASS có cảnh báo – ghi nhận và theo dõi
+2. Sau xử lý mâu thuẫn (B4),1.0,1.0,1.0,0.9892123669948617,0.75,,PASS có cảnh báo – ghi nhận và theo dõi

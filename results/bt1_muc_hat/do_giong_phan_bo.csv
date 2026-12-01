@@ -1,0 +1,5 @@
+﻿Phiên bản,Lớp 0 (%),Lớp 1 (%),Trung bình hai lớp (%),3 cột thấp nhất
+Train thô,100.0,100.0,100.0,–
+Train sau làm sạch,99.81205405604037,99.99420694577444,99.9031305009074,"physical_health_days = 0.9929, mental_health_days = 0.9937, general_health = 0.9955"
+Random Oversampling,99.81205405604037,99.9930472495356,99.902550652788,"physical_health_days = 0.9929, mental_health_days = 0.9937, general_health = 0.9955"
+SMOTE-NC,99.81205405604037,99.44898696947013,99.63052051275525,"mental_health_days = 0.9790, physical_health_days = 0.9792, employment = 0.9824"

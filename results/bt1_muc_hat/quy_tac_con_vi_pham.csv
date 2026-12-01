@@ -1,0 +1,21 @@
+﻿Phiên bản,Khía cạnh,Quy tắc,Số hạt áp dụng,Số hạt vi phạm,Tỷ lệ đạt (%)
+Train thô,Uniqueness,không trùng toàn bộ 18 cột (keep=first),247224,57575,76.711
+Train thô,Consistency,Cùng đặc trưng → cùng nhãn,247224,11365,95.403
+Train thô,Consistency,R1 tiểu đường thai kỳ → nữ,1748,13,99.256
+Train thô,Consistency,R2 nghỉ hưu → tuổi ≥ 30,87025,16,99.982
+Train thô,Consistency,R3 sinh viên → tuổi < 70,4131,49,98.814
+Train thô,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,36397,397,98.909
+Train sau làm sạch,Consistency,Cùng đặc trưng → cùng nhãn,189623,3134,98.347
+Train sau làm sạch,Consistency,R2 nghỉ hưu → tuổi ≥ 30,61368,3,99.995
+Train sau làm sạch,Consistency,R3 sinh viên → tuổi < 70,3660,49,98.661
+Train sau làm sạch,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,22387,388,98.267
+Random Oversampling,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,169151,52.853
+Random Oversampling,Consistency,Cùng đặc trưng → cùng nhãn,358774,28954,91.93
+Random Oversampling,Consistency,R2 nghỉ hưu → tuổi ≥ 30,153008,3,99.998
+Random Oversampling,Consistency,R3 sinh viên → tuổi < 70,4153,97,97.664
+Random Oversampling,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,29583,595,97.989
+SMOTE-NC,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,86561,75.873
+SMOTE-NC,Consistency,Cùng đặc trưng → cùng nhãn,358774,40384,88.744
+SMOTE-NC,Consistency,R2 nghỉ hưu → tuổi ≥ 30,167810,3,99.998
+SMOTE-NC,Consistency,R3 sinh viên → tuổi < 70,3734,49,98.688
+SMOTE-NC,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,27393,395,98.558

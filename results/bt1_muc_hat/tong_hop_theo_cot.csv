@@ -1,0 +1,19 @@
+﻿Cột,Completeness,Validity,Số ô rỗng,Số ô sai miền
+age,1.0,1.0,0,0
+sex,1.0,1.0,0,0
+employment,1.0,1.0,0,0
+bmi_category,1.0,1.0,0,0
+smoking_status,1.0,1.0,0,0
+heavy_drinking,1.0,1.0,0,0
+physical_activity,1.0,1.0,0,0
+high_bp,1.0,1.0,0,0
+high_cholesterol,1.0,1.0,0,0
+diabetes,1.0,1.0,0,0
+heart_attack,1.0,1.0,0,0
+heart_disease,1.0,1.0,0,0
+asthma,1.0,1.0,0,0
+kidney_disease,1.0,1.0,0,0
+general_health,1.0,1.0,0,0
+physical_health_days,1.0,1.0,0,0
+mental_health_days,1.0,1.0,0,0
+stroke,1.0,1.0,0,0
