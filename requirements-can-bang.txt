@@ -1,0 +1,6 @@
+ctgan==0.13.0
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==2.3.3
+scikit-learn==1.9.1

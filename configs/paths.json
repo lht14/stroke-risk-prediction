@@ -8,6 +8,8 @@
   },
   "results": {
     "bt1_muc_hat": "results/bt1_muc_hat",
-    "bt1_muc_hat_figures": "results/bt1_muc_hat/figures"
+    "bt1_muc_hat_figures": "results/bt1_muc_hat/figures",
+    "eda_figures": "results/eda/figures",
+    "mo_hinh_can_bang": "results/mo_hinh_can_bang"
   }
 }
