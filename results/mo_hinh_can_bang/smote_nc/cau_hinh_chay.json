@@ -1,0 +1,19 @@
+{
+  "cau_hinh": {
+    "ky_thuat": "smote_nc",
+    "sample": null,
+    "seed": 42,
+    "ty_le": 1.0,
+    "cv": 5,
+    "cv_do_tham_so": 3,
+    "ctgan_epochs": null
+  },
+  "moi_truong": {
+    "python": "3.13.15",
+    "pandas": "2.3.3",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "cpu": 12
+  }
+}
