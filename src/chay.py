@@ -1,120 +1,137 @@
-"""Chạy MỘT kỹ thuật cân bằng với đủ 5 mô hình (mỗi thành viên một kỹ thuật).
+"""GIAI ĐOẠN 2: chạy MỘT kỹ thuật cân bằng với một nhóm mô hình, đọc dữ liệu đã cân bằng từ giai đoạn 1.
 
-Chạy từ thư mục gốc repo:
-    python src/chay.py --ky-thuat smote_nc
-    python src/chay.py --ky-thuat smote_nc --sample 4000 --out-dir thu_nghiem   # thử nhanh
+Chạy từ thư mục gốc repo (đúng tag v2-freeze):
+    python src/chay.py --technique smote_nc --feature-set raw --balanced-dir data/balanced
+    python src/chay.py --technique smote_nc --feature-set enriched
+    python src/chay.py --technique rose_tomek --paper-models            # nhóm mô hình theo bài báo (enriched)
+    python src/chay.py --technique no_balancing --feature-set raw        # chỉ cần data/balanced/folds.csv
+    python src/chay.py --technique smote_nc --balanced-dir data/balanced_smoke --out-dir results/smoke_test
 
-Kỹ thuật: khong_can_bang, cost_sensitive, rose_tomek, kmeans_smote, ctgan, smote_nc.
-Bị ngắt thì chạy lại đúng lệnh cũ: mô hình và tập lấy mẫu đã xong được dùng lại.
+Kỹ thuật: no_balancing, cost_sensitive, rose_tomek, rose_tomek_oversample, kmeans_smote, ctgan, smote_nc, gan,
+focal_loss, ctgan_smotenc_focal (bí danh cũ: --ky-thuat, khong_can_bang).
+Bị ngắt thì chạy lại đúng lệnh cũ: mô hình và tập đã mã hóa xong được dùng lại.
 
-Quy trình cho mỗi kỹ thuật:
-    1. Dò tham số từng mô hình bằng 3-fold trên train (lấy mẫu lại trong từng fold), theo PR-AUC.
-    2. 5-fold CV trên train với tham số tốt nhất; xác suất out-of-fold dùng cho Stacking.
-    3. Huấn luyện trên toàn bộ train; chọn ngưỡng (F2) trên val; báo cáo val và test.
+Quy trình cho mỗi (kỹ thuật, bộ đặc trưng):
+    0. Kiểm tra hash train_clean.csv, folds.csv và sha256 từng file của kỹ thuật với manifest.
+    1. Dò tham số từng mô hình bằng 3-fold (folds.csv, tune_fold), theo PR-AUC. Phần huấn luyện lấy từ file
+       đã cân bằng; fold kiểm định luôn lấy từ train_clean.csv gốc.
+    2. 5-fold CV (cv_fold) với tham số tốt nhất; xác suất out-of-fold dùng cho Stacking.
+    3. Huấn luyện trên toàn bộ train (file full); chọn ngưỡng (F2) trên val; báo cáo val và test.
 """
 import argparse
-import json
-import os
-import platform
 import shutil
 import sys
 import time
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
-import sklearn
-from sklearn.model_selection import StratifiedKFold
 
-from can_bang import can_bang
-from cau_hinh import (CTGAN_EPOCHS, CV_FOLDS, KY_THUAT, MO_HINH, MO_HINH_CON, NA, OUT_DIR, RATIO, SEED, TUNE_FOLDS)
+from cau_hinh import (BALANCED_DIR, BI_DANH, CO_TOMEK, COST_SENSITIVE, CV_FOLDS, FEATURES, FOCAL, KY_THUAT,
+                      MO_HINH, MO_HINH_BAI_BAO, MO_HINH_CHUNG, MO_HINH_CON, NA, OUT_DIR_V2, RATIO, SEED,
+                      SINH_MAU, TARGET, TUNE_FOLDS)
 from danh_gia import do_tai_nguong, do_xep_hang, nguong_toi_uu
-from dac_trung import ma_hoa, nap_du_lieu, tao_bo_ma_hoa
+from dac_trung import ma_hoa, nap_du_lieu, nap_train, tao_bo_ma_hoa
+from kho_can_bang import Kho, LoiKho, vi_tri_huan_luyen
 from mo_hinh import do_meta, do_tham_so, huan_luyen, tao_meta, xac_suat
+from tien_ich import (doc_json, ghi_json, ghi_npz, git_commit, phien_ban_thu_vien, sha256_file, thiet_bi)
 
 
-def ghi_json(path, obj):
-    tam = path.with_suffix(".tmp")  # ghi tạm rồi đổi tên để không có file dở dang khi bị ngắt
-    tam.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
-    os.replace(tam, path)
-
-
-def doc_json(path):
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def ghi_npz(path, **arrays):
-    tam = path.with_name(path.stem + ".tmp.npz")
-    np.savez_compressed(tam, **arrays)
-    os.replace(tam, path)
+def che_do_cua(ky_thuat):
+    return "cost" if ky_thuat in COST_SENSITIVE else "focal" if ky_thuat in FOCAL else None
 
 
 class ThiNghiem:
-    def __init__(self, ky_thuat, sample, out_dir, n_jobs, epochs):
-        self.kt, self.n_jobs, self.epochs = ky_thuat, n_jobs, epochs
-        self.cost = ky_thuat == "cost_sensitive"
-        self.dir, self.cache = out_dir / ky_thuat, out_dir / ky_thuat / "_tam"
+    def __init__(self, ky_thuat, feature_set, nhom, kho, out_dir, n_jobs, inline=False):
+        self.kt, self.fs, self.nhom, self.kho, self.n_jobs, self.inline = ky_thuat, feature_set, nhom, kho, n_jobs, inline
+        self.che_do = che_do_cua(ky_thuat)
+        self.dir = out_dir / ("paper_models" if nhom == "bai_bao" else feature_set) / ky_thuat
+        self.cache = self.dir / "_cache"
         self.cache.mkdir(parents=True, exist_ok=True)
-        self.kiem_tra_cau_hinh(sample)
-        self.data = nap_du_lieu(sample)
-        self.Xtr, self.ytr = self.data["train"]
-        self.fold_do = self.chia(TUNE_FOLDS, SEED + 1)
-        self.fold_cv = self.chia(CV_FOLDS, SEED)
-        self.fold_id = np.zeros(len(self.ytr), dtype=int)
-        for k, (_, va) in enumerate(self.fold_cv):
-            self.fold_id[va] = k
+        self.mf_kt = kho.kiem_tra_ky_thuat(ky_thuat) if ky_thuat in SINH_MAU else None
+        self.kiem_tra_cau_hinh()
+        X_all, y_all = nap_train()
+        self.rid = kho.folds["row_id"].to_numpy()
+        self.Xtr, self.ytr = X_all.iloc[self.rid].reset_index(drop=True), y_all[self.rid]
+        du_lieu = nap_du_lieu()
+        self.data = {t: du_lieu[t] for t in ("val", "test")}
+        self.fold_id = kho.folds["cv_fold"].to_numpy()
+        self.tune_id = kho.folds["tune_fold"].to_numpy()
 
-    def kiem_tra_cau_hinh(self, sample):
+    def kiem_tra_cau_hinh(self):
         """Không cho trộn kết quả của hai cấu hình khác nhau trong cùng thư mục."""
-        import imblearn
-        ch = {"ky_thuat": self.kt, "sample": sample, "seed": SEED, "ty_le": RATIO, "cv": CV_FOLDS,
-              "cv_do_tham_so": TUNE_FOLDS, "ctgan_epochs": self.epochs if self.kt == "ctgan" else None}
-        path = self.dir / "cau_hinh_chay.json"
-        if path.exists() and doc_json(path)["cau_hinh"] != ch:
-            sys.exit(f"{path} thuộc cấu hình khác. Dùng --out-dir khác hoặc xóa thư mục {self.dir} rồi chạy lại.")
-        ghi_json(path, {"cau_hinh": ch, "moi_truong": {
-            "python": platform.python_version(), "pandas": pd.__version__, "numpy": np.__version__,
-            "sklearn": sklearn.__version__, "imblearn": imblearn.__version__, "cpu": os.cpu_count()}})
+        commit, ban = git_commit()
+        path_mf = self.kho.goc / self.kt / "manifest.json"
+        ch = {"technique": self.kt, "feature_set": self.fs, "model_group": self.nhom, "sample": self.kho.sample,
+              "seed": SEED, "ratio": RATIO, "cv": CV_FOLDS, "tune_folds": TUNE_FOLDS,
+              "folds_sha256": self.kho.manifest["folds_sha256"],
+              "train_clean_sha256": self.kho.manifest["train_clean_sha256"],
+              "balanced_manifest": str(path_mf) if self.mf_kt else None,
+              "balanced_manifest_sha256": sha256_file(path_mf) if self.mf_kt else None,
+              "inline": self.inline, "git_commit": commit}
+        path = self.dir / "run_config.json"
+        if path.exists():
+            cu = doc_json(path)["config"]
+            khac = {k: (cu.get(k), v) for k, v in ch.items() if k != "balanced_manifest" and cu.get(k) != v}
+            if khac:
+                sys.exit(f"{path} thuộc cấu hình khác: {khac}. Dùng --out-dir khác hoặc xóa {self.dir} rồi chạy lại.")
+        ghi_json(path, {"config": ch, "git_dirty": ban, "device": thiet_bi(), "libraries": phien_ban_thu_vien()})
 
-    def chia(self, k, seed):
-        return list(StratifiedKFold(k, shuffle=True, random_state=seed).split(self.Xtr, self.ytr))
-
-    def tap(self, ten, idx):
-        """(X, y) huấn luyện đã mã hóa + cân bằng cho các dòng `idx`, và bộ mã hóa; lưu tạm để chạy tiếp."""
-        X, y = self.Xtr.iloc[idx].reset_index(drop=True), self.ytr[idx]
-        bo = tao_bo_ma_hoa().fit(X)  # chỉ fit trên phần huấn luyện gốc
-        path = self.cache / f"{ten}.npz"
+    def tap(self, phan):
+        """(X, y) huấn luyện đã mã hóa cho `phan` (tune_k / cv_k / full), và bộ mã hóa; lưu tạm để chạy tiếp."""
+        vt = vi_tri_huan_luyen(self.kho.folds, phan)
+        X_goc, y_goc = self.Xtr.iloc[vt].reset_index(drop=True), self.ytr[vt]
+        bo = tao_bo_ma_hoa(self.fs).fit(X_goc)  # chỉ fit trên phần huấn luyện gốc (chưa lấy mẫu lại)
+        path = self.cache / f"{phan}.npz"
         if path.exists():
             z = np.load(path)
             return z["X"], z["y"], bo
-        t0 = time.time()
-        Xr, yr = can_bang(self.kt, X, y, bo, self.epochs)
-        print(f"   [{ten}] {len(y):,} → {len(yr):,} dòng, lớp 1 = {yr.mean():.1%}, {time.time() - t0:.0f}s", flush=True)
+        if self.kt not in SINH_MAU:
+            Xr, yr = ma_hoa(bo, X_goc), y_goc
+        else:
+            if self.inline:  # chỉ để kiểm thử: sinh trực tiếp như v1, cùng tham số với manifest
+                from can_bang import can_bang_tho, chon_cot_giu
+                tc = _tuy_chon_tu_manifest(self.mf_kt)
+                df = chon_cot_giu(can_bang_tho(self.kt, X_goc, y_goc, self.rid[vt], tc), self.kt, self.fs)
+            else:
+                df = self.kho.doc(self.kt, phan, self.fs)
+            Xr, yr = ma_hoa(bo, df[FEATURES]), df[TARGET].to_numpy(dtype=int)
+        Xr, yr = np.ascontiguousarray(Xr, dtype=np.float32), np.asarray(yr, dtype=int)
+        print(f"   [{phan}] {len(y_goc):,} → {len(yr):,} dòng, lớp 1 = {yr.mean():.1%}, {Xr.shape[1]} cột", flush=True)
         ghi_npz(path, X=Xr, y=yr)
         return Xr, yr, bo
 
-    def folds_do(self):
-        for k, (tr, va) in enumerate(self.fold_do):
-            X, y, bo = self.tap(f"do_{k}", tr)
-            yield X, y, ma_hoa(bo, self.Xtr.iloc[va]), self.ytr[va]
+    def kiem_dinh(self, bo, mask):
+        return ma_hoa(bo, self.Xtr[mask]), self.ytr[mask]
 
-    def chay_mo_hinh_con(self, ten):
+    def folds_do(self):
+        for k in range(TUNE_FOLDS):
+            X, y, bo = self.tap(f"tune_{k}")
+            Xv, yv = self.kiem_dinh(bo, self.tune_id == k)
+            yield X, y, Xv, yv
+
+    def ghi_na(self, ten):
+        ghi_json(self.dir / f"{ten}.json", {"ky_thuat": self.kt, "mo_hinh": ten, "feature_set": self.fs,
+                                            "model_group": self.nhom, "na": True})
+        print(f"   {MO_HINH[ten]}: N/A với {self.kt}")
+
+    def chay_mo_hinh(self, ten):
         if (self.dir / f"{ten}.json").exists():
             print(f"   {MO_HINH[ten]}: đã có kết quả, bỏ qua")
             return
         t0 = time.time()
-        path_ts = self.dir / f"{ten}_tham_so.json"
+        path_ts = self.dir / f"{ten}_params.json"
         if not path_ts.exists():
-            tot, bang = do_tham_so(ten, self.cost, self.folds_do, self.n_jobs)
+            tot, bang = do_tham_so(ten, self.che_do, self.folds_do, self.n_jobs)
             ghi_json(path_ts, {"tot_nhat": tot, "bang_do": bang})
         ts = doc_json(path_ts)["tot_nhat"]
         print(f"   {MO_HINH[ten]}: tham số tốt nhất {ts}", flush=True)
         oof = np.zeros(len(self.ytr))
-        for k, (tr, va) in enumerate(self.fold_cv):
-            X, y, bo = self.tap(f"cv_{k}", tr)
-            oof[va] = xac_suat(huan_luyen(ten, ts, self.cost, X, y, self.n_jobs), ma_hoa(bo, self.Xtr.iloc[va]))
-        X, y, bo = self.tap("toan_bo", np.arange(len(self.ytr)))
-        model = huan_luyen(ten, ts, self.cost, X, y, self.n_jobs)
+        for k in range(CV_FOLDS):
+            X, y, bo = self.tap(f"cv_{k}")
+            Xv, _ = self.kiem_dinh(bo, self.fold_id == k)
+            oof[self.fold_id == k] = xac_suat(huan_luyen(ten, ts, self.che_do, X, y, self.n_jobs), Xv)
+        X, y, bo = self.tap("full")
+        model = huan_luyen(ten, ts, self.che_do, X, y, self.n_jobs)
         p = {t: xac_suat(model, ma_hoa(bo, self.data[t][0])) for t in ("val", "test")}
         self.luu(ten, ts, oof, p, time.time() - t0)
 
@@ -125,10 +142,10 @@ class ThiNghiem:
         t0 = time.time()
         z = {m: np.load(self.dir / f"{m}.npz") for m in MO_HINH_CON}
         P = {t: np.column_stack([z[m][t] for m in MO_HINH_CON]) for t in ("oof", "val", "test")}
-        C, bang, oof = do_meta(P["oof"], self.ytr, self.fold_id, self.cost)
-        meta = tao_meta(C, self.cost).fit(P["oof"], self.ytr)
+        C, bang, oof = do_meta(P["oof"], self.ytr, self.fold_id, self.che_do)
+        meta = tao_meta(C, self.che_do).fit(P["oof"], self.ytr)
         ts = {"C": C, "he_so": dict(zip(MO_HINH_CON, meta.coef_[0].tolist()))}
-        ghi_json(self.dir / "stacking_tham_so.json", {"tot_nhat": ts, "bang_do": bang})
+        ghi_json(self.dir / "stacking_params.json", {"tot_nhat": ts, "bang_do": bang})
         self.luu("stacking", ts, oof, {t: xac_suat(meta, P[t]) for t in ("val", "test")}, time.time() - t0)
 
     def luu(self, ten, ts, oof, p, giay):
@@ -140,32 +157,95 @@ class ThiNghiem:
                   "nguong_val": do_tai_nguong(y, p[t], ng)} for t, y in [("val", yv), ("test", yt)]}
         ghi_npz(self.dir / f"{ten}.npz", oof=oof, val=p["val"], test=p["test"])
         ghi_json(self.dir / f"{ten}.json", {
-            "ky_thuat": self.kt, "mo_hinh": ten, "na": (self.kt, ten) in NA, "tham_so": ts, "thoi_gian_s": giay,
+            "ky_thuat": self.kt, "mo_hinh": ten, "feature_set": self.fs, "model_group": self.nhom,
+            "che_do": self.che_do, "na": (self.kt, ten) in NA, "tham_so": ts, "thoi_gian_s": giay,
             "cv": cv, "val": kq["val"], "test": kq["test"]})
         print(f"   ✔ {MO_HINH[ten]}: PR-AUC CV={np.mean([c['PR_AUC'] for c in cv]):.4f} "
               f"val={kq['val']['PR_AUC']:.4f} test={kq['test']['PR_AUC']:.4f} ({giay / 60:.1f} phút)", flush=True)
 
 
+def _tuy_chon_tu_manifest(mf):
+    """Tham số sinh mẫu ghi trong manifest → tuy_chon của can_bang_tho (để chế độ inline sinh giống hệt)."""
+    from can_bang import TUY_CHON_MAC_DINH
+    ps = mf["params"]
+    tc = dict(TUY_CHON_MAC_DINH)
+    if "ctgan_epochs" in ps:
+        tc["ctgan_epochs"] = ps["ctgan_epochs"]
+    if "gan" in ps:
+        tc.update(gan=ps["gan"], gan_mult=ps["gan_mult"])
+    if "N_he_so" in ps:
+        tc.update(rose_n_he_so=ps["N_he_so"], rose_p=ps["p"], rose_hmult=ps["hmult"])
+    return tc
+
+
+def danh_sach_mo_hinh(kt, nhom, chon):
+    if nhom == "bai_bao":
+        ds = MO_HINH_BAI_BAO[kt]
+    else:
+        ds = list(MO_HINH_CHUNG) + (["mlp"] if chon and "mlp" in chon else [])  # MLP tùy chọn trong ma trận
+    if chon:
+        la = set(chon) - set(ds)
+        if la:
+            raise SystemExit(f"--models {sorted(la)} không thuộc nhóm này; được chọn: {ds}")
+        ds = [m for m in ds if m in chon]
+    return ds
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser(description="Chạy một kỹ thuật cân bằng với 5 mô hình.")
-    ap.add_argument("--ky-thuat", required=True, choices=list(KY_THUAT))
+    ap = argparse.ArgumentParser(description="Giai đoạn 2: chạy một kỹ thuật cân bằng với một nhóm mô hình.")
+    ap.add_argument("--technique", "--ky-thuat", dest="technique", required=True,
+                    choices=list(KY_THUAT) + list(BI_DANH))
+    ap.add_argument("--feature-set", choices=["raw", "enriched"], default="enriched")
+    ap.add_argument("--balanced-dir", type=Path, default=BALANCED_DIR)
+    ap.add_argument("--paper-models", action="store_true", help="chạy nhóm mô hình theo bài báo (chỉ enriched)")
+    ap.add_argument("--models", nargs="+", default=None, help="chỉ chạy các mô hình này (mặc định: cả nhóm)")
     ap.add_argument("--n-jobs", type=int, default=-1, help="số luồng CPU, -1 = tất cả")
-    ap.add_argument("--sample", type=int, default=None, help="chỉ dùng N dòng train để chạy thử")
-    ap.add_argument("--ctgan-epochs", type=int, default=CTGAN_EPOCHS)
-    ap.add_argument("--out-dir", type=Path, default=OUT_DIR)
+    ap.add_argument("--out-dir", type=Path, default=OUT_DIR_V2)
+    ap.add_argument("--inline", action="store_true", help=argparse.SUPPRESS)  # kiểm thử: sinh mẫu trực tiếp
+    ap.add_argument("--keep-cache", action="store_true", help=argparse.SUPPRESS)
     a = ap.parse_args()
-    if a.sample and a.out_dir.resolve() == OUT_DIR.resolve():
-        ap.error("chạy thử với --sample phải kèm --out-dir khác thư mục kết quả chính")
+    kt = BI_DANH.get(a.technique, a.technique)
+    nhom = "bai_bao" if a.paper_models else "chung"
+    if nhom == "bai_bao":
+        if a.feature_set != "enriched":
+            ap.error("--paper-models chỉ dùng bộ enriched")
+        if kt not in MO_HINH_BAI_BAO:
+            ap.error(f"{kt} không có nhóm mô hình theo bài báo")
+    try:
+        kho = Kho(a.balanced_dir)
+    except LoiKho as e:
+        sys.exit(f"❌ {e}")
+    if kho.sample and a.out_dir.resolve() == OUT_DIR_V2.resolve():
+        ap.error(f"{a.balanced_dir} là dữ liệu chạy thử (sample={kho.sample}); phải kèm --out-dir khác results/balancing_v2")
+    ds = danh_sach_mo_hinh(kt, nhom, a.models)
     t0 = time.time()
-    print(f"=== {KY_THUAT[a.ky_thuat]} ===", flush=True)
-    tn = ThiNghiem(a.ky_thuat, a.sample, a.out_dir, a.n_jobs, a.ctgan_epochs)
-    for ten in MO_HINH_CON:
-        tn.chay_mo_hinh_con(ten)
-    tn.chay_stacking()
-    shutil.rmtree(tn.cache)  # chỉ xóa các tập lấy mẫu tạm khi đã xong cả 5 mô hình
-    print(f"✅ Xong {KY_THUAT[a.ky_thuat]} sau {(time.time() - t0) / 60:.1f} phút. Kết quả: {tn.dir}")
+    print(f"=== {KY_THUAT[kt]} | {a.feature_set} | nhóm {nhom} | {ds} ===", flush=True)
+    try:
+        tn = ThiNghiem(kt, a.feature_set, nhom, kho, a.out_dir, a.n_jobs, a.inline)
+    except LoiKho as e:
+        sys.exit(f"❌ {e}")
+    if kt in CO_TOMEK:
+        print(f"   Tomek: dùng cột keep_{a.feature_set}")
+    can_stacking = "stacking" in ds
+    con = [m for m in ds if m != "stacking"]
+    if can_stacking:  # mô hình con của Stacking phải có kết quả, kể cả khi bảng ghi N/A (KNN của cost-sensitive)
+        con = list(dict.fromkeys(con + MO_HINH_CON))
+    for ten in con:
+        can_cho_stacking = can_stacking and ten in MO_HINH_CON and (kt, "stacking") not in NA
+        if (kt, ten) in NA and not can_cho_stacking:
+            tn.ghi_na(ten)
+        else:
+            tn.chay_mo_hinh(ten)
+    if can_stacking:
+        if (kt, "stacking") in NA:
+            tn.ghi_na("stacking")
+        else:
+            tn.chay_stacking()
+    if not a.keep_cache:
+        shutil.rmtree(tn.cache)  # chỉ xóa các tập tạm khi đã xong cả nhóm
+    print(f"✅ Xong {KY_THUAT[kt]} sau {(time.time() - t0) / 60:.1f} phút. Kết quả: {tn.dir}")
 
 
 if __name__ == "__main__":
