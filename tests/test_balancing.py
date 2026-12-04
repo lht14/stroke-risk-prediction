@@ -254,3 +254,41 @@ def test_inline_va_file_cho_cung_ket_qua(tmp_path):
         ja = json.loads((tmp_path / "file" / "raw" / "smote_nc" / f"{m}.json").read_text(encoding="utf-8"))
         jb = json.loads((tmp_path / "inline" / "raw" / "smote_nc" / f"{m}.json").read_text(encoding="utf-8"))
         assert ja["test"] == jb["test"] and ja["tham_so"] == jb["tham_so"]
+
+
+@pytest.mark.slow
+def test_paper_mlp_dung_lai_ket_qua_ma_tran(tmp_path):
+    """focal_loss: paper_models MLP dùng lại MLP của ma trận (enriched) khi khớp; lệch cấu hình thì huấn luyện lại."""
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONWARNINGS": "ignore"}
+    bal, out = tmp_path / "balanced", tmp_path / "out"
+
+    def chay(*args):
+        r = subprocess.run([sys.executable, *args], cwd=ROOT, env=env, capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-2000:]
+        return r.stdout
+    chay("src/export_balanced.py", "--validate-only", "--sample", "2000", "--out-dir", str(bal))
+    chay("src/chay.py", "--technique", "focal_loss", "--feature-set", "enriched", "--balanced-dir", str(bal),
+         "--out-dir", str(out))
+    paper = ["src/chay.py", "--technique", "focal_loss", "--paper-models", "--models", "mlp", "--balanced-dir",
+             str(bal), "--out-dir", str(out)]
+    log = chay(*paper)
+    nguon, dich = out / "enriched" / "focal_loss", out / "paper_models" / "focal_loss"
+    assert "dùng lại" in log
+    rc = json.loads((dich / "run_config.json").read_text(encoding="utf-8"))
+    assert rc["reused_from"]["mlp"]["mlp.npz_sha256"] == sha256_file(nguon / "mlp.npz")
+    assert sha256_file(dich / "mlp.npz") == sha256_file(nguon / "mlp.npz")
+    kq = json.loads((dich / "mlp.json").read_text(encoding="utf-8"))
+    assert kq["model_group"] == "bai_bao" and "reused_from" in kq
+
+    # lệch cấu hình (giả lập nguồn chạy với commit khác) → huấn luyện bình thường, không ghi reused_from
+    import shutil
+    shutil.rmtree(dich)
+    path = nguon / "run_config.json"
+    rc = json.loads(path.read_text(encoding="utf-8"))
+    rc["config"]["git_commit"] = "khac"
+    path.write_text(json.dumps(rc), encoding="utf-8")
+    log = chay(*paper)
+    assert "không dùng lại được" in log and "git_commit" in log
+    rc = json.loads((dich / "run_config.json").read_text(encoding="utf-8"))
+    assert "reused_from" not in rc
+    assert "reused_from" not in json.loads((dich / "mlp.json").read_text(encoding="utf-8"))

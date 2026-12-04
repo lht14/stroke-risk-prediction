@@ -32,7 +32,7 @@ from cau_hinh import (BALANCED_DIR, BI_DANH, CHI_BAI_BAO, CO_TOMEK, COST_SENSITI
 from danh_gia import do_tai_nguong, do_xep_hang, nguong_toi_uu
 from dac_trung import ma_hoa, nap_du_lieu, nap_train, tao_bo_ma_hoa
 from kho_can_bang import Kho, LoiKho, vi_tri_huan_luyen
-from mo_hinh import do_meta, do_tham_so, huan_luyen, tao_meta, xac_suat
+from mo_hinh import danh_sach_cau_hinh, do_meta, do_tham_so, huan_luyen, tao_meta, xac_suat
 from tien_ich import (doc_json, ghi_json, ghi_npz, git_commit, phien_ban_thu_vien, sha256_file, thiet_bi)
 
 
@@ -74,7 +74,44 @@ class ThiNghiem:
             khac = {k: (cu.get(k), v) for k, v in ch.items() if k != "balanced_manifest" and cu.get(k) != v}
             if khac:
                 sys.exit(f"{path} thuộc cấu hình khác: {khac}. Dùng --out-dir khác hoặc xóa {self.dir} rồi chạy lại.")
-        ghi_json(path, {"config": ch, "git_dirty": ban, "device": thiet_bi(), "libraries": phien_ban_thu_vien()})
+        cu_dung_lai = doc_json(path).get("reused_from", {}) if path.exists() else {}
+        rc = {"config": ch, "git_dirty": ban, "device": thiet_bi(), "libraries": phien_ban_thu_vien()}
+        if cu_dung_lai:
+            rc["reused_from"] = cu_dung_lai
+        ghi_json(path, rc)
+        self.ch = ch
+
+    def thu_dung_lai(self, ten):
+        """paper_models MLP của focal_loss / ctgan_smotenc_focal = MLP của ma trận (enriched): cùng dữ liệu, cùng
+        cấu hình bài 1. Dùng lại nếu cấu hình chạy, hash dữ liệu và tham số khớp; không thì trả về lý do (huấn luyện)."""
+        if not (self.nhom == "bai_bao" and ten == "mlp" and self.kt in FOCAL and self.kt in MLP_MA_TRAN):
+            return "không thuộc trường hợp dùng lại"
+        nguon = self.dir.parent.parent / "enriched" / self.kt
+        file = [nguon / f for f in ("run_config.json", "mlp.json", "mlp.npz", "mlp_params.json")]
+        if not all(f.exists() for f in file):
+            return f"chưa có kết quả MLP của ma trận ở {nguon} (chạy --feature-set enriched trước)"
+        cu = doc_json(file[0])["config"]
+        bo_qua = ("model_group", "balanced_manifest")
+        khac = [k for k, v in self.ch.items() if k not in bo_qua and cu.get(k) != v]
+        if khac:
+            return f"cấu hình / hash dữ liệu khác: {khac}"
+        kq = doc_json(file[1])
+        if kq.get("che_do") != self.che_do or kq.get("na"):
+            return "chế độ hàm mất mát khác"
+        cau_hinh_nay = danh_sach_cau_hinh("mlp", self.che_do)
+        ts_nguon = {k: v for k, v in doc_json(file[3])["tot_nhat"].items() if k != "n_epochs"}
+        if len(cau_hinh_nay) != 1 or cau_hinh_nay[0] != ts_nguon:
+            return "tham số MLP khác"
+        shutil.copyfile(file[2], self.dir / "mlp.npz")
+        shutil.copyfile(file[3], self.dir / "mlp_params.json")
+        h = {"dir": str(nguon), "mlp.npz_sha256": sha256_file(file[2]), "mlp_params.json_sha256": sha256_file(file[3])}
+        ghi_json(self.dir / "mlp.json", {**kq, "model_group": self.nhom, "reused_from": h})
+        path = self.dir / "run_config.json"
+        rc = doc_json(path)
+        rc.setdefault("reused_from", {})["mlp"] = h
+        ghi_json(path, rc)
+        print(f"   MLP: dùng lại kết quả của ma trận ({nguon}), không huấn luyện lại", flush=True)
+        return None
 
     def tap(self, phan):
         """(X, y) huấn luyện đã mã hóa cho `phan` (tune_k / cv_k / full), và bộ mã hóa; lưu tạm để chạy tiếp."""
@@ -118,6 +155,11 @@ class ThiNghiem:
         if (self.dir / f"{ten}.json").exists():
             print(f"   {MO_HINH[ten]}: đã có kết quả, bỏ qua")
             return
+        ly_do = self.thu_dung_lai(ten)
+        if ly_do is None:
+            return
+        if ten == "mlp" and self.nhom == "bai_bao" and self.kt in FOCAL:
+            print(f"   MLP: không dùng lại được ({ly_do}), huấn luyện bình thường", flush=True)
         t0 = time.time()
         path_ts = self.dir / f"{ten}_params.json"
         if not path_ts.exists():

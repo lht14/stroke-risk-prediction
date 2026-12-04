@@ -92,6 +92,11 @@ dùng **cùng kiến trúc MLP của bài 1** (64 ReLU, Dropout 0,2, Adam 0,001,
 khác biệt giữa các trường hợp chỉ đến từ hàm mất mát và dữ liệu. Năm mô hình chung còn lại là N/A với hai kỹ thuật
 focal.
 
+Với `focal_loss` và `ctgan_smotenc_focal`, MLP của nhóm mô hình theo bài báo (enriched) chính là MLP của ma trận
+(enriched): cùng dữ liệu, cùng cấu hình bài 1. Vì vậy `--paper-models` dùng lại kết quả đó nếu cấu hình chạy, hash
+dữ liệu và tham số khớp, và ghi `reused_from` (kèm sha256) vào `run_config.json` và `mlp.json`; nếu không khớp thì
+huấn luyện bình thường.
+
 ### 3.5 Câu hỏi còn mở
 
 Không còn. Kiến trúc GAN vẫn là GIẢ ĐỊNH, đã được nhóm xác nhận (không có notebook gốc).
