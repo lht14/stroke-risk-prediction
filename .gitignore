@@ -1,0 +1,7 @@
+# dữ liệu đã cân bằng (giai đoạn 1): chia qua Drive, không commit
+data/balanced/
+data/balanced_smoke/
+# kết quả chạy thử
+results/smoke_test/
+__pycache__/
+.pytest_cache/
