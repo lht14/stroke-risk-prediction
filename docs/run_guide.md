@@ -1,15 +1,19 @@
 # Hướng dẫn chạy mô hình, dành cho thành viên nhóm 9
 
-Dữ liệu đã cân bằng được Thắng xuất **một lần** (giai đoạn 1, trên Colab GPU) rồi chia qua Drive. Mỗi bạn chỉ
-chạy mô hình trên các file đó (giai đoạn 2), nên kết quả giữa các máy dùng đúng cùng dữ liệu, cùng fold và cùng
-code.
+Dữ liệu đã cân bằng được Thắng xuất **một lần** (giai đoạn 1, trên Colab GPU) từ `train_clean.csv`, rồi commit
+vào `data/balanced/` trên GitHub. Mỗi bạn chỉ chạy mô hình trên các file đó (giai đoạn 2), nên kết quả giữa các
+máy dùng đúng cùng dữ liệu, cùng fold và cùng code.
 
 ## 1. Lấy đúng phiên bản code
 
 ```bash
 git fetch --tags
-git checkout v2-freeze        # mọi người chạy đúng tag này
+git checkout v2-data          # mọi người chạy đúng tag này: code của v2-freeze + data/balanced/
 ```
+
+Tag `v2-data` chỉ thêm dữ liệu, `src/` giống hệt `v2-freeze`. **Không chạy giai đoạn 2 trước khi có tag này**, kể
+cả `cost_sensitive`, `no_balancing` và `focal_loss`: `run_config.json` ghi commit đang dùng, và `tong_hop.py` cảnh
+báo nếu các kết quả khác commit.
 
 Không sửa file nào trong `src/`. Nếu có thay đổi chưa commit trong `src/`, `run_config.json` sẽ ghi
 `git_dirty: true` và kết quả có thể bị loại khi tổng hợp.
@@ -63,9 +67,9 @@ CPU, nên cài như mục 2.1 là đủ.
 python -m pytest tests -q -m "not slow"
 ```
 
-## 3. Tải dữ liệu đã cân bằng từ Drive
+## 3. Dữ liệu đã cân bằng
 
-Tải về **đúng** cấu trúc sau, trong thư mục gốc repo:
+Checkout tag `v2-data` là có sẵn dữ liệu, không cần tải thêm. Cấu trúc:
 
 ```
 data/balanced/
@@ -81,8 +85,10 @@ data/balanced/
 
 - `no_balancing`, `cost_sensitive`, `focal_loss` không sinh mẫu nên **chỉ cần** `folds.csv` và `manifest.json`.
 - Không giải nén các file `.csv.gz` và không mở rồi lưu lại bằng Excel, vì làm vậy sẽ đổi sha256.
+- `.gitattributes` đánh dấu `data/balanced/**` là `-text`, nên git không đổi xuống dòng LF/CRLF của `folds.csv`
+  và các `manifest.json` khi checkout trên Windows.
 - Trước khi chạy, `chay.py` tự kiểm tra hash của `train_clean.csv`, `folds.csv` và sha256 của cả 9 file. Nếu
-  lệch, chương trình dừng và in rõ file nào lệch. Khi đó hãy tải lại file đó từ Drive.
+  lệch, chương trình dừng và in rõ file nào lệch. Khi đó khôi phục bằng `git checkout v2-data -- data/balanced`.
 
 ## 4. Phân công
 
@@ -92,13 +98,15 @@ data/balanced/
 folds.csv → ctgan_smotenc_focal → kmeans_smote → rose_tomek → rose_tomek_oversample → gan → gan_x3 → smote_nc → ctgan
 ```
 
-- Có `folds.csv` là **Quân chạy được ngay**, vì `cost_sensitive` không cần file đã cân bằng. Thắng cũng chạy được
-  `no_balancing` và `focal_loss` ngay từ lúc này.
-- Thư mục nào xuất xong và `validation_report.txt` báo OK thì Thắng đưa lên Drive và báo người phụ trách.
+- Thắng chạy notebook `notebooks/xuat_du_lieu_can_bang_colab.ipynb` (kernel Colab trong VS Code, runtime GPU). Kết
+  quả lưu trên Drive để chạy tiếp được khi Colab ngắt.
+- Xuất xong cả 8 kỹ thuật, Thắng tải thư mục về `data/balanced/` trên máy (không cần `_gan_models/`), chạy
+  `python src/export_balanced.py --validate-only` và kiểm tra dòng cuối là `Tổng: 0 lỗi`. Sau đó commit
+  `data/balanced/`, gắn tag `v2-data`, push cả commit lẫn tag rồi báo cả nhóm.
 - `rose_tomek_oversample` xuất ngay sau `rose_tomek` (Tài cần). `gan_x3` xuất ngay sau `gan`, **cùng
   `--out-dir`**, vì hai kỹ thuật dùng chung generator lưu ở `data/balanced/_gan_models/`.
 
-Lệnh giai đoạn 1 (Colab, xuất thẳng vào Drive để chạy tiếp được khi Colab ngắt):
+Các lệnh notebook chạy (Colab, xuất thẳng vào Drive):
 
 ```bash
 OUT=/content/drive/MyDrive/DS317_nhom9/data/balanced
@@ -207,7 +215,7 @@ results/balancing_v2/paper_models/<technique>/
 ```
 
 Mỗi thư mục gồm `<model>.json`, `<model>.npz`, `<model>_params.json` và `run_config.json`. Thư mục `_cache/`
-tự xóa khi chạy xong; nếu vẫn còn tức là lần chạy chưa xong. Không nộp `results/smoke_test/` và không nộp
+tự xóa khi chạy xong; nếu vẫn còn tức là lần chạy chưa xong. Không nộp `results/smoke_test/` và không sửa
 `data/balanced/`.
 
 Thắng gộp kết quả bằng `python src/tong_hop.py`. Chương trình sẽ cảnh báo nếu các kết quả khác commit, khác
@@ -216,4 +224,4 @@ Thắng gộp kết quả bằng `python src/tong_hop.py`. Chương trình sẽ 
 ## 8. Chạy trên Colab (TabNet, DNN, CNN 1D)
 
 Mở `notebooks/run_on_colab.ipynb`, chọn Runtime → GPU, rồi điền tên kỹ thuật ở ô đầu. Notebook sẽ clone repo
-đúng tag, gắn Drive, chép `data/balanced/` vào, chạy lệnh và chép kết quả về Drive.
+đúng tag `v2-data` (đã có sẵn `data/balanced/`), gắn Drive, chạy lệnh và chép kết quả về Drive.

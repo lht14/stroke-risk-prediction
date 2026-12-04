@@ -1,0 +1,2 @@
+# giữ nguyên từng byte dữ liệu đã cân bằng (folds.csv, manifest.json được kiểm tra sha256)
+data/balanced/** -text

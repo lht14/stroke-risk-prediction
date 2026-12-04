@@ -1,5 +1,5 @@
-# dữ liệu đã cân bằng (giai đoạn 1): chia qua Drive, không commit
-data/balanced/
+# dữ liệu đã cân bằng (giai đoạn 1) được commit để cả nhóm lấy qua git; chỉ bỏ generator GAN
+data/balanced/_gan_models/
 data/balanced_smoke/
 # kết quả chạy thử
 results/smoke_test/
