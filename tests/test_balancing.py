@@ -1,0 +1,213 @@
+"""Kiểm thử các kỹ thuật cân bằng và hai giai đoạn xuất / đọc file.
+
+    python -m pytest tests -q                  # toàn bộ (vài phút)
+    python -m pytest tests -q -m "not slow"    # bỏ kiểm thử tương đương inline / file
+"""
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from can_bang import TUY_CHON_MAC_DINH, can_bang_tho, rose_r  # noqa: E402
+from cau_hinh import (CO_TOMEK, ENRICHED_COLS, FEATURES, RATIO, SINH_MAU, TARGET, TEST_PATH,  # noqa: E402
+                      VAL_PATH)
+from dac_trung import (chon_mau, giai_ma_raw, kiem_tra_hop_le, ma_hoa, nap_du_lieu, nap_train,  # noqa: E402
+                       tao_bo_ma_hoa, tao_dac_trung)
+from kho_can_bang import kiem_tra_file, tao_folds, vi_tri_huan_luyen  # noqa: E402
+from tien_ich import sha256_file  # noqa: E402
+
+TC_NHANH = {**TUY_CHON_MAC_DINH, "ctgan_epochs": 2, "gan": {**TUY_CHON_MAC_DINH["gan"], "epochs": 3}}
+
+
+@pytest.fixture(scope="module")
+def mau():
+    X, y = nap_train()
+    rid = chon_mau(y, 3000)
+    return X.iloc[rid].reset_index(drop=True), y[rid], rid
+
+
+@pytest.fixture(scope="module")
+def ket_qua(mau):
+    """Chạy mỗi kỹ thuật sinh mẫu một lần trên mẫu 3.000 dòng (CTGAN/GAN ít epoch)."""
+    X, y, rid = mau
+    out = {}
+    for kt in SINH_MAU:
+        if kt in ("ctgan", "ctgan_smotenc_focal"):
+            pytest.importorskip("ctgan")
+        if kt == "gan":
+            pytest.importorskip("torch")
+        out[kt] = can_bang_tho(kt, X, y, rid, TC_NHANH)
+    return out
+
+
+def test_val_test_khong_doi(ket_qua):
+    """Cân bằng không chạm vào val/test: file không đổi và nap_du_lieu trả về đúng nội dung file."""
+    truoc = {p: sha256_file(p) for p in (VAL_PATH, TEST_PATH)}
+    data = nap_du_lieu(2000)
+    for ten, p in [("val", VAL_PATH), ("test", TEST_PATH)]:
+        df = pd.read_csv(p)
+        assert data[ten][0].equals(df[FEATURES])
+        assert (data[ten][1] == df[TARGET].to_numpy()).all()
+        assert sha256_file(p) == truoc[p]
+
+
+@pytest.mark.parametrize("kt", SINH_MAU)
+def test_mau_tong_hop_hop_le(ket_qua, kt):
+    df = ket_qua[kt]
+    assert kiem_tra_hop_le(df) == []
+    tong_hop = df[df["is_synthetic"] == 1]
+    assert len(tong_hop) > 0
+    assert (tong_hop["row_id"] == -1).all()
+    if kt != "rose_tomek":  # ROSE theo R sinh cả hai lớp
+        assert (tong_hop[TARGET] == 1).all()
+
+
+@pytest.mark.parametrize("kt", CO_TOMEK)
+def test_tomek_chi_xoa_lop_0(ket_qua, kt):
+    df = ket_qua[kt]
+    for c in ("keep_raw", "keep_enriched"):
+        assert (df.loc[df[TARGET] == 1, c] == 1).all(), f"{c}: Tomek xóa mẫu lớp 1"
+        assert (df.loc[df[TARGET] == 0, c] == 0).any(), f"{c}: Tomek không xóa mẫu nào"
+
+
+def test_rose_ty_le(mau, ket_qua):
+    X, y, _ = mau
+    for p in (0.5, 0.3):
+        tc = {**TUY_CHON_MAC_DINH, "rose_n_he_so": 5.0, "rose_p": p}
+        out = rose_r(X, y, tc)
+        N = len(out)
+        assert N == 5 * len(y)
+        sai = 4 * np.sqrt(p * (1 - p) / N)  # 4 độ lệch chuẩn của tỉ lệ nhị thức
+        assert abs(out[TARGET].mean() - p) < sai
+    ov = ket_qua["rose_tomek_oversample"]
+    assert (ov[TARGET] == 1).sum() == int(RATIO * (ov[TARGET] == 0).sum())
+
+
+def test_focal_gradient_khop_sai_phan():
+    torch = pytest.importorskip("torch")
+    from mo_hinh_torch import focal_loss_logit
+    g = torch.Generator().manual_seed(0)
+    z0 = torch.randn(20, generator=g, dtype=torch.float64) * 3
+    y = (torch.rand(20, generator=g) > 0.6).to(torch.float64)
+    for alpha in (0.25, 0.5, 0.75):
+        for gamma in (0, 1, 2, 3):
+            z = z0.clone().requires_grad_(True)
+            focal_loss_logit(z, y, alpha, gamma).backward()
+            eps, so = 1e-6, torch.zeros_like(z0)
+            for i in range(len(z0)):
+                d = torch.zeros_like(z0)
+                d[i] = eps
+                so[i] = (focal_loss_logit(z0 + d, y, alpha, gamma) - focal_loss_logit(z0 - d, y, alpha, gamma)) / (2 * eps)
+            assert torch.allclose(z.grad, so, atol=1e-7), (alpha, gamma)
+    # γ = 0 là BCE có trọng số α_t
+    bce = torch.nn.functional.binary_cross_entropy_with_logits(z0, y, reduction="none")
+    a_t = 0.25 * y + 0.75 * (1 - y)
+    assert torch.allclose(focal_loss_logit(z0, y, 0.25, 0), (a_t * bce).mean())
+
+
+def test_bo_dac_trung(mau):
+    X, _, _ = mau
+    raw = set(tao_bo_ma_hoa("raw").fit(X).named_steps["ma_hoa"].get_feature_names_out())
+    enr = set(tao_bo_ma_hoa("enriched").fit(X).named_steps["ma_hoa"].get_feature_names_out())
+    assert not raw & set(ENRICHED_COLS)
+    assert set(ENRICHED_COLS) <= enr
+    assert raw <= enr
+
+
+@pytest.mark.parametrize("kt", ["smote_nc", "kmeans_smote", "rose_tomek", "gan"])
+def test_dac_trung_lam_giau_khop_thuoc_tinh_goc(ket_qua, mau, kt):
+    """Với mẫu tổng hợp, 8 đặc trưng làm giàu (đã mã hóa) khớp giá trị tính lại độc lập từ thuộc tính gốc."""
+    X, _, _ = mau
+    s = ket_qua[kt]
+    s = s[s["is_synthetic"] == 1][FEATURES].reset_index(drop=True)
+    bo = tao_bo_ma_hoa("enriched").fit(X)
+    enc = bo.named_steps["ma_hoa"]
+    M = pd.DataFrame(ma_hoa(bo, s), columns=enc.get_feature_names_out())
+    sc = enc.named_transformers_["scale"]
+    cot_sc = list(sc.feature_names_in_)
+    goc_sc = pd.DataFrame(sc.inverse_transform(M[cot_sc]), columns=cot_sc).round().astype(int)
+    yes = {c: (s[c] == "Yes").astype(int) for c in ["high_bp", "high_cholesterol", "heart_disease", "heart_attack",
+                                                    "kidney_disease", "asthma"]}
+    como = sum(yes.values()) + (s["diabetes"] == "Yes").astype(int)
+    assert (goc_sc["comorbidity_count"] == como).all()
+    assert (goc_sc["age_group"] == pd.cut(s["age"], [17, 44, 54, 64, 74, 80], labels=False)).all()
+    assert (M["elderly_hypertension"] == ((s["age"] >= 65) & (s["high_bp"] == "Yes")).astype(int)).all()
+    assert (M["cardiac_history"] == ((yes["heart_attack"] + yes["heart_disease"]) > 0).astype(int)).all()
+    assert (M["poor_self_rated_health"] == s["general_health"].isin(["Fair", "Poor"]).astype(int)).all()
+    assert (M["frequent_physical_distress"] == (s["physical_health_days"] >= 14).astype(int)).all()
+    assert (M["frequent_mental_distress"] == (s["mental_health_days"] >= 14).astype(int)).all()
+    lr = (s["smoking_status"].str.startswith("Current").astype(int) + (s["heavy_drinking"] == "Yes").astype(int)
+          + (s["physical_activity"] == "No").astype(int) + (s["bmi_category"] == "Obese").astype(int))
+    assert (goc_sc["lifestyle_risk_score"] == lr).all()
+    assert tao_dac_trung(s)[ENRICHED_COLS].notna().all().all()
+
+
+def test_giai_ma_raw_khu_dao(mau):
+    X, _, _ = mau
+    bo = tao_bo_ma_hoa("raw").fit(X)
+    assert giai_ma_raw(bo, ma_hoa(bo, X)).astype(str).equals(X[FEATURES].astype(str))
+
+
+def test_kiem_tra_phat_hien_loi(mau):
+    """Bộ kiểm tra sau khi xuất phải bắt được rò rỉ fold kiểm định và Tomek xóa nhầm lớp 1."""
+    X_all, y_all = nap_train()
+    _, y, rid = mau
+    folds = tao_folds(y, rid)
+    vt = vi_tri_huan_luyen(folds, "cv_0")
+    df = can_bang_tho("rose_tomek_oversample", X_all.iloc[rid[vt]], y_all[rid[vt]], rid[vt], TC_NHANH)
+
+    def ghi(d):
+        return {"rows": len(d), "n_synthetic": int(d["is_synthetic"].sum()),
+                "class_counts": {str(k): int(v) for k, v in d[TARGET].value_counts().sort_index().items()}}
+    assert kiem_tra_file(df, "rose_tomek_oversample", "cv_0", folds, X_all, y_all, ghi(df)) == []
+    lo = df.copy()
+    lo.loc[0, "row_id"] = int(folds["row_id"][folds["cv_fold"] == 0].iloc[0])  # dòng của fold kiểm định
+    assert any("rò rỉ" in l for l in kiem_tra_file(lo, "rose_tomek_oversample", "cv_0", folds, X_all, y_all, ghi(lo)))
+    lo = df.copy()
+    lo.loc[lo.index[lo[TARGET] == 1][0], "keep_raw"] = 0
+    assert any("lớp 1" in l for l in kiem_tra_file(lo, "rose_tomek_oversample", "cv_0", folds, X_all, y_all, ghi(lo)))
+    lo = df.copy()
+    lo.loc[lo.index[-1], "employment"] = "Astronaut"
+    assert any("employment" in l for l in kiem_tra_file(lo, "rose_tomek_oversample", "cv_0", folds, X_all, y_all, ghi(lo)))
+
+
+def test_ap_bootstrap_khop_sklearn():
+    from sklearn.metrics import average_precision_score
+    from tong_hop import ap_trong_so
+    rng = np.random.default_rng(0)
+    y = (rng.random(3000) < 0.05).astype(int)
+    s = np.round(rng.random(3000) + y * 0.3, 2)  # làm tròn để có điểm hòa
+    W = rng.multinomial(3000, np.full(3000, 1 / 3000), size=5).astype(float)
+    ky_vong = [average_precision_score(y, s, sample_weight=w) for w in W]
+    assert np.allclose(ap_trong_so(y, s, W), ky_vong)
+
+
+@pytest.mark.slow
+def test_inline_va_file_cho_cung_ket_qua(tmp_path):
+    """smote_nc trên --sample 2000: sinh trực tiếp (kiểu cũ) và đọc file đã xuất cho cùng kết quả."""
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONWARNINGS": "ignore"}
+    bal = tmp_path / "balanced"
+
+    def chay(*args):
+        r = subprocess.run([sys.executable, *args], cwd=ROOT, env=env, capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-2000:]
+    chay("src/export_balanced.py", "--technique", "smote_nc", "--sample", "2000", "--out-dir", str(bal))
+    for che_do, out in [([], tmp_path / "file"), (["--inline"], tmp_path / "inline")]:
+        chay("src/chay.py", "--technique", "smote_nc", "--feature-set", "raw", "--balanced-dir", str(bal),
+             "--out-dir", str(out), "--models", "decision_tree", "knn", *che_do)
+    for m in ("decision_tree", "knn"):
+        a = np.load(tmp_path / "file" / "raw" / "smote_nc" / f"{m}.npz")
+        b = np.load(tmp_path / "inline" / "raw" / "smote_nc" / f"{m}.npz")
+        for k in ("oof", "val", "test"):
+            assert np.array_equal(a[k], b[k]), (m, k)
+        ja = json.loads((tmp_path / "file" / "raw" / "smote_nc" / f"{m}.json").read_text(encoding="utf-8"))
+        jb = json.loads((tmp_path / "inline" / "raw" / "smote_nc" / f"{m}.json").read_text(encoding="utf-8"))
+        assert ja["test"] == jb["test"] and ja["tham_so"] == jb["tham_so"]
