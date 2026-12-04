@@ -66,7 +66,7 @@ def test_mau_tong_hop_hop_le(ket_qua, kt):
     tong_hop = df[df["is_synthetic"] == 1]
     assert len(tong_hop) > 0
     assert (tong_hop["row_id"] == -1).all()
-    if kt != "rose_tomek":  # ROSE theo R sinh cả hai lớp
+    if kt not in ("rose_tomek", "ctgan_smotenc_focal"):  # ROSE (R) và CTGAN cả hai lớp sinh cả lớp 0
         assert (tong_hop[TARGET] == 1).all()
 
 
@@ -81,10 +81,10 @@ def test_tomek_chi_xoa_lop_0(ket_qua, kt):
 def test_rose_ty_le(mau, ket_qua):
     X, y, _ = mau
     for p in (0.5, 0.3):
-        tc = {**TUY_CHON_MAC_DINH, "rose_n_he_so": 5.0, "rose_p": p}
+        tc = {**TUY_CHON_MAC_DINH, "rose_p": p}
         out = rose_r(X, y, tc)
         N = len(out)
-        assert N == 5 * len(y)
+        assert N == len(y)  # mặc định ROSE(): N = kích thước train
         sai = 4 * np.sqrt(p * (1 - p) / N)  # 4 độ lệch chuẩn của tỉ lệ nhị thức
         assert abs(out[TARGET].mean() - p) < sai
     ov = ket_qua["rose_tomek_oversample"]
@@ -111,6 +111,49 @@ def test_focal_gradient_khop_sai_phan():
     bce = torch.nn.functional.binary_cross_entropy_with_logits(z0, y, reduction="none")
     a_t = 0.25 * y + 0.75 * (1 - y)
     assert torch.allclose(focal_loss_logit(z0, y, 0.25, 0), (a_t * bce).mean())
+
+
+def test_gan_x3_va_dung_chung_generator(mau, tmp_path):
+    pytest.importorskip("torch")
+    X, y, rid = mau
+    n1 = int((y == 1).sum())
+    cache = tmp_path / "g.pt"
+    tc = {**TC_NHANH, "gan_cache": cache}
+    a = can_bang_tho("gan", X, y, rid, tc)
+    h = sha256_file(cache)
+    b = can_bang_tho("gan_x3", X, y, rid, tc)
+    assert sha256_file(cache) == h  # gan_x3 nạp lại generator của gan, không fit lại
+    assert (b[TARGET] == 1).sum() == 3 * n1
+    assert (a[TARGET] == 1).sum() == (a[TARGET] == 0).sum()
+
+
+def test_cau_hinh_bai_1_co_dinh():
+    from mo_hinh import danh_sach_cau_hinh
+    for ten in ("mlp", "tabnet"):
+        ds = danh_sach_cau_hinh(ten, "focal")
+        assert len(ds) == 1 and ds[0]["alpha"] == 0.25 and ds[0]["gamma"] == 2.0
+    m = danh_sach_cau_hinh("mlp", "focal")[0]
+    assert m["hidden"] == [64] and m["dropout"] == 0.2 and m["batch_size"] == 32 and m["max_epochs"] == 50
+    t = danh_sach_cau_hinh("tabnet", "focal")[0]
+    assert (t["n_steps"], t["lambda_sparse"], t["virtual_batch_size"], t["batch_size"], t["lr"]) == (5, 1e-4, 128, 1024, 1e-3)
+
+
+def test_mlp_ma_tran_baseline_bce_cung_kien_truc():
+    from mo_hinh import danh_sach_cau_hinh
+    bce = danh_sach_cau_hinh("mlp", None, bai_1=True)
+    focal = danh_sach_cau_hinh("mlp", "focal")
+    assert len(bce) == 1 and "alpha" not in bce[0] and "gamma" not in bce[0]
+    assert {k: v for k, v in focal[0].items() if k not in ("alpha", "gamma")} == bce[0]
+
+
+def test_kmeans_smote_thong_ke_cum(mau):
+    X, y, rid = mau
+    tk = {}
+    df = can_bang_tho("kmeans_smote", X, y, rid, {**TC_NHANH, "thong_ke": tk})
+    assert tk["so_cum"] == 8 and 1 <= tk["so_cum_chon"] <= 8  # 8 cụm: mặc định imblearn
+    assert sum(c["n_sinh"] for c in tk["cum"]) == int(df["is_synthetic"].sum())
+    assert all(c["ty_le_stroke"] >= tk["nguong"] for c in tk["cum"] if c["chon"])
+    assert abs(tk["nguong"] - y.mean()) < 1e-6
 
 
 def test_bo_dac_trung(mau):

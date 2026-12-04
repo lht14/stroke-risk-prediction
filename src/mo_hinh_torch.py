@@ -12,6 +12,7 @@ from sklearn.metrics import average_precision_score
 from cau_hinh import SEED
 from tien_ich import dat_seed
 
+# mặc định của nhóm khi cấu hình không ghi (mô hình bài 3, 4 không công bố); bài 1 ghi trong cấu hình
 MAX_EPOCHS = 100
 PATIENCE = 5
 BATCH = 1024
@@ -80,14 +81,15 @@ class MangTorch:
         Xt = torch.tensor(X, dtype=torch.float32)
         yt = torch.tensor(y, dtype=torch.float32)
         gen = torch.Generator().manual_seed(self.seed)
-        so_epoch = MAX_EPOCHS if Xv is not None else int(self.ts.get("n_epochs", 20))
+        bs, kien_nhan = int(self.ts.get("batch_size", BATCH)), int(self.ts.get("patience", PATIENCE))
+        so_epoch = int(self.ts.get("max_epochs", MAX_EPOCHS)) if Xv is not None else int(self.ts.get("n_epochs", 20))
         tot, self.best_epoch_, cho, trang_thai = -1.0, 0, 0, None
         self.lich_su_ = []
         for ep in range(1, so_epoch + 1):
             self.net.train()
             perm = torch.randperm(len(Xt), generator=gen)
-            for s in range(0, len(Xt), BATCH):
-                i = perm[s:s + BATCH]
+            for s in range(0, len(Xt), bs):
+                i = perm[s:s + bs]
                 if len(i) < 2:  # BatchNorm cần ≥ 2 mẫu
                     continue
                 loss = loss_fn(self.net(Xt[i].to(self.device)).squeeze(1), yt[i].to(self.device))
@@ -103,7 +105,7 @@ class MangTorch:
                 trang_thai = {k: v.detach().clone() for k, v in self.net.state_dict().items()}
             else:
                 cho += 1
-                if cho >= PATIENCE:
+                if cho >= kien_nhan:
                     break
         if trang_thai is not None:
             self.net.load_state_dict(trang_thai)
@@ -148,14 +150,17 @@ class TabNetBoc:
                 return average_precision_score(y_true, y_score[:, 1])
 
         dat_seed(self.seed)
-        n = self.ts["n_d"]
-        self.model = TabNetClassifier(n_d=n, n_a=n, n_steps=self.ts["n_steps"], gamma=1.3, seed=self.seed,
-                                      optimizer_params={"lr": self.ts["lr"]}, verbose=0,
+        ts = self.ts  # thiếu khóa nào thì dùng mặc định pytorch-tabnet (n_d = n_a = 8, gamma = 1.3, ...)
+        n = ts.get("n_d", 8)
+        self.model = TabNetClassifier(n_d=n, n_a=n, n_steps=ts.get("n_steps", 3), gamma=ts.get("gamma_tabnet", 1.3),
+                                      lambda_sparse=ts.get("lambda_sparse", 1e-3), seed=self.seed,
+                                      optimizer_params={"lr": ts.get("lr", 2e-2)}, verbose=0,
                                       device_name="cuda" if torch.cuda.is_available() else "cpu")
-        kw = dict(loss_fn=self._loss(y), batch_size=BATCH * 4, virtual_batch_size=256, drop_last=False)
-        if Xv is not None:
+        kw = dict(loss_fn=self._loss(y), batch_size=ts.get("batch_size", 1024),
+                  virtual_batch_size=ts.get("virtual_batch_size", 128), drop_last=False)
+        if Xv is not None:  # max_epochs = 200, patience = 10: mặc định pytorch-tabnet
             self.model.fit(X, y, eval_set=[(Xv, yv)], eval_name=["val"], eval_metric=[PRAUC],
-                           max_epochs=MAX_EPOCHS, patience=PATIENCE, **kw)
+                           max_epochs=ts.get("max_epochs", 200), patience=ts.get("patience", 10), **kw)
             self.best_epoch_ = int(self.model.best_epoch) + 1
             self.best_score_ = float(self.model.best_cost)
         else:

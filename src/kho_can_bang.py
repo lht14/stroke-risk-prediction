@@ -15,6 +15,7 @@ from tien_ich import doc_json, sha256_file, sha256_van_ban
 COT_FILE = ["row_id", "is_synthetic"] + FEATURES + [TARGET]
 COT_GIU = ["keep_raw", "keep_enriched"]
 KHONG_GIU_THAT = {"rose_tomek"}  # ROSE theo R thay toàn bộ tập huấn luyện bằng mẫu tổng hợp
+TONG_HOP_CO_LOP_0 = {"rose_tomek", "ctgan_smotenc_focal"}  # ROSE (R) và CTGAN cả hai lớp sinh cả lớp 0
 
 
 class LoiKho(RuntimeError):
@@ -130,7 +131,7 @@ def kiem_tra_file(df, ky_thuat, phan, folds, X_train, y_train, ghi):
             loi.append(f"{int(khac.sum())} dòng thật có giá trị khác train_clean.csv")
         if (that[TARGET].to_numpy() != y_train[rid]).any():
             loi.append("nhãn của dòng thật khác train_clean.csv")
-    if ky_thuat not in KHONG_GIU_THAT and (df.loc[df["is_synthetic"] == 1, TARGET] != 1).any():
+    if ky_thuat not in TONG_HOP_CO_LOP_0 and (df.loc[df["is_synthetic"] == 1, TARGET] != 1).any():
         loi.append("có mẫu tổng hợp thuộc lớp 0")
     if ky_thuat in CO_TOMEK:
         for c in COT_GIU:
@@ -176,6 +177,10 @@ def kiem_tra_thu_muc(goc):
             loi = [] if sha256_file(file) == ghi["sha256"] else ["sha256 khác manifest"]
             loi += kiem_tra_file(doc_phan(goc, kt, phan), kt, phan, folds, X_train, y_train, ghi)
             giu = "".join(f", {c}={ghi[c]}" for c in COT_GIU if c in ghi)
+            if "clusters" in ghi:
+                giu += f", cụm chọn {ghi['clusters']['so_cum_chon']}/{ghi['clusters']['so_cum']}"
+                if ghi.get("canh_bao"):
+                    giu += f" ⚠️ {ghi['canh_bao']}"
             dong.append(f"  {'OK  ' if not loi else 'FAIL'} {phan}: {ghi['rows']:,} dòng, lớp {ghi['class_counts']}, "
                         f"tổng hợp {ghi['n_synthetic']:,}{giu}" + "".join(f"\n       - {l}" for l in loi))
             so_loi += bool(loi)

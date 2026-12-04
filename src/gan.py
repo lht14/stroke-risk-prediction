@@ -4,8 +4,11 @@ Generator: nhiễu z → MLP → biến số (tanh, thang [-1, 1] theo NUM_RANGE
 khi huấn luyện dùng Gumbel-softmax (mềm, nhiệt độ tau) để gradient đi qua được, khi sinh thì lấy mẫu từ
 phân phối softmax rồi giải mã về giá trị trong CAT_DOMAIN. Discriminator: MLP phân biệt thật/giả, loss BCE
 (GAN gốc, Goodfellow et al. 2014, generator non-saturating).
-GIẢ ĐỊNH: kiến trúc, số epoch, learning rate (GAN_CAU_HINH trong cau_hinh.py) vì chưa có sota-gans-long.ipynb.
+GIẢ ĐỊNH: kiến trúc, số epoch, learning rate (GAN_CAU_HINH trong cau_hinh.py): bài không công bố, GAN tự viết
+nên không có "mặc định thư viện"; cần sota-gans-long.ipynb của nhóm để thay.
 """
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
@@ -43,13 +46,31 @@ class GanBang:
             i += k
         return so, khoi
 
-    def fit(self, X):
+    @classmethod
+    def nap_hoac_fit(cls, cau_hinh, X_lop1, cache=None):
+        """Có file generator ở `cache` (cùng cấu hình) thì nạp, không thì fit rồi lưu: gan và gan_x3 dùng chung."""
         import torch
+        g = cls(**cau_hinh)
+        if cache is not None and Path(cache).exists():
+            luu = torch.load(cache, map_location="cpu", weights_only=False)
+            if luu["cau_hinh"] == cau_hinh and luu["n"] == len(X_lop1):
+                g.device = "cuda" if torch.cuda.is_available() else "cpu"
+                g._tao_mang(luu["d"])
+                g.G.load_state_dict(luu["G"])
+                g.lich_su = luu["lich_su"]
+                return g
+        g.fit(X_lop1)
+        if cache is not None:
+            Path(cache).parent.mkdir(parents=True, exist_ok=True)
+            tam = Path(str(cache) + ".tmp")
+            torch.save({"cau_hinh": cau_hinh, "n": len(X_lop1), "d": g.d, "G": g.G.state_dict(),
+                        "lich_su": g.lich_su}, tam)
+            tam.replace(cache)
+        return g
+
+    def _tao_mang(self, d):
         from torch import nn
-        dat_seed(self.seed)
-        self.device = self.device or ("cuda" if torch.cuda.is_available() else "cpu")
-        Z = torch.tensor(self._ma_hoa(X), device=self.device)
-        d = Z.shape[1]
+        self.d = d
         dims = [self.z_dim] + self.hidden
         lop_g = []
         for a, b in zip(dims[:-1], dims[1:]):
@@ -60,6 +81,14 @@ class GanBang:
         for a, b in zip(dims[:-1], dims[1:]):
             lop_d += [nn.Linear(a, b), nn.LeakyReLU(0.2), nn.Dropout(self.dropout)]
         self.D = nn.Sequential(*lop_d, nn.Linear(dims[-1], 1)).to(self.device)
+
+    def fit(self, X):
+        import torch
+        from torch import nn
+        dat_seed(self.seed)
+        self.device = self.device or ("cuda" if torch.cuda.is_available() else "cpu")
+        Z = torch.tensor(self._ma_hoa(X), device=self.device)
+        self._tao_mang(Z.shape[1])
         opt_g = torch.optim.Adam(self.G.parameters(), lr=self.lr, betas=self.betas)
         opt_d = torch.optim.Adam(self.D.parameters(), lr=self.lr, betas=self.betas)
         bce = nn.BCEWithLogitsLoss()

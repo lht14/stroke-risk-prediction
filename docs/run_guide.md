@@ -73,6 +73,7 @@ python src/chay.py --technique <technique> --paper-models          # nếu kỹ 
 | `ctgan` | Sadik et al. 2026 (thành phần) | – |
 | `smote_nc` | Sadik et al. 2026 (thành phần) | – |
 | `gan` | Al-Qerem et al. 2026 | linear_svm, logistic_regression |
+| `gan_x3` | Al-Qerem et al. 2026 (TD-AUG ×3, **chỉ** `--paper-models`) | decision_tree, knn, random_forest, linear_svm, logistic_regression |
 | `focal_loss` | Sadik et al. 2026 | mlp, tabnet |
 | `ctgan_smotenc_focal` | Sadik et al. 2026 | mlp, tabnet |
 
@@ -80,8 +81,11 @@ Một số tùy chọn khác:
 - `--models decision_tree knn`: chỉ chạy một số mô hình trong nhóm. Stacking cần đủ 4 mô hình con.
 - `--n-jobs 4`: giới hạn số luồng CPU.
 - Bị ngắt giữa chừng: chạy lại **đúng lệnh cũ**. Mô hình đã xong sẽ được bỏ qua.
-- `focal_loss` và `ctgan_smotenc_focal` với `--feature-set raw/enriched` cho ra N/A với cả 5 mô hình chung,
-  vì Focal Loss không áp dụng được cho các mô hình đó. Vẫn chạy lệnh này để bảng tổng hợp có ô N/A.
+- `gan_x3` chỉ chạy với `--paper-models`, không chạy `--feature-set raw/enriched`.
+- MLP của bài 1 dùng batch 32 nên chậm trên CPU; nếu không có GPU thì chạy trên Colab.
+- `focal_loss` và `ctgan_smotenc_focal` với `--feature-set raw/enriched`: cả 5 mô hình chung là N/A (Focal Loss
+  không áp dụng được), nhưng lệnh vẫn chạy **MLP** (Focal Loss) cho ma trận 4 trường hợp. `no_balancing` cũng
+  chạy thêm MLP (BCE thường) làm baseline. MLP batch 32 chậm trên CPU; xem mục 6 nếu cần GPU.
 
 Chạy thử trước cho quen (vài phút): nhóm trưởng chia thêm thư mục `data/balanced_smoke/`.
 

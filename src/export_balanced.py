@@ -23,25 +23,36 @@ import numpy as np
 import pandas as pd
 
 from can_bang import TUY_CHON_MAC_DINH, can_bang_tho
-from cau_hinh import (BAI_BAO, BALANCED_DIR, CO_TOMEK, FOLD_PARTS, OUT_DIR_V2, RATIO, SEED, SINH_MAU, TARGET,
+from cau_hinh import (BAI_BAO, BALANCED_DIR, CO_TOMEK, CTGAN_HE_SO_BAI_1, FOLD_PARTS, GAN_X3, OUT_DIR_V2, RATIO, SEED, SINH_MAU, TARGET,
                       TRAIN_PATH, TUNE_SEED)
 from dac_trung import chon_mau, nap_train
 from gan import chat_luong_mau
 from kho_can_bang import (COT_GIU, duong_dan_phan, kiem_tra_thu_muc, tao_folds, vi_tri_huan_luyen)
 from tien_ich import (doc_json, ghi_json, git_commit, phien_ban_thu_vien, sha256_file, sha256_van_ban, thiet_bi)
 
-GIA_DINH = {
-    "rose_tomek": ["N = rose_n_he_so × kích thước phần huấn luyện (mặc định ROSE::ROSE); bài dùng N lớn hơn, chưa rõ",
-                   "biến số lam_tron về số nguyên (bài để số thực sau chuẩn hóa)"],
-    "rose_tomek_oversample": ["ROSE bản v1: chỉ oversample lớp 1, không phải ROSE() của R"],
-    "kmeans_smote": ["k_neighbors = 5, MiniBatchKMeans 50 cụm, cluster_balance_threshold = 0.05 (bài không ghi)"],
-    "ctgan": ["epochs theo --ctgan-epochs (bài không ghi)", "fit chỉ trên lớp 1 của phần huấn luyện"],
-    "gan": ["toàn bộ kiến trúc và tham số GAN (chưa có sota-gans-long.ipynb)",
-            "gan_mult = k nghĩa là sinh thêm k × số mẫu lớp 1 (cách hiểu TD-AUG)"],
-    "ctgan_smotenc_focal": ["thứ tự: CTGAN sinh 1/2 số mẫu thiếu, SMOTE-NC trên thật + CTGAN sinh phần còn lại",
-                            "epochs CTGAN theo --ctgan-epochs"],
-    "smote_nc": ["general_health coi là biến danh nghĩa"],
+# nguồn của từng tham số sinh mẫu: "bài báo" | "mặc định thư viện" | "lệch có chủ đích" | "GIẢ ĐỊNH"
+NGUON = {
+    "smote_nc": {"k_neighbors = 5": "mặc định thư viện (imblearn)", "RATIO 1:1": "mặc định thư viện ('auto')",
+                 "general_health coi là danh nghĩa": "lệch có chủ đích"},
+    "kmeans_smote": {"k_neighbors = 2, 8 cụm MiniBatchKMeans, 1:1": "mặc định thư viện (imblearn)",
+                     "cluster_balance_threshold = tỉ lệ đột quỵ của phần huấn luyện":
+                         "lệch có chủ đích ('auto' ≈ 0,45: không cụm nào đạt với 5,4% đột quỵ)",
+                     "sinh trên 17 thuộc tính raw rồi giải mã": "lệch có chủ đích"},
+    "rose_tomek": {"N = n_train, p = 0.5, hmult = 1": "mặc định thư viện (ROSE::ROSE trong R)",
+                   "Tomek chỉ xóa lớp 0": "bài báo (ubTomek)", "lam_tron biến số": "lệch có chủ đích"},
+    "rose_tomek_oversample": {"ROSE bản v1 chỉ oversample lớp 1": "lệch có chủ đích (giữ để so với v1)"},
+    "ctgan": {"epochs = 300, batch_size = 500": "mặc định thư viện (ctgan)",
+              "fit chỉ trên lớp 1 của phần huấn luyện": "lệch có chủ đích (thí nghiệm thành phần)"},
+    "ctgan_smotenc_focal": {"thứ tự CTGAN (cả hai lớp) → SMOTE-NC 1:1 → Focal": "bài báo",
+                            "CTGAN epochs = 300, batch_size = 500": "mặc định thư viện (ctgan)",
+                            "SMOTE-NC k = 5": "mặc định thư viện (imblearn)",
+                            "CTGAN sinh 1 × n_train (bài ≈ ×13,7)": "lệch có chủ đích (không khả thi)",
+                            "CTGAN fit sau khi chia fold": "lệch có chủ đích (tránh rò rỉ)"},
+    "gan": {"kiến trúc, epochs, lr, batch": "GIẢ ĐỊNH (bài không công bố, GAN tự viết)", "1:1": "quy trình nhóm"},
+    "gan_x3": {"kiến trúc, epochs, lr, batch": "GIẢ ĐỊNH (bài không công bố, GAN tự viết)",
+               "n1 sau tăng cường = 3 × n1 (TD-AUG)": "bài báo", "cùng generator với gan": "quy trình nhóm"},
 }
+KIEM_CHAT_LUONG = ("gan", "gan_x3", "ctgan")
 
 
 def ghi_csv_gz(df, path):
@@ -90,17 +101,19 @@ def xuat_ky_thuat(kt, out, X, y, folds, mf_goc, tc, sample):
     commit, ban = git_commit()
     tham_so = {"ratio": RATIO, "seed": SEED}
     if kt in ("ctgan", "ctgan_smotenc_focal"):
-        tham_so["ctgan_epochs"] = tc["ctgan_epochs"]
-    if kt == "gan":
-        tham_so.update(gan=tc["gan"], gan_mult=tc["gan_mult"])
+        tham_so.update(ctgan_epochs=tc["ctgan_epochs"], ctgan_batch_size=500)
+    if kt == "ctgan_smotenc_focal":
+        tham_so["ctgan_he_so_sinh"] = CTGAN_HE_SO_BAI_1
+    if kt in ("gan", "gan_x3"):
+        tham_so.update(gan=tc["gan"], gan_mult=GAN_X3 if kt == "gan_x3" else None)
     if kt == "rose_tomek":
-        tham_so.update(N_he_so=tc["rose_n_he_so"], p=tc["rose_p"], hmult=tc["rose_hmult"])
+        tham_so.update(N="n_train", p=tc["rose_p"], hmult=tc["rose_hmult"])
     if kt in CO_TOMEK:
         tham_so["tomek"] = "TomekLinks(sampling_strategy=[0]) trên không gian raw và enriched"
     mf = doc_json(path_m) if path_m.exists() else {"files": {}}
     if mf.get("params", tham_so) != tham_so or mf.get("folds_sha256", mf_goc["folds_sha256"]) != mf_goc["folds_sha256"]:
         sys.exit(f"{path_m} được xuất với tham số/folds khác. Xóa thư mục {d} hoặc dùng --out-dir khác.")
-    mf.update({"technique": kt, "paper": BAI_BAO.get(kt), "params": tham_so, "assumptions": GIA_DINH.get(kt, []),
+    mf.update({"technique": kt, "paper": BAI_BAO.get(kt), "params": tham_so, "sources": NGUON.get(kt, {}),
                "seed": SEED, "sample": sample, "git_commit": commit, "git_dirty": ban,
                "train_clean_sha256": mf_goc["train_clean_sha256"], "folds_sha256": mf_goc["folds_sha256"],
                "device": thiet_bi(), "libraries": phien_ban_thu_vien()})
@@ -113,20 +126,30 @@ def xuat_ky_thuat(kt, out, X, y, folds, mf_goc, tc, sample):
         vt = vi_tri_huan_luyen(folds, phan)
         rid = rid_all[vt]
         t0 = time.time()
-        df = can_bang_tho(kt, X.iloc[rid], y[rid], rid, tc)
+        tc_phan = {**tc, "gan_cache": out / "_gan_models" / f"{phan}.pt"} if kt in ("gan", "gan_x3") else dict(tc)
+        tc_phan["thong_ke"] = {}
+        df = can_bang_tho(kt, X.iloc[rid], y[rid], rid, tc_phan)
         ghi_csv_gz(df, path)
         ghi = {"rows": len(df), "class_counts": {str(k): int(v) for k, v in df[TARGET].value_counts().sort_index().items()},
                "n_synthetic": int(df["is_synthetic"].sum()), "n_train_part": len(rid),
                "seconds": round(time.time() - t0, 1), "sha256": sha256_file(path)}
+        if tc_phan["thong_ke"]:
+            ghi["clusters"] = tc_phan["thong_ke"]
+            if ghi["clusters"]["so_cum_chon"] <= 2:
+                ghi["canh_bao"] = f"chỉ {ghi['clusters']['so_cum_chon']} cụm được chọn để sinh mẫu"
+                print(f"   ⚠️ [{kt}/{phan}] {ghi['canh_bao']}", flush=True)
+        if kt in ("gan", "gan_x3"):
+            ghi["generator_sha256"] = sha256_file(tc_phan["gan_cache"])
         for c in COT_GIU:
             if c in df.columns:
                 ghi[c] = {str(k): int(v) for k, v in df.loc[df[c] == 1, TARGET].value_counts().sort_index().items()}
         mf["files"][phan] = ghi
         mf["total_seconds"] = round(sum(f["seconds"] for f in mf["files"].values()), 1)
         ghi_json(path_m, mf)
+        cum = f", cụm chọn {ghi['clusters']['so_cum_chon']}/{ghi['clusters']['so_cum']}" if "clusters" in ghi else ""
         print(f"   [{kt}/{phan}] {len(rid):,} → {len(df):,} dòng, lớp {ghi['class_counts']}, "
-              f"{ghi['n_synthetic']:,} tổng hợp, {ghi['seconds']:.0f}s", flush=True)
-        if phan == "full" and kt in ("gan", "ctgan", "ctgan_smotenc_focal"):
+              f"{ghi['n_synthetic']:,} tổng hợp{cum}, {ghi['seconds']:.0f}s", flush=True)
+        if phan == "full" and kt in KIEM_CHAT_LUONG:
             q = out / "_gan_quality" if sample else OUT_DIR_V2 / "gan_quality"
             q.mkdir(parents=True, exist_ok=True)
             that = X.iloc[rid][y[rid] == 1]
@@ -144,11 +167,9 @@ def main():
     ap.add_argument("--technique", nargs="+", default=[], help=f"một hoặc nhiều trong {SINH_MAU}, hoặc all")
     ap.add_argument("--out-dir", type=Path, default=BALANCED_DIR)
     ap.add_argument("--sample", type=int, default=None, help="chỉ dùng N dòng train để chạy thử")
-    ap.add_argument("--ctgan-epochs", type=int, default=TUY_CHON_MAC_DINH["ctgan_epochs"])
-    ap.add_argument("--gan-epochs", type=int, default=TUY_CHON_MAC_DINH["gan"]["epochs"])
-    ap.add_argument("--gan-mult", type=float, default=None,
-                    help="tăng cường theo bội số (TD-AUG ×3: --gan-mult 3); mặc định sinh đến RATIO")
-    ap.add_argument("--rose-n-factor", type=float, default=TUY_CHON_MAC_DINH["rose_n_he_so"])
+    # chỉ để chạy thử nhanh (kèm --sample); bản chính dùng mặc định
+    ap.add_argument("--ctgan-epochs", type=int, default=TUY_CHON_MAC_DINH["ctgan_epochs"], help=argparse.SUPPRESS)
+    ap.add_argument("--gan-epochs", type=int, default=TUY_CHON_MAC_DINH["gan"]["epochs"], help=argparse.SUPPRESS)
     ap.add_argument("--validate-only", action="store_true")
     a = ap.parse_args()
     kts = SINH_MAU if a.technique == ["all"] else a.technique
@@ -158,14 +179,15 @@ def main():
                  "không cần xuất (chỉ cần folds.csv: chạy lệnh này với --technique bất kỳ hoặc --validate-only).")
     if a.sample and a.out_dir.resolve() == BALANCED_DIR.resolve():
         ap.error("chạy thử với --sample phải kèm --out-dir khác data/balanced")
-    if a.gan_mult is not None and "gan" in kts and a.out_dir.resolve() == BALANCED_DIR.resolve():
-        print("⚠️ --gan-mult: thư mục gan/ sẽ chứa bản TD-AUG, nhớ ghi rõ khi chia cho nhóm.")
+    if not a.sample and (a.ctgan_epochs != TUY_CHON_MAC_DINH["ctgan_epochs"]
+                         or a.gan_epochs != TUY_CHON_MAC_DINH["gan"]["epochs"]):
+        ap.error("--ctgan-epochs / --gan-epochs chỉ dùng khi chạy thử với --sample")
     t0 = time.time()
     X, y, folds, mf = chuan_bi_goc(a.out_dir, a.sample)
     print(f"folds.csv: {len(folds):,} dòng, sha256 {mf['folds_sha256'][:12]}…", flush=True)
     if not a.validate_only:
-        tc = {**TUY_CHON_MAC_DINH, "ctgan_epochs": a.ctgan_epochs, "gan_mult": a.gan_mult,
-              "rose_n_he_so": a.rose_n_factor, "gan": {**TUY_CHON_MAC_DINH["gan"], "epochs": a.gan_epochs}}
+        tc = {**TUY_CHON_MAC_DINH, "ctgan_epochs": a.ctgan_epochs,
+              "gan": {**TUY_CHON_MAC_DINH["gan"], "epochs": a.gan_epochs}}
         for kt in kts:
             print(f"=== {kt} ===", flush=True)
             xuat_ky_thuat(kt, a.out_dir, X, y, folds, mf, tc, a.sample)

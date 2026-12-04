@@ -20,10 +20,7 @@ from sklearn.svm import LinearSVC
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.utils.class_weight import compute_sample_weight
 
-from cau_hinh import MO_HINH_TORCH, SEED
-
-ALPHA = [0.25, 0.5, 0.75]
-GAMMA = [0, 1, 2, 3]
+from cau_hinh import FOCAL_ALPHA, FOCAL_GAMMA, MLP_BAI_1, MO_HINH_TORCH, SEED, TABNET_BAI_1
 KHONG_GIAN = {
     "decision_tree": {"criterion": ["gini", "entropy"], "max_depth": [4, 5, 6, 7, 8, 10, 12, 15, None],
                       "min_samples_leaf": [1, 10, 25, 50, 100, 200, 400]},
@@ -45,28 +42,31 @@ KHONG_GIAN = {
     "gaussian_nb": {"var_smoothing": [1e-9, 1e-7, 1e-5, 1e-3, 1e-1]},
     "gradient_boosting": {"learning_rate": [0.03, 0.1], "max_iter": [200, 400], "max_leaf_nodes": [15, 31, 63],
                           "min_samples_leaf": [20, 100], "l2_regularization": [0.0, 1.0]},
-    # GIẢ ĐỊNH: kiến trúc các mạng (bài không ghi hoặc sheet chưa có); Focal Loss thêm lưới α × γ
+    # mlp ở đây là MLP của bài 4 (cost-sensitive, bài không công bố tham số → quy trình dò chung của nhóm);
+    # MLP/TabNet của bài 1 (focal) dùng cấu hình cố định bài công bố, xem khong_gian()
     "mlp": {"hidden": [[64, 32], [128, 64]], "lr": [1e-3]},
     "dnn": {"hidden": [[256, 128, 64, 32]], "dropout": [0.1, 0.3], "lr": [1e-3, 3e-4]},
     "cnn_1d": {"channels": [[32, 64]], "dropout": [0.1, 0.3], "lr": [1e-3, 3e-4]},
-    "tabnet": {"n_d": [16], "n_steps": [3], "lr": [2e-2]},
+    "tabnet": {"n_steps": [3], "lr": [2e-2]},  # mặc định pytorch-tabnet (chỉ dùng nếu không phải focal)
 }
 # số cấu hình lấy ngẫu nhiên; mô hình không có ở đây thì dò toàn bộ lưới
 SO_CAU_HINH = {"decision_tree": 40, "random_forest": 12, "xgboost": 12, "lightgbm": 12, "catboost": 8,
                "gradient_boosting": 10}
 
 
-def khong_gian(ten, che_do):
-    kg = dict(KHONG_GIAN[ten])
-    if che_do == "focal" and ten in MO_HINH_TORCH:
-        kg = {**kg, "alpha": ALPHA, "gamma": GAMMA}
-        if ten == "mlp":
-            kg["hidden"] = [[64, 32]]  # GIẢ ĐỊNH: cố định kiến trúc khi dò α × γ để giới hạn thời gian
-    return kg
+def khong_gian(ten, che_do, bai_1=False):
+    """Không gian dò. Bài 1 (focal, hoặc bai_1 = True cho baseline MLP BCE của ma trận): một cấu hình cố định theo
+    bài (MLP/TabNet bài công bố; focal thêm α = 0,25, γ = 2); vẫn chạy 3 fold dò để chọn số epoch."""
+    if (che_do == "focal" or bai_1) and ten in ("mlp", "tabnet"):
+        co_dinh = dict(MLP_BAI_1 if ten == "mlp" else TABNET_BAI_1)
+        if che_do == "focal":
+            co_dinh.update(alpha=FOCAL_ALPHA, gamma=FOCAL_GAMMA)
+        return {k: [v] for k, v in co_dinh.items()}
+    return dict(KHONG_GIAN[ten])
 
 
-def danh_sach_cau_hinh(ten, che_do):
-    kg = khong_gian(ten, che_do)
+def danh_sach_cau_hinh(ten, che_do, bai_1=False):
+    kg = khong_gian(ten, che_do, bai_1)
     if ten in SO_CAU_HINH:
         return list(ParameterSampler(kg, SO_CAU_HINH[ten], random_state=SEED))
     return list(ParameterGrid(kg))
@@ -175,7 +175,7 @@ def _diem_adaboost(md, lr, che_do, X, y, Xv, yv):
     return diem
 
 
-def do_tham_so(ten, che_do, folds, n_jobs=-1):
+def do_tham_so(ten, che_do, folds, n_jobs=-1, bai_1=False):
     """`folds`: hàm trả về lần lượt (X, y, X_kiểm_định, y_kiểm_định). Trả về (tham số tốt nhất, bảng điểm).
 
     Mô hình torch: điểm là PR-AUC tốt nhất khi early stopping; tham số tốt nhất có thêm n_epochs = trung vị số
@@ -191,7 +191,7 @@ def do_tham_so(ten, che_do, folds, n_jobs=-1):
                 delayed(_diem_adaboost)(md, lr, che_do, X, y, Xv, yv)
                 for md in luoi["max_depth"] for lr in luoi["learning_rate"]), [])
         else:
-            ds = danh_sach_cau_hinh(ten, che_do)
+            ds = danh_sach_cau_hinh(ten, che_do, bai_1)
 
             def mot(ts, nj):
                 if ten in MO_HINH_TORCH:

@@ -26,8 +26,8 @@ from pathlib import Path
 
 import numpy as np
 
-from cau_hinh import (BALANCED_DIR, BI_DANH, CO_TOMEK, COST_SENSITIVE, CV_FOLDS, FEATURES, FOCAL, KY_THUAT,
-                      MO_HINH, MO_HINH_BAI_BAO, MO_HINH_CHUNG, MO_HINH_CON, NA, OUT_DIR_V2, RATIO, SEED,
+from cau_hinh import (BALANCED_DIR, BI_DANH, CHI_BAI_BAO, CO_TOMEK, COST_SENSITIVE, CV_FOLDS, FEATURES, FOCAL, KY_THUAT,
+                      MLP_MA_TRAN, MO_HINH, MO_HINH_BAI_BAO, MO_HINH_CHUNG, MO_HINH_CON, NA, OUT_DIR_V2, RATIO, SEED,
                       SINH_MAU, TARGET, TUNE_FOLDS)
 from danh_gia import do_tai_nguong, do_xep_hang, nguong_toi_uu
 from dac_trung import ma_hoa, nap_du_lieu, nap_train, tao_bo_ma_hoa
@@ -121,7 +121,8 @@ class ThiNghiem:
         t0 = time.time()
         path_ts = self.dir / f"{ten}_params.json"
         if not path_ts.exists():
-            tot, bang = do_tham_so(ten, self.che_do, self.folds_do, self.n_jobs)
+            bai_1 = ten == "mlp" and self.nhom == "chung" and self.kt in MLP_MA_TRAN
+            tot, bang = do_tham_so(ten, self.che_do, self.folds_do, self.n_jobs, bai_1)
             ghi_json(path_ts, {"tot_nhat": tot, "bang_do": bang})
         ts = doc_json(path_ts)["tot_nhat"]
         print(f"   {MO_HINH[ten]}: tham số tốt nhất {ts}", flush=True)
@@ -172,9 +173,9 @@ def _tuy_chon_tu_manifest(mf):
     if "ctgan_epochs" in ps:
         tc["ctgan_epochs"] = ps["ctgan_epochs"]
     if "gan" in ps:
-        tc.update(gan=ps["gan"], gan_mult=ps["gan_mult"])
-    if "N_he_so" in ps:
-        tc.update(rose_n_he_so=ps["N_he_so"], rose_p=ps["p"], rose_hmult=ps["hmult"])
+        tc["gan"] = ps["gan"]
+    if "hmult" in ps:
+        tc.update(rose_p=ps["p"], rose_hmult=ps["hmult"])
     return tc
 
 
@@ -182,7 +183,7 @@ def danh_sach_mo_hinh(kt, nhom, chon):
     if nhom == "bai_bao":
         ds = MO_HINH_BAI_BAO[kt]
     else:
-        ds = list(MO_HINH_CHUNG) + (["mlp"] if chon and "mlp" in chon else [])  # MLP tùy chọn trong ma trận
+        ds = list(MO_HINH_CHUNG) + (["mlp"] if kt in MLP_MA_TRAN else [])  # MLP của ma trận (focal + baseline BCE)
     if chon:
         la = set(chon) - set(ds)
         if la:
@@ -208,6 +209,8 @@ def main():
     a = ap.parse_args()
     kt = BI_DANH.get(a.technique, a.technique)
     nhom = "bai_bao" if a.paper_models else "chung"
+    if kt in CHI_BAI_BAO and nhom != "bai_bao":
+        ap.error(f"{kt} chỉ chạy trong nhóm mô hình theo bài báo: thêm --paper-models")
     if nhom == "bai_bao":
         if a.feature_set != "enriched":
             ap.error("--paper-models chỉ dùng bộ enriched")
