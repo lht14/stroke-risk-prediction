@@ -4,12 +4,15 @@
     "brfss_2023_train": "data/cdc_brfss_2023/train.csv",
     "brfss_2023_val": "data/cdc_brfss_2023/val.csv",
     "brfss_2023_test": "data/cdc_brfss_2023/test.csv",
-    "brfss_2023_train_clean": "data/cdc_brfss_2023/train_clean.csv"
+    "brfss_2023_train_clean": "data/cdc_brfss_2023/train_clean.csv",
+    "balanced": "data/balanced"
   },
   "results": {
     "bt1_muc_hat": "results/bt1_muc_hat",
     "bt1_muc_hat_figures": "results/bt1_muc_hat/figures",
     "eda_figures": "results/eda/figures",
-    "mo_hinh_can_bang": "results/mo_hinh_can_bang"
+    "mo_hinh_can_bang": "results/mo_hinh_can_bang",
+    "mo_hinh_tong_hop": "results/mo_hinh_can_bang/tong_hop/ket_qua.csv",
+    "balancing_v2": "results/balancing_v2"
   }
 }
