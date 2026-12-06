@@ -1,0 +1,779 @@
+{
+  "files": {
+    "tune_0": {
+      "rows": 239184,
+      "class_counts": {
+        "0": 119591,
+        "1": 119593
+      },
+      "n_synthetic": 112769,
+      "n_train_part": 126415,
+      "seconds": 5.4,
+      "sha256": "bf483ec4d36d27ffe752dd80e1960ce51112b9e73c7fd3be184bb3c05ea64575",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053981,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 17192,
+            "n_stroke": 225,
+            "ty_le_stroke": 0.0131,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 29816,
+            "n_stroke": 2461,
+            "ty_le_stroke": 0.0825,
+            "chon": true,
+            "n_sinh": 37757
+          },
+          {
+            "cum": 2,
+            "n": 12404,
+            "n_stroke": 1393,
+            "ty_le_stroke": 0.1123,
+            "chon": true,
+            "n_sinh": 61032
+          },
+          {
+            "cum": 3,
+            "n": 19009,
+            "n_stroke": 115,
+            "ty_le_stroke": 0.006,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 4,
+            "n": 9937,
+            "n_stroke": 338,
+            "ty_le_stroke": 0.034,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 5,
+            "n": 6871,
+            "n_stroke": 952,
+            "ty_le_stroke": 0.1386,
+            "chon": true,
+            "n_sinh": 13980
+          },
+          {
+            "cum": 6,
+            "n": 17656,
+            "n_stroke": 857,
+            "ty_le_stroke": 0.0485,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 13530,
+            "n_stroke": 483,
+            "ty_le_stroke": 0.0357,
+            "chon": false,
+            "n_sinh": 0
+          }
+        ]
+      }
+    },
+    "tune_1": {
+      "rows": 239185,
+      "class_counts": {
+        "0": 119591,
+        "1": 119594
+      },
+      "n_synthetic": 112770,
+      "n_train_part": 126415,
+      "seconds": 5.1,
+      "sha256": "a8c48d9f635bab9b77d51c38983a310aa3c206d9d10e72f4b423bd6852a5da6b",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 4,
+        "nguong": 0.053981,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 11869,
+            "n_stroke": 69,
+            "ty_le_stroke": 0.0058,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 17038,
+            "n_stroke": 373,
+            "ty_le_stroke": 0.0219,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 2,
+            "n": 12800,
+            "n_stroke": 1050,
+            "ty_le_stroke": 0.082,
+            "chon": true,
+            "n_sinh": 60717
+          },
+          {
+            "cum": 3,
+            "n": 21850,
+            "n_stroke": 2167,
+            "ty_le_stroke": 0.0992,
+            "chon": true,
+            "n_sinh": 14732
+          },
+          {
+            "cum": 4,
+            "n": 12029,
+            "n_stroke": 1422,
+            "ty_le_stroke": 0.1182,
+            "chon": true,
+            "n_sinh": 37300
+          },
+          {
+            "cum": 5,
+            "n": 16136,
+            "n_stroke": 95,
+            "ty_le_stroke": 0.0059,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 6,
+            "n": 19256,
+            "n_stroke": 760,
+            "ty_le_stroke": 0.0395,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 15437,
+            "n_stroke": 888,
+            "ty_le_stroke": 0.0575,
+            "chon": true,
+            "n_sinh": 21
+          }
+        ]
+      }
+    },
+    "tune_2": {
+      "rows": 239185,
+      "class_counts": {
+        "0": 119592,
+        "1": 119593
+      },
+      "n_synthetic": 112769,
+      "n_train_part": 126416,
+      "seconds": 5.1,
+      "sha256": "0e0228c5154da5e8f8d532e82961b9fd8da8beed33e79b81e948ea06a14086db",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053981,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 10708,
+            "n_stroke": 508,
+            "ty_le_stroke": 0.0474,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 16934,
+            "n_stroke": 1193,
+            "ty_le_stroke": 0.0704,
+            "chon": true,
+            "n_sinh": 5
+          },
+          {
+            "cum": 2,
+            "n": 16640,
+            "n_stroke": 76,
+            "ty_le_stroke": 0.0046,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 15841,
+            "n_stroke": 348,
+            "ty_le_stroke": 0.022,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 4,
+            "n": 15423,
+            "n_stroke": 1869,
+            "ty_le_stroke": 0.1212,
+            "chon": true,
+            "n_sinh": 111422
+          },
+          {
+            "cum": 5,
+            "n": 20342,
+            "n_stroke": 2080,
+            "ty_le_stroke": 0.1023,
+            "chon": true,
+            "n_sinh": 1342
+          },
+          {
+            "cum": 6,
+            "n": 13161,
+            "n_stroke": 328,
+            "ty_le_stroke": 0.0249,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 17367,
+            "n_stroke": 422,
+            "ty_le_stroke": 0.0243,
+            "chon": false,
+            "n_sinh": 0
+          }
+        ]
+      }
+    },
+    "cv_0": {
+      "rows": 287020,
+      "class_counts": {
+        "0": 143509,
+        "1": 143511
+      },
+      "n_synthetic": 135322,
+      "n_train_part": 151698,
+      "seconds": 6.0,
+      "sha256": "0daf429ffb7e22d60a1bc247f17ecb94593fa8859257486c3e5e2113d67db697",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053982,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 23022,
+            "n_stroke": 872,
+            "ty_le_stroke": 0.0379,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 29668,
+            "n_stroke": 2843,
+            "ty_le_stroke": 0.0958,
+            "chon": true,
+            "n_sinh": 58330
+          },
+          {
+            "cum": 2,
+            "n": 11643,
+            "n_stroke": 429,
+            "ty_le_stroke": 0.0368,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 19118,
+            "n_stroke": 112,
+            "ty_le_stroke": 0.0059,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 4,
+            "n": 8229,
+            "n_stroke": 1076,
+            "ty_le_stroke": 0.1308,
+            "chon": true,
+            "n_sinh": 12442
+          },
+          {
+            "cum": 5,
+            "n": 24428,
+            "n_stroke": 1023,
+            "ty_le_stroke": 0.0419,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 6,
+            "n": 21496,
+            "n_stroke": 213,
+            "ty_le_stroke": 0.0099,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 14094,
+            "n_stroke": 1621,
+            "ty_le_stroke": 0.115,
+            "chon": true,
+            "n_sinh": 64550
+          }
+        ]
+      }
+    },
+    "cv_1": {
+      "rows": 287019,
+      "class_counts": {
+        "0": 143509,
+        "1": 143510
+      },
+      "n_synthetic": 135321,
+      "n_train_part": 151698,
+      "seconds": 6.2,
+      "sha256": "dc706675e47a8c4a1da8e39b336c77c8d5d3e50e789763eeeaecbb573f640061",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 4,
+        "nguong": 0.053982,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 21241,
+            "n_stroke": 1154,
+            "ty_le_stroke": 0.0543,
+            "chon": true,
+            "n_sinh": 115
+          },
+          {
+            "cum": 1,
+            "n": 12484,
+            "n_stroke": 419,
+            "ty_le_stroke": 0.0336,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 2,
+            "n": 8187,
+            "n_stroke": 1081,
+            "ty_le_stroke": 0.132,
+            "chon": true,
+            "n_sinh": 17317
+          },
+          {
+            "cum": 3,
+            "n": 26881,
+            "n_stroke": 2641,
+            "ty_le_stroke": 0.0982,
+            "chon": true,
+            "n_sinh": 63145
+          },
+          {
+            "cum": 4,
+            "n": 21108,
+            "n_stroke": 93,
+            "ty_le_stroke": 0.0044,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 5,
+            "n": 24521,
+            "n_stroke": 859,
+            "ty_le_stroke": 0.035,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 6,
+            "n": 13526,
+            "n_stroke": 1538,
+            "ty_le_stroke": 0.1137,
+            "chon": true,
+            "n_sinh": 54744
+          },
+          {
+            "cum": 7,
+            "n": 23750,
+            "n_stroke": 404,
+            "ty_le_stroke": 0.017,
+            "chon": false,
+            "n_sinh": 0
+          }
+        ]
+      }
+    },
+    "cv_2": {
+      "rows": 287023,
+      "class_counts": {
+        "0": 143510,
+        "1": 143513
+      },
+      "n_synthetic": 135325,
+      "n_train_part": 151698,
+      "seconds": 5.9,
+      "sha256": "7be066fbb648a0b96b5242217ab8fb9f91cd7751224b14e2e30fdc7e8fe80475",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 4,
+        "nguong": 0.053976,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 23159,
+            "n_stroke": 120,
+            "ty_le_stroke": 0.0052,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 20085,
+            "n_stroke": 1813,
+            "ty_le_stroke": 0.0903,
+            "chon": true,
+            "n_sinh": 11701
+          },
+          {
+            "cum": 2,
+            "n": 13098,
+            "n_stroke": 401,
+            "ty_le_stroke": 0.0306,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 8550,
+            "n_stroke": 1136,
+            "ty_le_stroke": 0.1329,
+            "chon": true,
+            "n_sinh": 45301
+          },
+          {
+            "cum": 4,
+            "n": 26100,
+            "n_stroke": 811,
+            "ty_le_stroke": 0.0311,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 5,
+            "n": 19856,
+            "n_stroke": 1755,
+            "ty_le_stroke": 0.0884,
+            "chon": true,
+            "n_sinh": 5194
+          },
+          {
+            "cum": 6,
+            "n": 13748,
+            "n_stroke": 1493,
+            "ty_le_stroke": 0.1086,
+            "chon": true,
+            "n_sinh": 73129
+          },
+          {
+            "cum": 7,
+            "n": 27102,
+            "n_stroke": 659,
+            "ty_le_stroke": 0.0243,
+            "chon": false,
+            "n_sinh": 0
+          }
+        ]
+      }
+    },
+    "cv_3": {
+      "rows": 287021,
+      "class_counts": {
+        "0": 143510,
+        "1": 143511
+      },
+      "n_synthetic": 135322,
+      "n_train_part": 151699,
+      "seconds": 5.9,
+      "sha256": "9f6c8a71722a946d70d3defc8679dadca2aeec8642065feff8b09c3aa260ec0c",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053982,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 16965,
+            "n_stroke": 751,
+            "ty_le_stroke": 0.0443,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 26489,
+            "n_stroke": 2674,
+            "ty_le_stroke": 0.1009,
+            "chon": true,
+            "n_sinh": 76081
+          },
+          {
+            "cum": 2,
+            "n": 26651,
+            "n_stroke": 143,
+            "ty_le_stroke": 0.0054,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 12956,
+            "n_stroke": 425,
+            "ty_le_stroke": 0.0328,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 4,
+            "n": 25684,
+            "n_stroke": 756,
+            "ty_le_stroke": 0.0294,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 5,
+            "n": 8207,
+            "n_stroke": 1077,
+            "ty_le_stroke": 0.1312,
+            "chon": true,
+            "n_sinh": 17391
+          },
+          {
+            "cum": 6,
+            "n": 21423,
+            "n_stroke": 847,
+            "ty_le_stroke": 0.0395,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 13324,
+            "n_stroke": 1516,
+            "ty_le_stroke": 0.1138,
+            "chon": true,
+            "n_sinh": 41850
+          }
+        ]
+      }
+    },
+    "cv_4": {
+      "rows": 287022,
+      "class_counts": {
+        "0": 143510,
+        "1": 143512
+      },
+      "n_synthetic": 135323,
+      "n_train_part": 151699,
+      "seconds": 7.5,
+      "sha256": "c21e660c73766480c78e217c20ab7c2d984c8074f13f58f79b647a5b895267ee",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053982,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 19591,
+            "n_stroke": 206,
+            "ty_le_stroke": 0.0105,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 1,
+            "n": 25317,
+            "n_stroke": 2529,
+            "ty_le_stroke": 0.0999,
+            "chon": true,
+            "n_sinh": 56031
+          },
+          {
+            "cum": 2,
+            "n": 21891,
+            "n_stroke": 922,
+            "ty_le_stroke": 0.0421,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 8019,
+            "n_stroke": 1074,
+            "ty_le_stroke": 0.1339,
+            "chon": true,
+            "n_sinh": 17416
+          },
+          {
+            "cum": 4,
+            "n": 13863,
+            "n_stroke": 1533,
+            "ty_le_stroke": 0.1106,
+            "chon": true,
+            "n_sinh": 61876
+          },
+          {
+            "cum": 5,
+            "n": 25074,
+            "n_stroke": 1283,
+            "ty_le_stroke": 0.0512,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 6,
+            "n": 26022,
+            "n_stroke": 214,
+            "ty_le_stroke": 0.0082,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 11922,
+            "n_stroke": 428,
+            "ty_le_stroke": 0.0359,
+            "chon": false,
+            "n_sinh": 0
+          }
+        ]
+      }
+    },
+    "full": {
+      "rows": 358775,
+      "class_counts": {
+        "0": 179387,
+        "1": 179388
+      },
+      "n_synthetic": 169152,
+      "n_train_part": 189623,
+      "seconds": 13.5,
+      "sha256": "466c7d53442e86d364e9cec555556d1bcc208598699547f9881febe9b6449739",
+      "clusters": {
+        "so_cum": 8,
+        "so_cum_chon": 3,
+        "nguong": 0.053981,
+        "cum": [
+          {
+            "cum": 0,
+            "n": 18931,
+            "n_stroke": 1572,
+            "ty_le_stroke": 0.083,
+            "chon": true,
+            "n_sinh": 107890
+          },
+          {
+            "cum": 1,
+            "n": 25684,
+            "n_stroke": 1234,
+            "ty_le_stroke": 0.048,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 2,
+            "n": 31264,
+            "n_stroke": 197,
+            "ty_le_stroke": 0.0063,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 3,
+            "n": 19974,
+            "n_stroke": 848,
+            "ty_le_stroke": 0.0425,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 4,
+            "n": 21434,
+            "n_stroke": 251,
+            "ty_le_stroke": 0.0117,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 5,
+            "n": 18058,
+            "n_stroke": 2096,
+            "ty_le_stroke": 0.1161,
+            "chon": true,
+            "n_sinh": 51986
+          },
+          {
+            "cum": 6,
+            "n": 24916,
+            "n_stroke": 1017,
+            "ty_le_stroke": 0.0408,
+            "chon": false,
+            "n_sinh": 0
+          },
+          {
+            "cum": 7,
+            "n": 29362,
+            "n_stroke": 3021,
+            "ty_le_stroke": 0.1029,
+            "chon": true,
+            "n_sinh": 9276
+          }
+        ]
+      }
+    }
+  },
+  "technique": "kmeans_smote",
+  "paper": "Aouragh, Bahaj, Toufik, 2025",
+  "params": {
+    "ratio": 1.0,
+    "seed": 42
+  },
+  "sources": {
+    "k_neighbors = 2, 8 cụm MiniBatchKMeans, 1:1": "mặc định thư viện (imblearn)",
+    "cluster_balance_threshold = tỉ lệ đột quỵ của phần huấn luyện": "lệch có chủ đích ('auto' ≈ 0,45: không cụm nào đạt với 5,4% đột quỵ)",
+    "sinh trên 17 thuộc tính raw rồi giải mã": "lệch có chủ đích"
+  },
+  "seed": 42,
+  "sample": null,
+  "git_commit": "856ab0f1be4a5fce4d7872935fc68e9f2df49f21",
+  "git_dirty": false,
+  "train_clean_sha256": "bd14fae707dd7e316dbc4246b84bcf0770f911a073e5c6abb356f0fd728efaab",
+  "folds_sha256": "e3fbfb60dbfa66561b9b11943315980d7c5cb5d3249498bb9f3f1ee814231bdc",
+  "device": {
+    "loai": "cpu",
+    "ten": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "so_luong": 12
+  },
+  "libraries": {
+    "python": "3.13.15",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "ctgan": "0.13.0",
+    "xgboost": null,
+    "lightgbm": null,
+    "catboost": null,
+    "pytorch_tabnet": null
+  },
+  "total_seconds": 60.6
+}

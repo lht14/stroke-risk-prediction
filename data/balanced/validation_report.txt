@@ -1,0 +1,92 @@
+Kiểm tra D:\Cpp\stroke-risk-prediction\data\balanced
+folds.csv: 189,623 dòng, sha256 e3fbfb60dbfa66561b9b11943315980d7c5cb5d3249498bb9f3f1ee814231bdc
+
+[smote_nc] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_1: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_2: 239,184 dòng, lớp {'0': 119592, '1': 119592}, tổng hợp 112,768
+  OK   cv_0: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_1: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_2: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,322
+  OK   cv_3: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   cv_4: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   full: 358,774 dòng, lớp {'0': 179387, '1': 179387}, tổng hợp 169,151
+
+[kmeans_smote] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 239,184 dòng, lớp {'0': 119591, '1': 119593}, tổng hợp 112,769, cụm chọn 3/8
+  OK   tune_1: 239,185 dòng, lớp {'0': 119591, '1': 119594}, tổng hợp 112,770, cụm chọn 4/8
+  OK   tune_2: 239,185 dòng, lớp {'0': 119592, '1': 119593}, tổng hợp 112,769, cụm chọn 3/8
+  OK   cv_0: 287,020 dòng, lớp {'0': 143509, '1': 143511}, tổng hợp 135,322, cụm chọn 3/8
+  OK   cv_1: 287,019 dòng, lớp {'0': 143509, '1': 143510}, tổng hợp 135,321, cụm chọn 4/8
+  OK   cv_2: 287,023 dòng, lớp {'0': 143510, '1': 143513}, tổng hợp 135,325, cụm chọn 4/8
+  OK   cv_3: 287,021 dòng, lớp {'0': 143510, '1': 143511}, tổng hợp 135,322, cụm chọn 3/8
+  OK   cv_4: 287,022 dòng, lớp {'0': 143510, '1': 143512}, tổng hợp 135,323, cụm chọn 3/8
+  OK   full: 358,775 dòng, lớp {'0': 179387, '1': 179388}, tổng hợp 169,152, cụm chọn 3/8
+
+[rose_tomek] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 126,415 dòng, lớp {'0': 63163, '1': 63252}, tổng hợp 126,415, keep_raw={'0': 60759, '1': 63252}, keep_enriched={'0': 60620, '1': 63252}
+  OK   tune_1: 126,415 dòng, lớp {'0': 63163, '1': 63252}, tổng hợp 126,415, keep_raw={'0': 60784, '1': 63252}, keep_enriched={'0': 60668, '1': 63252}
+  OK   tune_2: 126,416 dòng, lớp {'0': 63164, '1': 63252}, tổng hợp 126,416, keep_raw={'0': 60737, '1': 63252}, keep_enriched={'0': 60581, '1': 63252}
+  OK   cv_0: 151,698 dòng, lớp {'0': 75645, '1': 76053}, tổng hợp 151,698, keep_raw={'0': 72692, '1': 76053}, keep_enriched={'0': 72496, '1': 76053}
+  OK   cv_1: 151,698 dòng, lớp {'0': 75645, '1': 76053}, tổng hợp 151,698, keep_raw={'0': 72604, '1': 76053}, keep_enriched={'0': 72431, '1': 76053}
+  OK   cv_2: 151,698 dòng, lớp {'0': 75645, '1': 76053}, tổng hợp 151,698, keep_raw={'0': 72593, '1': 76053}, keep_enriched={'0': 72394, '1': 76053}
+  OK   cv_3: 151,699 dòng, lớp {'0': 75646, '1': 76053}, tổng hợp 151,699, keep_raw={'0': 72574, '1': 76053}, keep_enriched={'0': 72348, '1': 76053}
+  OK   cv_4: 151,699 dòng, lớp {'0': 75646, '1': 76053}, tổng hợp 151,699, keep_raw={'0': 72607, '1': 76053}, keep_enriched={'0': 72410, '1': 76053}
+  OK   full: 189,623 dòng, lớp {'0': 94600, '1': 95023}, tổng hợp 189,623, keep_raw={'0': 90677, '1': 95023}, keep_enriched={'0': 90456, '1': 95023}
+
+[rose_tomek_oversample] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767, keep_raw={'0': 115982, '1': 119591}, keep_enriched={'0': 115716, '1': 119591}
+  OK   tune_1: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767, keep_raw={'0': 116017, '1': 119591}, keep_enriched={'0': 115791, '1': 119591}
+  OK   tune_2: 239,184 dòng, lớp {'0': 119592, '1': 119592}, tổng hợp 112,768, keep_raw={'0': 115954, '1': 119592}, keep_enriched={'0': 115705, '1': 119592}
+  OK   cv_0: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320, keep_raw={'0': 139200, '1': 143509}, keep_enriched={'0': 138953, '1': 143509}
+  OK   cv_1: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320, keep_raw={'0': 139043, '1': 143509}, keep_enriched={'0': 138760, '1': 143509}
+  OK   cv_2: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,322, keep_raw={'0': 139087, '1': 143510}, keep_enriched={'0': 138756, '1': 143510}
+  OK   cv_3: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321, keep_raw={'0': 139047, '1': 143510}, keep_enriched={'0': 138802, '1': 143510}
+  OK   cv_4: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321, keep_raw={'0': 139170, '1': 143510}, keep_enriched={'0': 138855, '1': 143510}
+  OK   full: 358,774 dòng, lớp {'0': 179387, '1': 179387}, tổng hợp 169,151, keep_raw={'0': 173752, '1': 179387}, keep_enriched={'0': 173361, '1': 179387}
+
+[ctgan] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_1: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_2: 239,184 dòng, lớp {'0': 119592, '1': 119592}, tổng hợp 112,768
+  OK   cv_0: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_1: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_2: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,322
+  OK   cv_3: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   cv_4: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   full: 358,774 dòng, lớp {'0': 179387, '1': 179387}, tổng hợp 169,151
+
+[gan] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_1: 239,182 dòng, lớp {'0': 119591, '1': 119591}, tổng hợp 112,767
+  OK   tune_2: 239,184 dòng, lớp {'0': 119592, '1': 119592}, tổng hợp 112,768
+  OK   cv_0: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_1: 287,018 dòng, lớp {'0': 143509, '1': 143509}, tổng hợp 135,320
+  OK   cv_2: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,322
+  OK   cv_3: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   cv_4: 287,020 dòng, lớp {'0': 143510, '1': 143510}, tổng hợp 135,321
+  OK   full: 358,774 dòng, lớp {'0': 179387, '1': 179387}, tổng hợp 169,151
+
+[gan_x3] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  OK   tune_0: 140,063 dòng, lớp {'0': 119591, '1': 20472}, tổng hợp 13,648
+  OK   tune_1: 140,063 dòng, lớp {'0': 119591, '1': 20472}, tổng hợp 13,648
+  OK   tune_2: 140,064 dòng, lớp {'0': 119592, '1': 20472}, tổng hợp 13,648
+  OK   cv_0: 168,076 dòng, lớp {'0': 143509, '1': 24567}, tổng hợp 16,378
+  OK   cv_1: 168,076 dòng, lớp {'0': 143509, '1': 24567}, tổng hợp 16,378
+  OK   cv_2: 168,074 dòng, lớp {'0': 143510, '1': 24564}, tổng hợp 16,376
+  OK   cv_3: 168,077 dòng, lớp {'0': 143510, '1': 24567}, tổng hợp 16,378
+  OK   cv_4: 168,077 dòng, lớp {'0': 143510, '1': 24567}, tổng hợp 16,378
+  OK   full: 210,095 dòng, lớp {'0': 179387, '1': 30708}, tổng hợp 20,472
+
+[ctgan_smotenc_focal] commit 856ab0f1be4a5fce4d7872935fc68e9f2df49f21, thiết bị Tesla T4
+  OK   tune_0: 462,228 dòng, lớp {'0': 231114, '1': 231114}, tổng hợp 335,813
+  OK   tune_1: 452,354 dòng, lớp {'0': 226177, '1': 226177}, tổng hợp 325,939
+  OK   tune_2: 476,308 dòng, lớp {'0': 238154, '1': 238154}, tổng hợp 349,892
+  OK   cv_0: 576,164 dòng, lớp {'0': 288082, '1': 288082}, tổng hợp 424,466
+  OK   cv_1: 573,564 dòng, lớp {'0': 286782, '1': 286782}, tổng hợp 421,866
+  OK   cv_2: 573,078 dòng, lớp {'0': 286539, '1': 286539}, tổng hợp 421,380
+  OK   cv_3: 564,802 dòng, lớp {'0': 282401, '1': 282401}, tổng hợp 413,103
+  OK   cv_4: 571,312 dòng, lớp {'0': 285656, '1': 285656}, tổng hợp 419,613
+  OK   full: 708,210 dòng, lớp {'0': 354105, '1': 354105}, tổng hợp 518,587
+
+Tổng: 0 lỗi
