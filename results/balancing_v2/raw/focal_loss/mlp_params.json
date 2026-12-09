@@ -1,0 +1,36 @@
+{
+  "tot_nhat": {
+    "alpha": 0.25,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "gamma": 2.0,
+    "hidden": [
+      64
+    ],
+    "lr": 0.001,
+    "max_epochs": 50,
+    "patience": 5,
+    "n_epochs": 5
+  },
+  "bang_do": [
+    {
+      "alpha": 0.25,
+      "batch_size": 32,
+      "dropout": 0.2,
+      "gamma": 2.0,
+      "hidden": [
+        64
+      ],
+      "lr": 0.001,
+      "max_epochs": 50,
+      "patience": 5,
+      "PR_AUC_mean": 0.18230768282689466,
+      "PR_AUC_std": 0.0013289255730124276,
+      "best_epochs": [
+        5,
+        9,
+        4
+      ]
+    }
+  ]
+}

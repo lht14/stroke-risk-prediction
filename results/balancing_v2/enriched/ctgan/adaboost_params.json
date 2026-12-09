@@ -1,0 +1,429 @@
+{
+  "tot_nhat": {
+    "max_depth": 1,
+    "learning_rate": 0.05,
+    "n_estimators": 300
+  },
+  "bang_do": [
+    {
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.15134447576188595,
+      "PR_AUC_std": 0.004677018220255731
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1508829289650266,
+      "PR_AUC_std": 0.006095954555831856
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.1,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.15078101416053924,
+      "PR_AUC_std": 0.0036699102840000164
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.15065548397878106,
+      "PR_AUC_std": 0.0062033320422674645
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.3,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.15031988105461502,
+      "PR_AUC_std": 0.003285546781703388
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1502655113019646,
+      "PR_AUC_std": 0.00535765007616932
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.1,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.15007400191387935,
+      "PR_AUC_std": 0.004938205319799019
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.15003769410970516,
+      "PR_AUC_std": 0.005244792176317465
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1498656305982455,
+      "PR_AUC_std": 0.00510214389053571
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.1,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.14907651700661712,
+      "PR_AUC_std": 0.00336571136820538
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.14807060384129372,
+      "PR_AUC_std": 0.0038759458804335403
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.3,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1476517443052671,
+      "PR_AUC_std": 0.0028720011663918485
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.14751130715302738,
+      "PR_AUC_std": 0.007005588393024148
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.1471856397993861,
+      "PR_AUC_std": 0.006519575154478028
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.14714196831166407,
+      "PR_AUC_std": 0.004489114972252407
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.1,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.14658277298079556,
+      "PR_AUC_std": 0.004652933753940296
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.14649020067060495,
+      "PR_AUC_std": 0.005783956414823505
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1454539565656312,
+      "PR_AUC_std": 0.005786756619184169
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.14509259313055367,
+      "PR_AUC_std": 0.005420560593080534
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.1450866380519166,
+      "PR_AUC_std": 0.006626300938427743
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.5,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.14488600805857366,
+      "PR_AUC_std": 0.0036211089403177157
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.14458993018758853,
+      "PR_AUC_std": 0.007166747111151889
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.3,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.14400414866319353,
+      "PR_AUC_std": 0.0032269012300556107
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.3,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.14295047098583738,
+      "PR_AUC_std": 0.008463428772262341
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.14217215777979356,
+      "PR_AUC_std": 0.007200903911732045
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.3,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.14161008086296978,
+      "PR_AUC_std": 0.0037735457455870943
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.5,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1415183480891407,
+      "PR_AUC_std": 0.004121418556756092
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.1413455895697743,
+      "PR_AUC_std": 0.0062152129721369425
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1400403727424057,
+      "PR_AUC_std": 0.006431086166178512
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.5,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1392708687288123,
+      "PR_AUC_std": 0.00401135280331589
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.3,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1384292684450608,
+      "PR_AUC_std": 0.008506824806516652
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.3,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.1380172905784812,
+      "PR_AUC_std": 0.004963967154758051
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.05,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.1378981711887367,
+      "PR_AUC_std": 0.00634691426487846
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 0.5,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.13722881532620582,
+      "PR_AUC_std": 0.003925963621451241
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.13716645287899173,
+      "PR_AUC_std": 0.007415163109874822
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.3,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1361345756426002,
+      "PR_AUC_std": 0.00899935421239446
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.5,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.13600411536217819,
+      "PR_AUC_std": 0.006615134572416638
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.5,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.13535110085241628,
+      "PR_AUC_std": 0.006556444323216326
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 1.0,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.1353100431482837,
+      "PR_AUC_std": 0.006851716677200215
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.3,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.13508137213973206,
+      "PR_AUC_std": 0.00823018383537002
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.3,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1350620205352925,
+      "PR_AUC_std": 0.005403580754351477
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 1.0,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1337536632055559,
+      "PR_AUC_std": 0.0058564037761717055
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 1.0,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.13370887480560775,
+      "PR_AUC_std": 0.0066551300595042865
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.5,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.13280858060971804,
+      "PR_AUC_std": 0.007173297556994587
+    },
+    {
+      "max_depth": 1,
+      "learning_rate": 1.0,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.13245863570271502,
+      "PR_AUC_std": 0.005486660158091955
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.5,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.13224978586541677,
+      "PR_AUC_std": 0.0035395029347649242
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.3,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1316468810551856,
+      "PR_AUC_std": 0.004382855048913436
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 0.5,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.13133357929032002,
+      "PR_AUC_std": 0.0076643878453849235
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.5,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.12981340559560176,
+      "PR_AUC_std": 0.003589884870827586
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.3,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.12946131650275153,
+      "PR_AUC_std": 0.005442047023288552
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 1.0,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.12927056858195507,
+      "PR_AUC_std": 0.008016546755043605
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 1.0,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.12863791290235274,
+      "PR_AUC_std": 0.007214888831702376
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.5,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.12695566882790885,
+      "PR_AUC_std": 0.004837120926487084
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 1.0,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.1259559095241485,
+      "PR_AUC_std": 0.007473054084128468
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.5,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.12499231157009609,
+      "PR_AUC_std": 0.004711343781056222
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 1.0,
+      "n_estimators": 50,
+      "PR_AUC_mean": 0.12429614738276225,
+      "PR_AUC_std": 0.005414163299805083
+    },
+    {
+      "max_depth": 2,
+      "learning_rate": 1.0,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.12384115537285123,
+      "PR_AUC_std": 0.008445372592704505
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 1.0,
+      "n_estimators": 100,
+      "PR_AUC_mean": 0.1216255073461802,
+      "PR_AUC_std": 0.004770381534747286
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 1.0,
+      "n_estimators": 200,
+      "PR_AUC_mean": 0.11871453509407846,
+      "PR_AUC_std": 0.005558543758410847
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 1.0,
+      "n_estimators": 300,
+      "PR_AUC_mean": 0.1179483358670409,
+      "PR_AUC_std": 0.004897496939309648
+    }
+  ]
+}

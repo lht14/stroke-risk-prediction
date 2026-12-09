@@ -1,0 +1,74 @@
+{
+  "tot_nhat": {
+    "learning_rate": 0.03,
+    "l2_leaf_reg": 10,
+    "iterations": 300,
+    "depth": 6
+  },
+  "bang_do": [
+    {
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 10,
+      "iterations": 300,
+      "depth": 6,
+      "PR_AUC_mean": 0.1839435322985196,
+      "PR_AUC_std": 0.002973244929860712
+    },
+    {
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 1,
+      "iterations": 300,
+      "depth": 6,
+      "PR_AUC_mean": 0.18324859744665675,
+      "PR_AUC_std": 0.002417479229868399
+    },
+    {
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 3,
+      "iterations": 300,
+      "depth": 8,
+      "PR_AUC_mean": 0.1816906792263017,
+      "PR_AUC_std": 0.0017933888788807752
+    },
+    {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 1,
+      "iterations": 300,
+      "depth": 6,
+      "PR_AUC_mean": 0.18049477181171678,
+      "PR_AUC_std": 0.001812443132091097
+    },
+    {
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 1,
+      "iterations": 600,
+      "depth": 8,
+      "PR_AUC_mean": 0.17685222742097562,
+      "PR_AUC_std": 0.0025719952718399413
+    },
+    {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 3,
+      "iterations": 600,
+      "depth": 6,
+      "PR_AUC_mean": 0.17357898917049863,
+      "PR_AUC_std": 0.0012833203899246658
+    },
+    {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 10,
+      "iterations": 600,
+      "depth": 8,
+      "PR_AUC_mean": 0.16205449284713988,
+      "PR_AUC_std": 0.003207907874304789
+    },
+    {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 1,
+      "iterations": 600,
+      "depth": 8,
+      "PR_AUC_mean": 0.15245914052271803,
+      "PR_AUC_std": 0.0018209757235358416
+    }
+  ]
+}

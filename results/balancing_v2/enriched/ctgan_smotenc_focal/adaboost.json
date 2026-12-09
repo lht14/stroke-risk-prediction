@@ -1,0 +1,7 @@
+{
+  "ky_thuat": "ctgan_smotenc_focal",
+  "mo_hinh": "adaboost",
+  "feature_set": "enriched",
+  "model_group": "chung",
+  "na": true
+}

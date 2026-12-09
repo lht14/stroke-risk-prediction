@@ -1,0 +1,7 @@
+{
+  "ky_thuat": "focal_loss",
+  "mo_hinh": "stacking",
+  "feature_set": "raw",
+  "model_group": "chung",
+  "na": true
+}

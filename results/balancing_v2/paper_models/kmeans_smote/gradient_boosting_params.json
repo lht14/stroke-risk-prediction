@@ -1,0 +1,101 @@
+{
+  "tot_nhat": {
+    "min_samples_leaf": 100,
+    "max_leaf_nodes": 31,
+    "max_iter": 200,
+    "learning_rate": 0.03,
+    "l2_regularization": 1.0
+  },
+  "bang_do": [
+    {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 31,
+      "max_iter": 200,
+      "learning_rate": 0.03,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.15008219122849908,
+      "PR_AUC_std": 0.002005094048302584
+    },
+    {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "learning_rate": 0.03,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.15000656875533036,
+      "PR_AUC_std": 0.0020703984437157
+    },
+    {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 63,
+      "max_iter": 200,
+      "learning_rate": 0.03,
+      "l2_regularization": 0.0,
+      "PR_AUC_mean": 0.14979737477266603,
+      "PR_AUC_std": 0.0019353574377830088
+    },
+    {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "learning_rate": 0.03,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.14970343220635696,
+      "PR_AUC_std": 0.001913446184954772
+    },
+    {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 31,
+      "max_iter": 200,
+      "learning_rate": 0.03,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.14961482286750163,
+      "PR_AUC_std": 0.001796598442239635
+    },
+    {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.14766035187322799,
+      "PR_AUC_std": 0.002682487468696346
+    },
+    {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "l2_regularization": 0.0,
+      "PR_AUC_mean": 0.14714206809711106,
+      "PR_AUC_std": 0.0021002335947553604
+    },
+    {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 15,
+      "max_iter": 400,
+      "learning_rate": 0.1,
+      "l2_regularization": 0.0,
+      "PR_AUC_mean": 0.14595949191940205,
+      "PR_AUC_std": 0.0027350585445431366
+    },
+    {
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 15,
+      "max_iter": 400,
+      "learning_rate": 0.1,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.14567005848457723,
+      "PR_AUC_std": 0.0028465398862965586
+    },
+    {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 63,
+      "max_iter": 200,
+      "learning_rate": 0.1,
+      "l2_regularization": 1.0,
+      "PR_AUC_mean": 0.1452292646821152,
+      "PR_AUC_std": 0.0035910646187891763
+    }
+  ]
+}

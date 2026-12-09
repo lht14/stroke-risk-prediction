@@ -1,0 +1,38 @@
+{
+  "config": {
+    "technique": "ctgan",
+    "feature_set": "raw",
+    "model_group": "chung",
+    "sample": null,
+    "seed": 42,
+    "ratio": 1.0,
+    "cv": 5,
+    "tune_folds": 3,
+    "folds_sha256": "e3fbfb60dbfa66561b9b11943315980d7c5cb5d3249498bb9f3f1ee814231bdc",
+    "train_clean_sha256": "bd14fae707dd7e316dbc4246b84bcf0770f911a073e5c6abb356f0fd728efaab",
+    "balanced_manifest": "D:\\Cpp\\stroke-risk-prediction\\data\\balanced\\ctgan\\manifest.json",
+    "balanced_manifest_sha256": "9ce20336f3b76d128656ece02a1995a87724892b5ca16b05ffb0770d62c6d019",
+    "inline": false,
+    "git_commit": "08864c6995b1d77e7082cae4ea98d4e0a428baa0"
+  },
+  "git_dirty": false,
+  "device": {
+    "loai": "cpu",
+    "ten": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "so_luong": 12
+  },
+  "libraries": {
+    "python": "3.13.15",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "ctgan": "0.13.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "pytorch_tabnet": "?"
+  }
+}

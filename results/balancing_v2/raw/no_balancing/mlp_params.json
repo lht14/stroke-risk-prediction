@@ -1,0 +1,32 @@
+{
+  "tot_nhat": {
+    "batch_size": 32,
+    "dropout": 0.2,
+    "hidden": [
+      64
+    ],
+    "lr": 0.001,
+    "max_epochs": 50,
+    "patience": 5,
+    "n_epochs": 9
+  },
+  "bang_do": [
+    {
+      "batch_size": 32,
+      "dropout": 0.2,
+      "hidden": [
+        64
+      ],
+      "lr": 0.001,
+      "max_epochs": 50,
+      "patience": 5,
+      "PR_AUC_mean": 0.18288216951153613,
+      "PR_AUC_std": 0.0009439295002362353,
+      "best_epochs": [
+        9,
+        9,
+        4
+      ]
+    }
+  ]
+}

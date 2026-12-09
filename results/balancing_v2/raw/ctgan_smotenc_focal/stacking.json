@@ -1,0 +1,7 @@
+{
+  "ky_thuat": "ctgan_smotenc_focal",
+  "mo_hinh": "stacking",
+  "feature_set": "raw",
+  "model_group": "chung",
+  "na": true
+}

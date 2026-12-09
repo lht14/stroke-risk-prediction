@@ -1,0 +1,32 @@
+{
+  "tot_nhat": {
+    "var_smoothing": 0.1
+  },
+  "bang_do": [
+    {
+      "var_smoothing": 0.1,
+      "PR_AUC_mean": 0.16660212446384084,
+      "PR_AUC_std": 0.0028184770411202376
+    },
+    {
+      "var_smoothing": 0.001,
+      "PR_AUC_mean": 0.15159463021712352,
+      "PR_AUC_std": 0.003444709426607885
+    },
+    {
+      "var_smoothing": 1e-09,
+      "PR_AUC_mean": 0.15081959003696085,
+      "PR_AUC_std": 0.003724518022521629
+    },
+    {
+      "var_smoothing": 1e-05,
+      "PR_AUC_mean": 0.15081213077441813,
+      "PR_AUC_std": 0.003746446036588172
+    },
+    {
+      "var_smoothing": 1e-07,
+      "PR_AUC_mean": 0.1508037973050866,
+      "PR_AUC_std": 0.003741681273217296
+    }
+  ]
+}

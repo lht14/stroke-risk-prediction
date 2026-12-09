@@ -1,0 +1,132 @@
+{
+  "tot_nhat": {
+    "subsample": 0.8,
+    "n_estimators": 200,
+    "min_child_weight": 20,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "colsample_bytree": 0.6
+  },
+  "bang_do": [
+    {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "min_child_weight": 20,
+      "max_depth": 4,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.6,
+      "PR_AUC_mean": 0.1761980937728295,
+      "PR_AUC_std": 0.003987259971588296
+    },
+    {
+      "subsample": 1.0,
+      "n_estimators": 400,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.17414227472265933,
+      "PR_AUC_std": 0.0035640104339632
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 800,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.17232776991214574,
+      "PR_AUC_std": 0.002942253653519757
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 800,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.17223694033510453,
+      "PR_AUC_std": 0.002874682556832835
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.17136734029074926,
+      "PR_AUC_std": 0.003728460994717781
+    },
+    {
+      "subsample": 1.0,
+      "n_estimators": 400,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.6,
+      "PR_AUC_mean": 0.17045605323909782,
+      "PR_AUC_std": 0.0026637669561302077
+    },
+    {
+      "subsample": 1.0,
+      "n_estimators": 400,
+      "min_child_weight": 20,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.1680272367056825,
+      "PR_AUC_std": 0.003026370504230256
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 400,
+      "min_child_weight": 20,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0,
+      "PR_AUC_mean": 0.16572558916071475,
+      "PR_AUC_std": 0.0013863795000991408
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 800,
+      "min_child_weight": 20,
+      "max_depth": 8,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.6,
+      "PR_AUC_mean": 0.1564903172539496,
+      "PR_AUC_std": 0.0014031843882145556
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "min_child_weight": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0,
+      "PR_AUC_mean": 0.15077423082622787,
+      "PR_AUC_std": 0.0021543165593691737
+    },
+    {
+      "subsample": 1.0,
+      "n_estimators": 800,
+      "min_child_weight": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8,
+      "PR_AUC_mean": 0.13693489613136894,
+      "PR_AUC_std": 0.00044528486170189
+    },
+    {
+      "subsample": 0.8,
+      "n_estimators": 800,
+      "min_child_weight": 5,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "colsample_bytree": 1.0,
+      "PR_AUC_mean": 0.13257623254466508,
+      "PR_AUC_std": 0.0011769050721340732
+    }
+  ]
+}

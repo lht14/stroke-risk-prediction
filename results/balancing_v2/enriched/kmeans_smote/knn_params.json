@@ -1,0 +1,233 @@
+{
+  "tot_nhat": {
+    "n_neighbors": 801,
+    "weights": "uniform",
+    "metric": "manhattan"
+  },
+  "bang_do": [
+    {
+      "n_neighbors": 801,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.14477951399533756,
+      "PR_AUC_std": 0.003398013601798895
+    },
+    {
+      "n_neighbors": 801,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.14265417316651494,
+      "PR_AUC_std": 0.0032861325471643865
+    },
+    {
+      "n_neighbors": 401,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.14212379942423176,
+      "PR_AUC_std": 0.0026683944216580138
+    },
+    {
+      "n_neighbors": 401,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.140064243187454,
+      "PR_AUC_std": 0.002765770343830742
+    },
+    {
+      "n_neighbors": 201,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.13708834150179006,
+      "PR_AUC_std": 0.002890586273462885
+    },
+    {
+      "n_neighbors": 201,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.13581313487468813,
+      "PR_AUC_std": 0.0029505958698640956
+    },
+    {
+      "n_neighbors": 101,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.13058657669079698,
+      "PR_AUC_std": 0.003868775944483871
+    },
+    {
+      "n_neighbors": 101,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.12902116576421627,
+      "PR_AUC_std": 0.0038848030700906226
+    },
+    {
+      "n_neighbors": 51,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.12455755550275423,
+      "PR_AUC_std": 0.003721207849260285
+    },
+    {
+      "n_neighbors": 51,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.1226163597469105,
+      "PR_AUC_std": 0.003646061487432939
+    },
+    {
+      "n_neighbors": 25,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.11766188489530068,
+      "PR_AUC_std": 0.003294181057811499
+    },
+    {
+      "n_neighbors": 25,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.11647737137578847,
+      "PR_AUC_std": 0.0034979698526319096
+    },
+    {
+      "n_neighbors": 801,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.11423046831161804,
+      "PR_AUC_std": 0.0036556378331160646
+    },
+    {
+      "n_neighbors": 401,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.11273529417972199,
+      "PR_AUC_std": 0.0032318029724984812
+    },
+    {
+      "n_neighbors": 801,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.11254559349440225,
+      "PR_AUC_std": 0.0035679605435946942
+    },
+    {
+      "n_neighbors": 401,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.1116066628604912,
+      "PR_AUC_std": 0.003214547367468037
+    },
+    {
+      "n_neighbors": 201,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.11057918963954695,
+      "PR_AUC_std": 0.002893975534881692
+    },
+    {
+      "n_neighbors": 201,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.10997686447685066,
+      "PR_AUC_std": 0.0029969330522909205
+    },
+    {
+      "n_neighbors": 101,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.10807513752404789,
+      "PR_AUC_std": 0.003344040939597155
+    },
+    {
+      "n_neighbors": 101,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.10739521579456462,
+      "PR_AUC_std": 0.003507616737979384
+    },
+    {
+      "n_neighbors": 51,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.10604060330615489,
+      "PR_AUC_std": 0.00403491460866714
+    },
+    {
+      "n_neighbors": 11,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.10541333692170995,
+      "PR_AUC_std": 0.003559472212435899
+    },
+    {
+      "n_neighbors": 51,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.10511801038527746,
+      "PR_AUC_std": 0.004093503791583193
+    },
+    {
+      "n_neighbors": 11,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.10455657570030925,
+      "PR_AUC_std": 0.0036534356572866192
+    },
+    {
+      "n_neighbors": 25,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.10280230771754002,
+      "PR_AUC_std": 0.003923699387066402
+    },
+    {
+      "n_neighbors": 25,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.10241679463221302,
+      "PR_AUC_std": 0.0041129808588066434
+    },
+    {
+      "n_neighbors": 11,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.09529614310285854,
+      "PR_AUC_std": 0.00312531928060268
+    },
+    {
+      "n_neighbors": 11,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.09504370365142152,
+      "PR_AUC_std": 0.003157698664090969
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.08929425073932364,
+      "PR_AUC_std": 0.002999060316780152
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.08871814621678394,
+      "PR_AUC_std": 0.002512249567387374
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "distance",
+      "metric": "manhattan",
+      "PR_AUC_mean": 0.08362286128372591,
+      "PR_AUC_std": 0.0018316485178867532
+    },
+    {
+      "n_neighbors": 5,
+      "weights": "distance",
+      "metric": "euclidean",
+      "PR_AUC_mean": 0.0830926126464289,
+      "PR_AUC_std": 0.0015800929727089724
+    }
+  ]
+}
