@@ -1,7 +1,13 @@
 altair==6.3.0
+catboost==1.2.10
+joblib==1.6.0
 ipykernel==7.4.0
+imbalanced-learn
 matplotlib==3.11.2
 numpy==2.5.3
 pandas==2.3.3
 scikit-learn==1.9.1
+seaborn
 streamlit==1.68.0
+# Tùy chọn – chỉ cần khi chạy: python src/xu_ly_mat_can_bang.py --ctgan
+# ctgan

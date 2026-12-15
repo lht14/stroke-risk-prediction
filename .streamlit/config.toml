@@ -1,0 +1,11 @@
+# Giao diện dashboard (streamlit run dashboard/app_v2.py, chạy từ thư mục gốc repo)
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#eef2f7"
+textColor = "#1f2a37"
+baseRadius = "0.6rem"
+
+[theme.sidebar]
+backgroundColor = "#eef3f9"
