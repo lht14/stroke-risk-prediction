@@ -1,5 +1,11 @@
 ﻿Phiên bản,Lớp 0 (%),Lớp 1 (%),Trung bình hai lớp (%),3 cột thấp nhất
 Train thô,100.0,100.0,100.0,–
 Train sau làm sạch,99.81205405604037,99.99420694577444,99.9031305009074,"physical_health_days = 0.9929, mental_health_days = 0.9937, general_health = 0.9955"
-Random Oversampling,99.81205405604037,99.9930472495356,99.902550652788,"physical_health_days = 0.9929, mental_health_days = 0.9937, general_health = 0.9955"
-SMOTE-NC,99.81205405604037,99.44898696947013,99.63052051275525,"mental_health_days = 0.9790, physical_health_days = 0.9792, employment = 0.9824"
+SMOTE-NC,99.81205405604037,99.48635428434194,99.64920417019115,"mental_health_days = 0.9783, physical_health_days = 0.9794, employment = 0.9868"
+KMeans-SMOTE,99.81205405604037,96.939389267942,98.3757216619912,"mental_health_days = 0.8144, physical_health_days = 0.8426, general_health = 0.9107"
+ROSE + Tomek,99.36122727727408,99.15081634876015,99.25602181301711,"mental_health_days = 0.9277, physical_health_days = 0.9296, general_health = 0.9958"
+ROSE + Tomek + Oversample,99.81205405604037,99.22919059773307,99.52062232688672,"mental_health_days = 0.9339, physical_health_days = 0.9366, general_health = 0.9955"
+GAN,99.81205405604037,99.10897384049984,99.4605139482701,"physical_health_days = 0.9480, age = 0.9520, mental_health_days = 0.9532"
+GAN x3,99.81205405604037,99.50334104925805,99.65769755264921,"physical_health_days = 0.9707, mental_health_days = 0.9730, age = 0.9742"
+CTGAN,99.81205405604037,99.00202080169976,99.40703742887005,"physical_health_days = 0.9563, mental_health_days = 0.9713, heavy_drinking = 0.9865"
+CTGAN + SMOTE-NC (focal),99.46601988355496,99.01436394402135,99.24019191378817,"diabetes = 0.9727, general_health = 0.9758, physical_health_days = 0.9768"

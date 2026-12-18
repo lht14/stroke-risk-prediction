@@ -9,13 +9,47 @@ Train sau làm sạch,Consistency,Cùng đặc trưng → cùng nhãn,189623,313
 Train sau làm sạch,Consistency,R2 nghỉ hưu → tuổi ≥ 30,61368,3,99.995
 Train sau làm sạch,Consistency,R3 sinh viên → tuổi < 70,3660,49,98.661
 Train sau làm sạch,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,22387,388,98.267
-Random Oversampling,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,169151,52.853
-Random Oversampling,Consistency,Cùng đặc trưng → cùng nhãn,358774,28954,91.93
-Random Oversampling,Consistency,R2 nghỉ hưu → tuổi ≥ 30,153008,3,99.998
-Random Oversampling,Consistency,R3 sinh viên → tuổi < 70,4153,97,97.664
-Random Oversampling,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,29583,595,97.989
-SMOTE-NC,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,86561,75.873
-SMOTE-NC,Consistency,Cùng đặc trưng → cùng nhãn,358774,40384,88.744
-SMOTE-NC,Consistency,R2 nghỉ hưu → tuổi ≥ 30,167810,3,99.998
-SMOTE-NC,Consistency,R3 sinh viên → tuổi < 70,3734,49,98.688
-SMOTE-NC,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,27393,395,98.558
+SMOTE-NC,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,83258,76.794
+SMOTE-NC,Consistency,Cùng đặc trưng → cùng nhãn,358774,40127,88.816
+SMOTE-NC,Consistency,R2 nghỉ hưu → tuổi ≥ 30,165291,3,99.998
+SMOTE-NC,Consistency,R3 sinh viên → tuổi < 70,3777,50,98.676
+SMOTE-NC,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,27250,396,98.547
+KMeans-SMOTE,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358775,133949,62.665
+KMeans-SMOTE,Consistency,Cùng đặc trưng → cùng nhãn,358775,9545,97.34
+KMeans-SMOTE,Consistency,R2 nghỉ hưu → tuổi ≥ 30,138162,3,99.998
+KMeans-SMOTE,Consistency,R3 sinh viên → tuổi < 70,3871,59,98.476
+KMeans-SMOTE,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,23106,625,97.295
+ROSE + Tomek,Uniqueness,không trùng toàn bộ 18 cột (keep=first),189623,7458,96.067
+ROSE + Tomek,Consistency,Cùng đặc trưng → cùng nhãn,189623,3599,98.102
+ROSE + Tomek,Consistency,R2 nghỉ hưu → tuổi ≥ 30,81029,11,99.986
+ROSE + Tomek,Consistency,R3 sinh viên → tuổi < 70,2159,48,97.777
+ROSE + Tomek,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,15677,178,98.865
+ROSE + Tomek + Oversample,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,19762,94.492
+ROSE + Tomek + Oversample,Consistency,Cùng đặc trưng → cùng nhãn,358774,20372,94.322
+ROSE + Tomek + Oversample,Consistency,R2 nghỉ hưu → tuổi ≥ 30,152871,16,99.99
+ROSE + Tomek + Oversample,Consistency,R3 sinh viên → tuổi < 70,4191,94,97.757
+ROSE + Tomek + Oversample,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,29603,520,98.243
+GAN,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,15296,95.737
+GAN,Consistency,Cùng đặc trưng → cùng nhãn,358774,33388,90.694
+GAN,Consistency,R1 tiểu đường thai kỳ → nữ,2059,15,99.271
+GAN,Consistency,R2 nghỉ hưu → tuổi ≥ 30,160250,14,99.991
+GAN,Consistency,R3 sinh viên → tuổi < 70,4031,49,98.784
+GAN,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,28901,399,98.619
+GAN x3,Uniqueness,không trùng toàn bộ 18 cột (keep=first),210095,719,99.658
+GAN x3,Consistency,Cùng đặc trưng → cùng nhãn,210095,7533,96.414
+GAN x3,Consistency,R1 tiểu đường thai kỳ → nữ,1754,1,99.943
+GAN x3,Consistency,R2 nghỉ hưu → tuổi ≥ 30,73330,4,99.995
+GAN x3,Consistency,R3 sinh viên → tuổi < 70,3707,49,98.678
+GAN x3,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,23150,390,98.315
+CTGAN,Uniqueness,không trùng toàn bộ 18 cột (keep=first),358774,35197,90.19
+CTGAN,Consistency,Cùng đặc trưng → cùng nhãn,358774,49319,86.253
+CTGAN,Consistency,R1 tiểu đường thai kỳ → nữ,3929,535,86.383
+CTGAN,Consistency,R2 nghỉ hưu → tuổi ≥ 30,154793,37,99.976
+CTGAN,Consistency,R3 sinh viên → tuổi < 70,4865,405,91.675
+CTGAN,Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,27020,504,98.135
+CTGAN + SMOTE-NC (focal),Uniqueness,không trùng toàn bộ 18 cột (keep=first),708210,203092,71.323
+CTGAN + SMOTE-NC (focal),Consistency,Cùng đặc trưng → cùng nhãn,708210,87939,87.583
+CTGAN + SMOTE-NC (focal),Consistency,R1 tiểu đường thai kỳ → nữ,8180,467,94.291
+CTGAN + SMOTE-NC (focal),Consistency,R2 nghỉ hưu → tuổi ≥ 30,327559,706,99.784
+CTGAN + SMOTE-NC (focal),Consistency,R3 sinh viên → tuổi < 70,7488,119,98.411
+CTGAN + SMOTE-NC (focal),Consistency,R4 sức khỏe Excellent → < 30 ngày ốm,41009,693,98.31

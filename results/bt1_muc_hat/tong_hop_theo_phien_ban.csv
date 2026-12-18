@@ -1,5 +1,11 @@
 ﻿Phiên bản,Completeness,Validity,Uniqueness,Consistency,Timeliness,Accuracy,Cổng chất lượng,Số bản ghi,Bản ghi trùng (keep=first),Bản ghi vi phạm Consistency
 Train thô,1.0,1.0,0.7671140342361583,0.973768390878987,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",247224,57575,11839
 Train sau làm sạch,1.0,1.0,1.0,0.9892123669948617,0.75,,PASS có cảnh báo – ghi nhận và theo dõi,189623,0,3574
-Random Oversampling,1.0,1.0,0.5285304955208572,0.9515593381906158,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,169151,29649
-SMOTE-NC,1.0,1.0,0.7587311232140568,0.9317056141191948,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,86561,40831
+SMOTE-NC,1.0,1.0,0.7679374759597964,0.9318756375880081,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,83258,40576
+KMeans-SMOTE,1.0,1.0,0.6266490140059926,0.983554920679163,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358775,133949,10232
+ROSE + Tomek,1.0,1.0,0.9606693280878374,0.9881101800238721,0.75,,PASS có cảnh báo – ghi nhận và theo dõi,189623,7458,3836
+ROSE + Tomek + Oversample,1.0,1.0,0.9449179706444726,0.9650706294213071,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,19762,21002
+GAN,1.0,1.0,0.9573659183775859,0.9428658431212964,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,15296,33863
+GAN x3,1.0,1.0,0.9965777386420429,0.9777104801796014,0.75,,PASS có cảnh báo – ghi nhận và theo dõi,210095,719,7977
+CTGAN,1.0,1.0,0.9018964584947627,0.9157343248581743,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",358774,35197,50793
+CTGAN + SMOTE-NC (focal),1.0,1.0,0.7132319509749933,0.9220772558045401,0.75,,"FAIL – chặn huấn luyện, xử lý nguyên nhân trước",708210,203092,89878
