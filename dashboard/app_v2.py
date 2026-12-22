@@ -28,10 +28,29 @@ from cau_hinh import CAT_DOMAIN, FEATURES, NUM_RANGE, OUT_DIR_V2, TARGET, TEST_P
 from dac_trung import AGE_BINS, BINARY_COLS, NOMINAL_COLS, kiem_tra_hop_le, ma_hoa, tao_dac_trung  # noqa: E402
 from danh_gia import do_tai_nguong, do_xep_hang  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import chuyen_nhanes  # noqa: E402
+
 MODEL_DIR = Path(__file__).resolve().parent / "model"
 KQ_BAO_CAO = OUT_DIR_V2 / "paper_models" / "cost_sensitive" / "catboost.json"
 TONG_HOP_PATH = OUT_DIR_V2 / "summary" / "results.csv"
 TEN_PHUONG_AN = "CatBoost + Cost-sensitive + đặc trưng enriched"
+
+# ================================================================ CHỌN DỮ LIỆU MẶC ĐỊNH
+# Dữ liệu dashboard hiển thị khi vừa mở (và khi chọn "Tải tệp CSV" mà chưa tải tệp nào).
+# Chỉ cần đổi MỘT dòng DU_LIEU_MAC_DINH bên dưới, lưu file rồi tải lại trang (F5):
+#
+#   Trường hợp 1 - NHANES 2017–2023 (kiểm định ngoài, 3.863 hồ sơ):
+#       DU_LIEU_MAC_DINH = "NHANES"
+#       → đọc NHANES_2017_2023-DATA VERIFICATION/NHANES_2017_2023/nhanes_2017_2023_stroke_decoded.csv,
+#         chuyển sang 17 cột BRFSS bằng dashboard/chuyen_nhanes.py
+#
+#   Trường hợp 2 - Tập kiểm thử BRFSS 2023 (test.csv, 30.904 hồ sơ, như bản gốc):
+#       DU_LIEU_MAC_DINH = "BRFSS"
+#       → đọc data/cdc_brfss_2023/test.csv
+#
+# Trên giao diện vẫn đổi qua lại được ở 📊 Tổng quan số liệu → "Dữ liệu đầu vào (Input)".
+DU_LIEU_MAC_DINH = "NHANES"   # "NHANES" hoặc "BRFSS"
 
 NHAN_TUOI = [f"{a + 1}–{b}" for a, b in zip(AGE_BINS[:-1], AGE_BINS[1:])]
 MUC = ["Cao", "Trung bình", "Thấp"]
@@ -303,7 +322,23 @@ MO_TA_TRANG = dict(zip(TRANG, [
     "",
     "",
 ]))
-NGUON = ["Tập kiểm thử (test.csv)", "Tải tệp CSV"]
+# Ba lựa chọn nguồn dữ liệu trên giao diện:
+#   NGUON[0] = trường hợp 1 (NHANES) · NGUON[1] = trường hợp 2 (BRFSS test.csv) · NGUON[2] = tệp CSV tự tải lên
+NGUON = ["NHANES 2017–2023", "Tập kiểm thử BRFSS (test.csv)", "Tải tệp CSV"]
+TEN_NHANES = "NHANES 2017–2023"
+if DU_LIEU_MAC_DINH not in ("NHANES", "BRFSS"):
+    raise ValueError(f'DU_LIEU_MAC_DINH phải là "NHANES" hoặc "BRFSS", đang là {DU_LIEU_MAC_DINH!r}')
+NGUON_MAC_DINH = NGUON[0] if DU_LIEU_MAC_DINH == "NHANES" else NGUON[1]
+TEN_MAC_DINH = TEN_NHANES if DU_LIEU_MAC_DINH == "NHANES" else "test.csv"
+
+
+@st.cache_data(show_spinner="Đang chuyển NHANES 2017–2023 sang lược đồ BRFSS…")
+def du_lieu_nhanes():
+    """CSV (bytes) của NHANES decoded đã chuyển sang 17 cột BRFSS, cùng các cột đã điền bằng mode của train."""
+    out, mode = chuyen_nhanes.tao_du_lieu()
+    return out.to_csv(index=False).encode("utf-8"), mode
+
+
 BO_LOC = [  # (khóa session_state, nhãn, cột, lựa chọn, cách hiển thị)
     ("loc_gioi", "Giới tính", "sex", CAT_DOMAIN["sex"], vi),
     ("loc_tuoi", "Nhóm tuổi", "nhom_tuoi", NHAN_TUOI, str),
@@ -314,7 +349,7 @@ BO_LOC = [  # (khóa session_state, nhãn, cột, lựa chọn, cách hiển th�
     ("loc_muc", "Mức nguy cơ", "muc_nguy_co", MUC, str),
 ]
 ss = st.session_state
-MAC_DINH = {"trang": TRANG[0], "nguon": NGUON[0], "dung_nguong_val": True, "nguong_tu_chon": NGUONG_VAL,
+MAC_DINH = {"trang": TRANG[0], "nguon": NGUON_MAC_DINH, "dung_nguong_val": True, "nguong_tu_chon": NGUONG_VAL,
             **{k: [] for k, *_ in BO_LOC}}
 for k, gt in MAC_DINH.items():
     # Widget của trang Tổng quan không được vẽ khi đang ở trang khác; gán lại để Streamlit không xóa giá trị.
@@ -355,15 +390,19 @@ if trang == TRANG[0]:
         c1, c2 = st.columns([3, 2], gap="large")
         with c1:
             st.radio("Dữ liệu đầu vào (Input)", NGUON, key="nguon", horizontal=True)
-            if ss["nguon"] == NGUON[1]:
+            if ss["nguon"] == NGUON[0]:
+                st.caption("NHANES không có 8 cột (nghề nghiệp, vận động, cholesterol, hen, thận, sức khỏe tự đánh giá, "
+                           "số ngày sức khỏe thể chất/tinh thần kém): điền bằng giá trị phổ biến nhất của train BRFSS. "
+                           "Tăng huyết áp tính từ huyết áp đo ≥ 140/90.")
+            if ss["nguon"] == NGUON[2]:
                 st.file_uploader("Tệp CSV hồ sơ", type="csv", key="tep_csv", on_change=nhan_tep, label_visibility="collapsed",
                                  help=f"Cần đủ {len(FEATURES)} cột: {', '.join(FEATURES)}. Có thêm cột '{TARGET}' (0/1) thì xem được hiệu năng.")
                 u1, u2 = st.columns([3, 2])
                 if "du_lieu_tai" in ss:
                     u1.caption(f"Đang dùng tệp **{ss['du_lieu_tai'][1]}**.")
-                    u2.button("Bỏ tệp, dùng test.csv", on_click=bo_tep, width="stretch")
+                    u2.button(f"Bỏ tệp, dùng {TEN_MAC_DINH}", on_click=bo_tep, width="stretch")
                 else:
-                    u1.caption("Chưa có tệp: đang dùng tập kiểm thử.")
+                    u1.caption(f"Chưa có tệp: đang dùng {TEN_MAC_DINH}.")
                     u2.download_button("Tải tệp mẫu", pd.read_csv(TEST_PATH, nrows=20).drop(columns=TARGET).to_csv(index=False).encode("utf-8-sig"),
                                        file_name="mau_ho_so.csv", mime="text/csv", width="stretch")
         with c2:
@@ -386,14 +425,28 @@ if trang == TRANG[0]:
             st.caption("")
 
 # ---------------------------------------------------------------- dữ liệu, ngưỡng, bộ lọc (dùng chung mọi trang)
-if ss["nguon"] == NGUON[1] and "du_lieu_tai" in ss:
+nguon = ss["nguon"]
+if nguon == NGUON[2] and "du_lieu_tai" not in ss:
+    nguon = NGUON_MAC_DINH  # chọn "Tải tệp CSV" mà chưa có tệp → dùng dữ liệu mặc định (DU_LIEU_MAC_DINH)
+
+if nguon == NGUON[2]:
+    # Tệp CSV người dùng tự tải lên
     du_lieu, ten_nguon = ss["du_lieu_tai"]
-else:
+elif nguon == NGUON[1]:
+    # Trường hợp 2: tập kiểm thử BRFSS 2023 (test.csv)
     du_lieu, ten_nguon = TEST_PATH.read_bytes(), "test.csv"
+else:
+    # Trường hợp 1: NHANES 2017–2023, chuyển sang lược đồ BRFSS bằng dashboard/chuyen_nhanes.py
+    try:
+        du_lieu, _ = du_lieu_nhanes()
+    except (OSError, ValueError) as e:
+        st.error(f"Không đọc được {TEN_NHANES} ({chuyen_nhanes.NGUON.relative_to(ROOT).as_posix()}): {e}")
+        st.stop()
+    ten_nguon = TEN_NHANES
 df, shap, loi = xu_ly(du_lieu, ten_nguon)
 if loi:
     st.error(f"Tệp **{ten_nguon}** không đúng lược đồ huấn luyện:\n\n" + "\n".join(f"- {x}" for x in loi)
-             + "\n\nĐổi tệp hoặc chọn lại tập kiểm thử ở 📊 Tổng quan số liệu.")
+             + "\n\nĐổi tệp hoặc chọn lại nguồn dữ liệu ở 📊 Tổng quan số liệu.")
     st.stop()
 la_test = ten_nguon == "test.csv"
 co_nhan = TARGET in df.columns

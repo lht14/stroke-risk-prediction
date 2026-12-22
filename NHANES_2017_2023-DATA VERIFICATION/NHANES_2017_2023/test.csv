@@ -1,0 +1,1160 @@
+﻿participant_id,survey_cycle,age,sex,bmi,systolic_bp_mmhg,diastolic_bp_mmhg,diabetes,arthritis,congestive_heart_failure,coronary_heart_disease,angina,heart_attack,smoked_100_cigarettes,smoking_frequency,daily_sitting_time_minutes,ever_had_alcohol,alcohol_frequency,average_alcohol_drinks,binge_drinking_frequency,weekday_sleep_hours,weekend_sleep_hours,stroke
+132028,2021-2023,44,Nữ,21.6,111.66666666666669,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,7.5,8.0,0
+111025,2017-2020,80,Nam,27.8,171.0,81.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,3.0,Không lần nào trong năm qua,7.0,7.0,0
+115007,2017-2020,72,Nữ,33.5,126.33333333333331,67.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,2.0,1 lần/tháng,6.0,8.5,1
+116555,2017-2020,62,Nam,28.6,132.0,84.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,3.0,Không lần nào trong năm qua,5.0,9.0,0
+138374,2021-2023,50,Nữ,27.1,142.33333333333334,71.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,540.0,Có,3–4 lần/tuần,2.0,1 lần/tháng,8.5,8.0,0
+117118,2017-2020,35,Nữ,22.0,109.33333333333331,61.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,1.0,3–6 lần/năm,7.5,7.5,0
+135848,2021-2023,80,Nữ,24.8,128.66666666666666,62.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,7.5,7.5,0
+122803,2017-2020,60,Nam,23.9,122.66666666666669,76.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–4 lần/tuần,3.0,1 lần/tháng,9.5,9.5,0
+139079,2021-2023,43,Nữ,29.3,117.66666666666669,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,9.0,10.0,0
+113445,2017-2020,37,Nữ,26.5,98.0,54.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2 lần/tuần,7.0,2 lần/tuần,9.0,9.0,0
+120945,2017-2020,25,Nam,26.2,103.0,57.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,8.0,7.5,0
+115279,2017-2020,73,Nam,29.2,119.66666666666669,79.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,Hằng ngày,3.0,Không lần nào trong năm qua,9.0,9.0,0
+111274,2017-2020,69,Nam,33.5,121.0,75.33333333333333,Tiền đái tháo đường (borderline),Không,Có,Không,Không,Không,Có,Hiện không hút,,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,8.5,8.5,1
+134725,2021-2023,76,Nam,29.1,115.33333333333331,73.66666666666667,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Gần như hằng ngày,12.0,Gần như hằng ngày,4.5,4.5,0
+118829,2017-2020,67,Nam,28.5,121.33333333333331,76.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+133305,2021-2023,39,Nữ,25.8,107.66666666666669,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,2 lần/tuần,2.0,3–6 lần/năm,8.0,10.0,0
+117278,2017-2020,33,Nữ,25.7,118.33333333333331,77.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,10.0,9.0,0
+135522,2021-2023,28,Nam,34.4,126.66666666666669,82.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,9.0,9.0,0
+130465,2021-2023,77,Nam,37.9,120.0,65.0,Không,Có,Có,Có,Không,Có,Có,Hiện không hút,480.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.5,8.0,0
+123866,2017-2020,41,Nam,22.6,134.0,86.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.0,0
+116252,2017-2020,41,Nam,39.7,123.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.5,7.0,0
+135427,2021-2023,39,Nữ,33.5,114.0,77.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,2 lần/tuần,5.0,2 lần/tuần,8.0,7.0,0
+110328,2017-2020,63,Nam,27.8,111.33333333333331,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,9.0,9.0,0
+135064,2021-2023,63,Nữ,22.4,119.66666666666669,80.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,8.5,9.5,0
+119777,2017-2020,80,Nữ,37.6,119.0,74.66666666666667,Không,Có,Có,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,1
+123787,2017-2020,56,Nam,26.9,114.0,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,2.0,1–2 lần/năm,8.0,7.5,0
+116894,2017-2020,66,Nam,36.0,161.0,88.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,5.5,10.0,1
+117733,2017-2020,46,Nam,35.0,122.0,77.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1 lần/tuần,15.0,1 lần/tuần,6.0,8.0,0
+116892,2017-2020,37,Nữ,41.6,113.0,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,7.0,5.0,0
+138550,2021-2023,39,Nữ,24.6,116.66666666666669,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1 lần/tuần,4.0,1 lần/tháng,7.5,10.0,0
+114624,2017-2020,43,Nam,35.7,118.66666666666669,83.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.5,9.0,0
+137160,2021-2023,46,Nữ,25.1,103.66666666666669,63.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,1.0,3–6 lần/năm,9.0,9.0,0
+113934,2017-2020,41,Nam,27.5,121.66666666666669,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+133130,2021-2023,61,Nữ,21.5,118.66666666666669,68.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+138907,2021-2023,30,Nam,21.4,126.66666666666669,63.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,8.0,6.0,0
+121578,2017-2020,63,Nam,25.8,129.0,69.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Gần như hằng ngày,4.0,2 lần/tuần,6.5,5.0,0
+121367,2017-2020,45,Nam,34.3,114.33333333333331,72.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2 lần/tuần,4.0,3–6 lần/năm,5.5,7.0,0
+121646,2017-2020,22,Nam,20.0,120.0,67.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,9.0,9.0,0
+110669,2017-2020,30,Nam,36.3,98.33333333333331,61.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,7.0,6.0,0
+116029,2017-2020,26,Nam,35.5,121.66666666666669,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,3.0,1–2 lần/năm,7.0,7.0,0
+118004,2017-2020,55,Nam,29.0,121.66666666666669,78.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,9.0,9.0,0
+135587,2021-2023,69,Nữ,25.2,154.0,76.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.5,7.5,0
+122923,2017-2020,61,Nam,31.1,135.33333333333334,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.5,9.5,0
+115767,2017-2020,47,Nữ,20.7,145.0,93.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Hằng ngày,3.0,3–4 lần/tuần,4.5,9.0,0
+138960,2021-2023,76,Nam,24.0,160.33333333333334,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,5.0,1 lần/tuần,9.0,9.0,0
+140049,2021-2023,69,Nữ,34.3,152.0,87.33333333333333,Có,Không,Không,Có,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,3.0,1–2 lần/năm,7.0,7.0,0
+124502,2017-2020,47,Nữ,51.7,148.66666666666666,92.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,5.0,1 lần/tháng,9.5,9.0,0
+121917,2017-2020,56,Nữ,29.3,104.0,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,8.0,0
+112014,2017-2020,59,Nam,20.5,169.0,100.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.0,3.0,1
+140996,2021-2023,73,Nam,30.1,130.66666666666666,75.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,Gần như hằng ngày,2.0,2–3 lần/tháng,9.0,9.0,0
+139376,2021-2023,41,Nữ,25.9,102.0,60.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1 lần/tuần,2.0,1–2 lần/năm,7.0,8.0,0
+136232,2021-2023,62,Nam,26.8,117.0,66.33333333333333,Không,Có,Không,Có,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.5,8.5,0
+136475,2021-2023,80,Nữ,26.8,157.66666666666666,72.0,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,11.0,11.0,0
+116269,2017-2020,34,Nữ,38.1,120.33333333333331,92.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,1.0,1–2 lần/năm,6.5,7.5,0
+113072,2017-2020,77,Nam,54.6,114.66666666666669,62.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,10.0,10.0,0
+135196,2021-2023,25,Nam,32.4,122.0,78.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tuần,4.0,3–6 lần/năm,6.5,4.0,0
+135241,2021-2023,51,Nữ,24.8,112.0,87.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,9.0,9.0,0
+131990,2021-2023,50,Nam,22.0,129.33333333333334,78.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.0,7.0,0
+136229,2021-2023,63,Nam,44.9,117.66666666666669,69.33333333333333,Có,Có,Có,Có,Không,Có,Có,Hiện không hút,1020.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,6.5,6.5,1
+116569,2017-2020,63,Nam,28.5,126.0,83.33333333333333,Không,Không,Không,Có,Không,Có,Có,Hiện không hút,120.0,Có,1 lần/tuần,3.0,3–6 lần/năm,6.0,8.0,0
+124014,2017-2020,53,Nữ,22.6,156.33333333333334,104.66666666666669,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,8.5,0
+124581,2017-2020,38,Nam,29.1,122.66666666666669,86.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,4.0,3–6 lần/năm,10.0,10.0,0
+117971,2017-2020,21,Nữ,20.6,102.66666666666669,59.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+140091,2021-2023,59,Nữ,34.3,128.0,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,8.0,8.0,0
+137008,2021-2023,30,Nữ,45.0,121.5,89.5,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2 lần/tuần,2.0,2–3 lần/tháng,7.5,7.5,0
+113227,2017-2020,38,Nam,36.1,144.66666666666666,101.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,8.0,7.0,0
+119245,2017-2020,45,Nam,28.8,149.66666666666666,96.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,Gần như hằng ngày,2.0,2–3 lần/tháng,7.0,7.5,0
+135970,2021-2023,61,Nữ,44.9,150.0,98.0,Tiền đái tháo đường (borderline),Có,Có,Không,Không,Có,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,3.0,3–4 lần/tuần,9.0,9.0,1
+121649,2017-2020,80,Nam,28.3,114.0,52.0,Không,Có,Không,Có,Không biết,Có,Có,Hiện không hút,300.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,12.0,11.0,0
+111126,2017-2020,26,Nữ,27.9,172.33333333333334,116.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,3.0,2–3 lần/tháng,8.0,7.5,0
+113687,2017-2020,45,Nữ,34.1,117.33333333333331,84.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,12.5,0
+110971,2017-2020,68,Nam,35.1,117.66666666666669,72.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,1 lần/tháng,6.0,6.0,0
+122996,2017-2020,47,Nữ,25.9,127.66666666666669,77.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,2.0,1–2 lần/năm,7.0,7.0,0
+122283,2017-2020,60,Nam,25.6,112.33333333333331,64.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,1.0,2–3 lần/tháng,6.0,7.0,0
+137126,2021-2023,68,Nam,33.1,131.33333333333334,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–4 lần/tuần,11.0,1 lần/tuần,10.0,11.0,0
+119077,2017-2020,53,Nam,31.6,113.66666666666669,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,4.0,Không lần nào trong năm qua,8.0,11.0,0
+135220,2021-2023,66,Nam,40.5,124.33333333333331,65.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,Gần như hằng ngày,5.0,1 lần/tuần,9.0,9.0,0
+124045,2017-2020,72,Nam,34.4,160.33333333333334,86.33333333333333,Không,Có,Không,Có,Không,Có,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,7.0,5.0,0
+139737,2021-2023,64,Nam,31.6,136.0,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,1 lần/tháng,3.0,1 lần/tháng,10.0,9.5,0
+117174,2017-2020,34,Nữ,30.0,111.66666666666669,78.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,1.0,1–2 lần/năm,5.0,9.0,0
+136271,2021-2023,41,Nữ,24.4,109.33333333333331,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,9.0,9.5,0
+112016,2017-2020,55,Nữ,35.1,131.0,85.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,2.0,1 lần/tuần,5.0,6.5,0
+130456,2021-2023,24,Nữ,22.0,111.0,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,1 lần/tuần,9.0,10.0,0
+136182,2021-2023,80,Nam,31.9,131.0,78.0,Có,Có,Không,Không,Không,Có,Có,Hiện không hút,270.0,Có,1 lần/tháng,1.0,3–6 lần/năm,7.5,7.5,0
+137523,2021-2023,56,Nam,42.7,116.0,63.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2 lần/tuần,3.0,1 lần/tháng,5.5,6.5,0
+110947,2017-2020,30,Nữ,21.1,95.33333333333331,56.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tháng,2.0,1–2 lần/năm,7.5,10.0,0
+110760,2017-2020,28,Nam,31.3,120.66666666666669,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,5.0,2 lần/tuần,8.0,10.0,0
+111185,2017-2020,69,Nam,29.2,156.66666666666666,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,3.0,1–2 lần/năm,8.0,11.0,0
+138408,2021-2023,57,Nữ,37.2,101.0,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.5,0
+134955,2021-2023,65,Nam,27.1,111.66666666666669,69.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,9.5,0
+130663,2021-2023,76,Nữ,25.9,130.0,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,1 lần/tháng,9.0,9.0,0
+139407,2021-2023,68,Nữ,36.3,152.0,77.0,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,8.5,8.0,0
+123299,2017-2020,41,Nữ,29.0,110.66666666666669,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,6.0,10.0,0
+141116,2021-2023,53,Nữ,28.6,108.0,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,40.0,Có,1 lần/tháng,3.0,1 lần/tháng,10.0,12.0,0
+134088,2021-2023,55,Nam,29.6,114.66666666666669,77.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,7.0,2–3 lần/tháng,7.0,9.0,0
+140105,2021-2023,78,Nữ,36.3,137.66666666666666,64.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Có,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.5,0
+121227,2017-2020,65,Nữ,33.4,148.66666666666666,86.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,3.0,5.0,0
+109638,2017-2020,48,Nữ,43.6,124.0,85.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,6.0,10.0,0
+132397,2021-2023,80,Nữ,24.3,148.33333333333334,86.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,1.0,1–2 lần/năm,8.0,8.0,0
+134903,2021-2023,71,Nữ,25.9,152.33333333333334,87.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,600.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.0,0
+116699,2017-2020,51,Nam,25.6,132.0,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,9.0,8.0,0
+139438,2021-2023,56,Nam,25.9,128.33333333333334,84.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,8.0,3–6 lần/năm,6.5,7.0,0
+136072,2021-2023,63,Nam,27.6,125.33333333333331,80.0,Có,Không,Không,Không,Không,Có,Có,Thỉnh thoảng,600.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,7.5,0
+109342,2017-2020,43,Nữ,35.5,103.0,68.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,4.0,2 lần/tuần,6.5,8.0,0
+132818,2021-2023,30,Nữ,31.4,106.33333333333331,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.0,4.0,0
+120405,2017-2020,26,Nam,19.7,136.0,81.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.5,9.5,0
+135176,2021-2023,34,Nữ,28.9,130.33333333333334,85.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,10.0,9.0,0
+124715,2017-2020,23,Nữ,33.1,130.66666666666666,89.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,4.0,1 lần/tháng,7.0,8.0,0
+135528,2021-2023,30,Nam,33.1,112.66666666666669,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,Gần như hằng ngày,1.0,Gần như hằng ngày,7.0,10.0,0
+132814,2021-2023,64,Nữ,20.4,126.33333333333331,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,9.0,0
+141615,2021-2023,58,Nam,23.5,139.66666666666666,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,7.5,10.0,0
+123930,2017-2020,80,Nam,25.3,104.66666666666669,47.333333333333336,Không,Có,Không,Không,Có,Có,Có,Hiện không hút,240.0,Có,Hằng ngày,2.0,Không lần nào trong năm qua,8.0,8.0,0
+116121,2017-2020,34,Nữ,30.3,128.33333333333334,85.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.5,8.5,0
+137007,2021-2023,77,Nữ,37.9,146.66666666666666,79.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,1.0,2–3 lần/tháng,7.0,6.5,0
+114030,2017-2020,28,Nữ,25.9,118.0,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,3.0,12.0,0
+109769,2017-2020,44,Nam,27.8,150.0,93.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,Hằng ngày,5.0,Hằng ngày,9.0,7.0,0
+130408,2021-2023,80,Nam,21.4,132.66666666666666,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tuần,5.0,1 lần/tuần,14.0,13.5,0
+140336,2021-2023,41,Nữ,27.3,109.0,65.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.5,8.5,0
+121319,2017-2020,47,Nữ,30.5,116.66666666666669,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,8.0,8.0,0
+121620,2017-2020,51,Nam,25.8,152.66666666666666,92.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,8.0,3–4 lần/tuần,6.0,7.0,0
+119311,2017-2020,36,Nam,28.0,123.66666666666669,65.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,900.0,Có,2 lần/tuần,2.0,1–2 lần/năm,6.5,8.0,0
+114128,2017-2020,74,Nam,29.6,125.33333333333331,65.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,900.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,2.0,2.0,1
+115331,2017-2020,50,Nữ,31.4,122.66666666666669,84.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,10.5,12.0,0
+121696,2017-2020,40,Nam,33.4,122.33333333333331,86.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,11.0,0
+131597,2021-2023,42,Nam,25.6,129.66666666666666,85.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,Gần như hằng ngày,3.0,2–3 lần/tháng,8.5,9.5,0
+134824,2021-2023,59,Nữ,30.2,119.66666666666669,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.5,8.5,0
+131241,2021-2023,58,Nam,36.1,111.0,69.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,8.0,9.0,0
+113385,2017-2020,62,Nam,26.4,133.66666666666666,80.33333333333333,Không,Không,Không,Không,Không,Có,Có,Hiện không hút,300.0,Có,Hằng ngày,10.0,Hằng ngày,6.0,6.0,1
+113348,2017-2020,80,Nữ,32.2,170.66666666666666,93.66666666666669,Có,Có,Có,Có,Có,Có,Có,Hiện không hút,240.0,Có,Hằng ngày,1.0,1 lần/tuần,8.0,8.0,0
+130686,2021-2023,58,Nam,26.9,115.66666666666669,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,Gần như hằng ngày,2.0,1 lần/tháng,7.0,10.0,0
+123919,2017-2020,30,Nam,32.6,121.66666666666669,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,2–3 lần/tháng,8.0,9.0,0
+109922,2017-2020,42,Nữ,24.7,101.0,55.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,3.0,3.0,0
+118563,2017-2020,57,Nam,34.0,111.0,76.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,210.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,8.5,0
+142212,2021-2023,71,Nữ,22.1,136.33333333333334,87.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+131042,2021-2023,60,Nữ,26.2,128.66666666666666,71.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,6.5,6.5,0
+124608,2017-2020,44,Nam,31.7,139.0,86.33333333333333,Không,Không,Có,Có,Không,Có,Có,Hằng ngày,480.0,Có,2 lần/tuần,6.0,2 lần/tuần,9.0,9.0,0
+118748,2017-2020,31,Nam,15.5,118.0,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+116278,2017-2020,44,Nam,29.5,119.33333333333331,84.66666666666667,Không,Không,Không,Có,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,2.0,7–11 lần/năm,9.5,12.5,0
+114688,2017-2020,28,Nữ,22.7,98.0,61.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,6.0,10.0,0
+134991,2021-2023,34,Nam,27.5,121.66666666666669,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,7.0,0
+109503,2017-2020,71,Nam,27.4,123.33333333333331,85.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+122425,2017-2020,80,Nam,40.2,154.66666666666666,81.66666666666667,Không,Có,Có,Có,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,10.0,9.5,1
+110123,2017-2020,28,Nữ,43.3,104.66666666666669,71.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,1 lần/tuần,2.0,3–6 lần/năm,6.0,13.0,0
+118541,2017-2020,46,Nam,45.0,112.33333333333331,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,7.0,0
+120025,2017-2020,36,Nữ,29.5,111.33333333333331,68.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.0,6.0,0
+134794,2021-2023,64,Nữ,38.6,114.66666666666669,74.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,8.0,11.0,0
+120378,2017-2020,80,Nữ,28.4,130.0,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+124780,2017-2020,36,Nữ,28.4,101.0,62.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,8.0,9.0,0
+115266,2017-2020,80,Nam,25.8,122.33333333333331,70.0,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+124653,2017-2020,51,Nữ,41.7,146.66666666666666,101.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,9.0,9.0,0
+133325,2021-2023,40,Nam,28.6,124.33333333333331,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,6.5,6.0,0
+115874,2017-2020,54,Nữ,37.5,150.66666666666666,98.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,Hằng ngày,8.0,Hằng ngày,8.0,8.0,0
+134683,2021-2023,45,Nữ,31.1,100.66666666666669,62.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,1 lần/tháng,8.0,8.0,0
+120104,2017-2020,38,Nữ,29.9,101.33333333333331,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2 lần/tuần,3.0,1–2 lần/năm,6.5,9.0,0
+111250,2017-2020,57,Nữ,29.2,134.33333333333334,84.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,2 lần/tuần,4.0,7–11 lần/năm,7.0,7.0,0
+124561,2017-2020,29,Nữ,31.7,113.0,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,1.0,3–6 lần/năm,9.5,9.0,0
+115013,2017-2020,57,Nam,27.1,131.33333333333334,80.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,Gần như hằng ngày,7.0,Gần như hằng ngày,6.0,4.0,1
+114901,2017-2020,57,Nữ,28.3,111.66666666666669,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.5,9.0,0
+112319,2017-2020,33,Nữ,25.6,118.66666666666669,70.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,3–4 lần/tuần,3.0,2–3 lần/tháng,9.5,9.0,0
+120779,2017-2020,56,Nam,35.6,127.66666666666669,79.0,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,960.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,5.0,5.0,0
+131208,2021-2023,61,Nam,27.8,147.33333333333334,98.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,6.0,Hằng ngày,7.5,8.0,0
+123306,2017-2020,33,Nam,32.7,113.33333333333331,72.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.5,8.0,0
+118248,2017-2020,61,Nam,27.5,131.66666666666666,64.33333333333333,Không,Không,Không,Không,Không,Có,Có,Hằng ngày,420.0,Có,Gần như hằng ngày,10.0,Gần như hằng ngày,6.5,6.5,0
+139879,2021-2023,63,Nam,25.4,150.66666666666666,91.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,5.0,2 lần/tuần,6.5,9.0,0
+117919,2017-2020,32,Nam,26.4,113.66666666666669,68.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,5.0,2 lần/tuần,8.0,8.0,0
+112707,2017-2020,57,Nam,24.9,121.66666666666669,84.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,900.0,Có,1 lần/tuần,4.0,2–3 lần/tháng,7.5,10.5,0
+110518,2017-2020,57,Nữ,25.5,135.0,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+114165,2017-2020,50,Nam,27.0,122.33333333333331,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2 lần/tuần,12.0,2 lần/tuần,7.0,8.0,0
+114374,2017-2020,25,Nam,27.4,134.66666666666666,73.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,150.0,Có,1 lần/tháng,3.0,1–2 lần/năm,7.0,10.0,0
+135881,2021-2023,28,Nam,24.6,125.66666666666669,68.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,150.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,9.0,13.0,0
+135719,2021-2023,68,Nữ,27.0,132.33333333333334,75.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2 lần/tuần,4.0,1–2 lần/năm,9.5,9.5,0
+137284,2021-2023,60,Nữ,35.8,149.0,91.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,900.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,6.0,7.0,0
+112863,2017-2020,28,Nam,29.9,136.0,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,600.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.5,9.0,0
+123226,2017-2020,33,Nam,19.0,96.33333333333331,59.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,5.0,0
+137213,2021-2023,31,Nam,25.9,109.66666666666669,81.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,2.0,1–2 lần/năm,7.5,9.0,0
+134929,2021-2023,55,Nữ,35.3,136.0,95.33333333333331,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,2 lần/tuần,5.0,1 lần/tháng,5.5,9.0,0
+121318,2017-2020,21,Nam,20.8,128.66666666666666,73.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,3–4 lần/tuần,3.0,2–3 lần/tháng,10.0,8.0,0
+120898,2017-2020,60,Nam,22.8,124.33333333333331,68.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Gần như hằng ngày,2.0,2 lần/tuần,6.5,5.5,1
+116135,2017-2020,75,Nam,31.2,123.66666666666669,67.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.5,8.0,0
+140293,2021-2023,63,Nữ,28.9,130.33333333333334,72.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,3.0,1–2 lần/năm,9.0,9.0,0
+135147,2021-2023,63,Nữ,53.7,100.33333333333331,64.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,3.5,4.0,0
+114531,2017-2020,29,Nữ,28.4,101.33333333333331,58.0,Không,Có,Không,Không,Có,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+137432,2021-2023,70,Nữ,26.1,100.0,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,5.0,5.0,0
+110473,2017-2020,44,Nam,24.7,104.0,62.66666666666666,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,5.5,9.0,0
+109746,2017-2020,47,Nam,35.2,134.33333333333334,86.33333333333333,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,660.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,1
+122472,2017-2020,37,Nam,34.2,110.0,90.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.0,9.5,0
+122305,2017-2020,33,Nam,53.7,107.66666666666669,68.66666666666667,Có,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,60.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+120094,2017-2020,53,Nam,35.0,96.66666666666669,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.0,7.0,0
+109704,2017-2020,31,Nam,25.6,111.0,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,2 lần/tuần,4.0,1 lần/tháng,7.5,8.0,0
+140115,2021-2023,42,Nam,37.0,117.0,70.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2 lần/tuần,4.0,1 lần/tháng,6.5,8.0,0
+131874,2021-2023,41,Nam,30.5,119.0,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,3.0,3–6 lần/năm,7.5,9.0,0
+139337,2021-2023,65,Nam,27.6,119.33333333333331,82.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Hằng ngày,6.0,Gần như hằng ngày,9.0,10.0,0
+121305,2017-2020,44,Nam,34.3,140.33333333333334,83.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,6.0,Hằng ngày,4.0,7.0,0
+122097,2017-2020,38,Nữ,25.0,100.33333333333331,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,6.5,6.5,0
+139180,2021-2023,68,Nam,21.2,137.0,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,6.0,1 lần/tuần,7.0,7.0,0
+141403,2021-2023,55,Nam,25.7,155.33333333333334,99.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,15.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,11.0,12.0,1
+117991,2017-2020,47,Nam,27.5,144.0,95.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,9.0,9.0,0
+118039,2017-2020,66,Nữ,23.8,113.66666666666669,67.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,8.5,8.5,0
+116859,2017-2020,63,Nam,33.8,144.66666666666666,89.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,15.0,Hằng ngày,11.0,9.0,0
+114448,2017-2020,40,Nữ,26.5,119.33333333333331,77.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,8.5,9.5,0
+133965,2021-2023,65,Nữ,26.5,173.33333333333334,86.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,9.0,9.0,0
+134941,2021-2023,41,Nữ,45.9,102.0,71.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.0,11.0,0
+133101,2021-2023,45,Nam,54.2,115.0,84.33333333333333,Không,Không,Có,Không biết,Không,Không,Có,Hiện không hút,780.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,8.0,8.0,0
+114248,2017-2020,69,Nam,21.8,125.0,63.333333333333336,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,8.0,9.0,0
+135324,2021-2023,52,Nam,24.9,109.66666666666669,66.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2 lần/tuần,3.0,3–6 lần/năm,6.0,6.0,0
+123474,2017-2020,40,Nam,29.6,120.33333333333331,75.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2 lần/tuần,8.0,2 lần/tuần,8.0,7.0,0
+115860,2017-2020,57,Nam,23.2,127.0,81.33333333333333,Không,Không,Không,Có,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,2.0,1–2 lần/năm,8.0,8.0,0
+140990,2021-2023,61,Nữ,21.2,119.66666666666669,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+116210,2017-2020,52,Nữ,39.4,121.33333333333331,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,6.0,0
+139418,2021-2023,39,Nam,27.1,136.66666666666666,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,3.0,2–3 lần/tháng,8.5,8.5,0
+111037,2017-2020,34,Nam,23.4,121.66666666666669,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+136556,2021-2023,56,Nam,24.2,125.0,78.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,6.0,6.0,0
+122662,2017-2020,35,Nam,25.0,120.66666666666669,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Gần như hằng ngày,5.0,3–4 lần/tuần,3.5,6.5,0
+121171,2017-2020,49,Nữ,26.7,151.66666666666666,70.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.0,4.0,0
+109770,2017-2020,47,Nữ,26.1,157.0,103.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,7.0,9.0,0
+114375,2017-2020,31,Nữ,52.3,127.0,81.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,2.0,2–3 lần/tháng,7.0,9.0,0
+112132,2017-2020,63,Nam,25.3,117.33333333333331,46.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.5,11.0,0
+133140,2021-2023,52,Nữ,26.3,120.33333333333331,72.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,5.0,1 lần/tháng,8.0,10.0,0
+113455,2017-2020,61,Nam,32.0,128.0,78.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,30.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,8.0,7.0,0
+111767,2017-2020,26,Nam,23.1,120.33333333333331,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,2–3 lần/tháng,5.0,1 lần/tháng,3.5,2.0,0
+118298,2017-2020,67,Nam,30.9,123.66666666666669,71.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.0,8.0,0
+135321,2021-2023,59,Nam,26.2,123.33333333333331,78.0,Không,Không,Có,Có,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,12.0,1–2 lần/năm,7.0,8.0,0
+111096,2017-2020,32,Nữ,23.0,127.33333333333331,80.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tháng,3.0,3–6 lần/năm,7.5,11.0,0
+123173,2017-2020,60,Nam,28.2,135.66666666666666,85.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,Hằng ngày,3.0,2–3 lần/tháng,8.0,10.0,0
+134957,2021-2023,62,Nữ,31.0,152.0,91.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,900.0,Có,2 lần/tuần,1.0,1–2 lần/năm,7.0,7.0,0
+113588,2017-2020,61,Nam,34.8,134.66666666666666,81.33333333333333,Có,Có,Không,Không,Có,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,12.0,1 lần/tháng,8.5,8.5,0
+117867,2017-2020,48,Nam,32.8,130.33333333333334,81.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.5,10.5,0
+131117,2021-2023,61,Nam,27.8,142.33333333333334,92.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,8.0,0
+117845,2017-2020,61,Nam,28.3,111.66666666666669,68.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,5.0,Không lần nào trong năm qua,7.0,10.0,0
+112567,2017-2020,76,Nam,30.9,133.66666666666666,62.333333333333336,Có,Không,Có,Không,Có,Có,Có,Hiện không hút,480.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,5.5,5.5,0
+139705,2021-2023,42,Nam,27.6,154.0,97.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,7.5,8.5,0
+112736,2017-2020,63,Nam,37.0,115.66666666666669,59.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,6.0,1 lần/tuần,4.5,9.0,0
+138240,2021-2023,78,Nam,37.7,125.33333333333331,88.33333333333333,Không,Có,Không,Có,Không,Không,Có,Hiện không hút,,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.0,7.5,0
+135270,2021-2023,34,Nữ,35.8,118.0,93.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,2.0,2.0,0
+110175,2017-2020,30,Nam,34.5,124.0,78.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,2 lần/tuần,5.0,2 lần/tuần,5.5,10.0,0
+117965,2017-2020,51,Nam,30.7,132.66666666666666,80.33333333333333,Có,Có,Có,Không,Có,Có,Có,Hằng ngày,120.0,Có,2 lần/tuần,3.0,Không lần nào trong năm qua,7.0,7.0,1
+111229,2017-2020,64,Nam,29.3,148.66666666666666,76.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Gần như hằng ngày,4.0,2–3 lần/tháng,8.0,9.0,0
+123719,2017-2020,22,Nam,22.3,101.33333333333331,58.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,Gần như hằng ngày,12.0,3–4 lần/tuần,12.0,9.0,0
+137706,2021-2023,58,Nữ,53.1,124.33333333333331,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2–3 lần/tháng,4.0,2–3 lần/tháng,4.0,4.0,0
+120851,2017-2020,56,Nữ,25.1,155.0,86.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,Hằng ngày,4.0,Hằng ngày,7.0,7.0,0
+140550,2021-2023,63,Nam,20.1,159.66666666666666,86.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,Hằng ngày,5.0,Hằng ngày,8.5,8.5,0
+136838,2021-2023,68,Nam,26.0,112.0,69.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,7.5,7.5,0
+138694,2021-2023,64,Nữ,26.8,131.0,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,3.0,3–6 lần/năm,8.0,8.5,0
+133801,2021-2023,74,Nữ,34.3,124.66666666666669,67.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,540.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+112981,2017-2020,36,Nữ,20.6,94.0,55.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,3–6 lần/năm,7.5,9.0,0
+118899,2017-2020,70,Nam,30.1,132.0,71.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,5.0,7.0,0
+123489,2017-2020,80,Nam,29.5,152.66666666666666,65.66666666666667,Có,Có,Không,Không biết,Không biết,Không,Có,Hiện không hút,600.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,7.0,7.0,1
+117638,2017-2020,76,Nữ,35.7,132.66666666666666,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+121528,2017-2020,23,Nam,19.4,136.66666666666666,81.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,10.0,2–3 lần/tháng,8.0,11.0,0
+136564,2021-2023,58,Nữ,30.0,103.66666666666669,72.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,6.0,0
+119898,2017-2020,28,Nữ,18.0,132.66666666666666,85.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,5.0,11.0,0
+109662,2017-2020,32,Nam,25.5,144.66666666666666,87.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,8.0,2–3 lần/tháng,8.0,10.0,0
+110935,2017-2020,61,Nam,37.5,127.66666666666669,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+118193,2017-2020,51,Nam,23.1,139.66666666666666,86.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,1 lần/tháng,6.0,10.0,0
+131225,2021-2023,32,Nữ,29.5,95.66666666666669,65.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,2.0,3–6 lần/năm,9.0,11.0,0
+114535,2017-2020,80,Nam,27.6,120.33333333333331,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,5.0,0
+116802,2017-2020,59,Nữ,25.4,122.0,60.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,12.0,12.0,0
+133995,2021-2023,43,Nam,22.3,101.66666666666669,52.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,4.0,1–2 lần/năm,6.5,8.0,0
+140316,2021-2023,44,Nữ,35.1,106.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,7.0,0
+137559,2021-2023,38,Nữ,38.0,113.0,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,8.0,8.0,0
+111790,2017-2020,72,Nam,28.9,147.33333333333334,81.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,9.0,9.0,0
+117379,2017-2020,41,Nữ,31.9,95.33333333333331,64.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Hằng ngày,3.0,2 lần/tuần,9.0,5.0,0
+137468,2021-2023,31,Nữ,48.5,110.33333333333331,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,6.0,0
+139735,2021-2023,28,Nam,22.7,122.66666666666669,80.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,4.5,8.5,0
+115532,2017-2020,36,Nữ,41.8,113.66666666666669,68.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,15.0,Không biết,5.0,8.0,0
+118318,2017-2020,48,Nữ,31.8,135.0,88.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,2.0,3.0,0
+123359,2017-2020,33,Nam,26.9,140.66666666666666,97.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,2 lần/tuần,3.0,2 lần/tuần,7.5,7.0,0
+124547,2017-2020,75,Nam,30.7,109.66666666666669,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–4 lần/tuần,3.0,7–11 lần/năm,8.0,7.5,0
+119385,2017-2020,43,Nữ,33.1,114.0,90.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.5,6.0,0
+124539,2017-2020,69,Nam,24.1,129.66666666666666,81.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,7.0,6.0,0
+112765,2017-2020,32,Nữ,35.0,95.66666666666669,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,3.0,1 lần/tháng,6.5,8.0,0
+139626,2021-2023,68,Nam,29.7,138.0,83.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,10.0,10.0,0
+140615,2021-2023,40,Nam,27.9,113.66666666666669,70.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,3.0,1 lần/tháng,8.0,7.0,0
+141444,2021-2023,29,Nữ,24.1,112.0,73.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,2.0,7–11 lần/năm,7.5,8.5,0
+135239,2021-2023,54,Nam,23.5,147.33333333333334,89.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–4 lần/tuần,4.0,3–4 lần/tuần,5.0,10.0,0
+136897,2021-2023,70,Nam,36.2,139.0,78.66666666666667,Có,Có,Không,Có,Có,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+115904,2017-2020,67,Nam,23.1,124.0,64.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Hằng ngày,7.0,Hằng ngày,7.0,7.5,0
+132126,2021-2023,26,Nam,31.2,127.0,88.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,10.0,Gần như hằng ngày,9.5,12.0,0
+117273,2017-2020,65,Nữ,20.7,121.0,58.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,9.5,9.5,0
+113969,2017-2020,24,Nữ,19.1,115.66666666666669,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,10.0,9.0,0
+122747,2017-2020,64,Nam,29.7,146.66666666666666,92.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,2.0,1–2 lần/năm,5.5,5.5,0
+121251,2017-2020,80,Nam,35.9,153.0,71.66666666666667,Không,Không,Không,Có,Không,Có,Có,Hiện không hút,360.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+133135,2021-2023,61,Nam,32.6,132.0,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,60.0,Có,2 lần/tuần,2.0,2 lần/tuần,10.0,6.0,0
+111134,2017-2020,27,Nam,44.2,115.0,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,7.0,3–6 lần/năm,7.0,8.0,0
+124138,2017-2020,36,Nam,29.5,112.33333333333331,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+117294,2017-2020,55,Nam,26.2,136.33333333333334,80.33333333333333,Không,Có,Không,Không,Có,Có,Có,Hằng ngày,120.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,6.0,3.0,0
+120541,2017-2020,31,Nam,25.3,115.66666666666669,81.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tháng,3.0,1–2 lần/năm,8.0,7.0,0
+137892,2021-2023,51,Nữ,25.5,111.0,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,6.0,9.0,0
+124528,2017-2020,80,Nam,34.7,139.66666666666666,86.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.5,8.0,0
+133877,2021-2023,34,Nam,17.9,97.33333333333331,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,7–11 lần/năm,1.0,1–2 lần/năm,7.0,8.0,0
+141479,2021-2023,62,Nữ,31.4,112.33333333333331,75.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,1020.0,Có,2 lần/tuần,3.0,1–2 lần/năm,5.5,7.0,0
+140298,2021-2023,35,Nam,35.7,136.0,93.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Hằng ngày,15.0,Hằng ngày,7.5,8.5,0
+114712,2017-2020,39,Nữ,65.1,126.66666666666669,89.0,Không,Có,Có,Không,Không,Không,Có,Hiện không hút,1080.0,Có,3–6 lần/năm,4.0,1–2 lần/năm,4.5,10.0,0
+119586,2017-2020,62,Nam,30.1,145.33333333333334,93.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,7.0,7.0,0
+122412,2017-2020,49,Nam,18.3,112.33333333333331,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,7.5,0
+109550,2017-2020,64,Nữ,37.3,108.0,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.0,5.0,0
+120111,2017-2020,43,Nam,33.0,114.33333333333331,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,3.0,7–11 lần/năm,5.0,6.0,0
+115563,2017-2020,32,Nữ,26.2,108.66666666666669,72.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Gần như hằng ngày,4.0,Gần như hằng ngày,9.0,11.0,0
+137518,2021-2023,48,Nam,26.2,103.66666666666669,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.0,7.0,0
+115096,2017-2020,80,Nam,32.9,110.66666666666669,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,7.0,6.0,0
+122630,2017-2020,30,Nam,30.0,131.33333333333334,82.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,Gần như hằng ngày,3.0,2 lần/tuần,5.5,6.5,0
+124126,2017-2020,36,Nữ,18.8,102.66666666666669,70.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,10.0,10.0,0
+137239,2021-2023,79,Nam,35.6,129.66666666666666,74.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,7.5,6.5,0
+138154,2021-2023,65,Nữ,22.9,177.66666666666666,85.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Không biết,2–3 lần/tháng,1.0,3–6 lần/năm,6.0,6.5,0
+136278,2021-2023,38,Nữ,37.9,139.33333333333334,106.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,7–11 lần/năm,5.0,7–11 lần/năm,7.0,8.5,0
+136128,2021-2023,60,Nữ,35.8,135.0,78.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,7–11 lần/năm,2.0,7–11 lần/năm,6.5,5.0,0
+138236,2021-2023,39,Nữ,21.9,109.0,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,8.0,10.0,0
+110854,2017-2020,38,Nam,23.2,135.66666666666666,82.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+120380,2017-2020,34,Nam,36.5,132.33333333333334,88.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,Gần như hằng ngày,9.0,Gần như hằng ngày,9.5,9.5,0
+135317,2021-2023,48,Nam,24.1,121.0,70.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,30.0,Có,Hằng ngày,4.0,Hằng ngày,7.5,8.0,0
+132625,2021-2023,61,Nam,34.0,99.0,57.66666666666666,Có,Có,Không,Không,Có,Không,Có,Hằng ngày,540.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,8.0,0
+123984,2017-2020,65,Nam,24.0,163.0,87.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,0
+139974,2021-2023,70,Nữ,24.6,132.33333333333334,74.33333333333333,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,7–11 lần/năm,5.0,3–6 lần/năm,6.0,6.0,0
+109673,2017-2020,34,Nam,28.6,111.0,68.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,6.0,2 lần/tuần,8.0,8.0,0
+122139,2017-2020,72,Nam,28.1,131.0,69.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,6.0,6.0,1
+121535,2017-2020,45,Nam,25.4,108.0,73.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,6.0,7.5,0
+112361,2017-2020,56,Nam,29.6,141.0,88.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,4.0,Không lần nào trong năm qua,8.0,8.0,0
+139123,2021-2023,41,Nam,27.9,107.66666666666669,63.333333333333336,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,5.0,7.0,0
+110042,2017-2020,62,Nữ,34.8,97.33333333333331,66.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,3.0,2–3 lần/tháng,10.0,10.0,0
+109881,2017-2020,48,Nam,27.9,130.66666666666666,91.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,7.0,8.0,0
+119859,2017-2020,25,Nam,32.1,109.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,10.0,0
+133002,2021-2023,28,Nam,35.8,125.0,90.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,2.0,1 lần/tuần,8.5,10.0,0
+113984,2017-2020,44,Nam,38.3,124.33333333333331,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,1.0,1 lần/tháng,5.0,8.0,0
+117017,2017-2020,49,Nữ,27.0,117.66666666666669,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.5,9.0,0
+113900,2017-2020,58,Nam,30.2,122.0,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1–2 lần/năm,4.0,Không lần nào trong năm qua,7.0,8.5,0
+123861,2017-2020,42,Nam,31.6,118.66666666666669,74.0,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,8.0,0
+113472,2017-2020,48,Nữ,24.0,172.66666666666666,104.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Hằng ngày,2.0,1 lần/tuần,8.0,4.0,1
+122905,2017-2020,41,Nam,38.1,148.66666666666666,109.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,3–6 lần/năm,5.0,Không lần nào trong năm qua,7.0,6.5,0
+140405,2021-2023,53,Nam,30.6,108.0,65.0,Không,Không,Có,Có,Có,Có,Có,Hiện không hút,120.0,Có,Gần như hằng ngày,3.0,3–4 lần/tuần,7.5,8.0,0
+111737,2017-2020,60,Nam,31.4,170.33333333333334,101.66666666666669,Có,Không,Không,Không,Không,Có,Có,Hằng ngày,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,3.0,3.0,1
+140362,2021-2023,54,Nam,28.2,122.66666666666669,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,7.0,0
+123948,2017-2020,50,Nam,31.6,112.0,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,7.0,0
+119484,2017-2020,21,Nữ,29.9,108.33333333333331,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,600.0,Có,2–3 lần/tháng,5.0,7–11 lần/năm,10.0,11.0,0
+123436,2017-2020,48,Nữ,24.7,153.66666666666666,93.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,8.0,8.0,0
+121484,2017-2020,56,Nữ,27.9,117.0,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,6.0,9.5,0
+134435,2021-2023,58,Nữ,17.0,97.66666666666669,69.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+122670,2017-2020,56,Nam,27.4,149.33333333333334,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,12.0,Hằng ngày,10.0,10.0,0
+116963,2017-2020,47,Nữ,36.4,146.66666666666666,96.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,5.0,9.0,0
+135500,2021-2023,33,Nam,24.3,111.0,59.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,1.0,1–2 lần/năm,8.0,10.5,0
+131600,2021-2023,62,Nam,22.7,137.33333333333334,85.0,Có,Không,Có,Có,Không,Không,Có,Hằng ngày,90.0,Có,1 lần/tuần,4.0,1–2 lần/năm,9.0,9.0,0
+131352,2021-2023,35,Nam,31.1,98.0,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.5,6.5,0
+123323,2017-2020,64,Nam,33.5,154.0,97.66666666666669,Không,Không,Không,Có,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,8.5,8.5,0
+141184,2021-2023,79,Nam,33.6,156.0,75.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,7.5,8.5,0
+114092,2017-2020,39,Nam,30.9,124.0,90.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,2 lần/tuần,6.0,2 lần/tuần,8.0,8.0,0
+111354,2017-2020,58,Nam,33.1,107.0,59.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,1 lần/tháng,7.0,8.0,0
+121381,2017-2020,23,Nữ,60.3,96.0,53.333333333333336,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tuần,1.0,1–2 lần/năm,7.0,8.0,0
+116268,2017-2020,56,Nữ,42.5,145.33333333333334,86.0,Không,Có,Không,Không,Không,Có,Có,Hiện không hút,420.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,10.0,9.0,0
+113082,2017-2020,47,Nữ,47.7,125.66666666666669,87.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tuần,3.0,1–2 lần/năm,7.5,8.5,0
+114870,2017-2020,34,Nữ,27.3,122.0,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,2.0,2 lần/tuần,5.0,10.0,0
+141785,2021-2023,64,Nữ,51.9,143.66666666666666,87.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Có,Có,Hiện không hút,360.0,Có,3–6 lần/năm,12.0,3–6 lần/năm,12.5,12.5,0
+109714,2017-2020,30,Nam,29.8,156.0,101.66666666666669,Không,Không,Không,Không,Không biết,Không,Có,Hiện không hút,840.0,Có,2 lần/tuần,3.0,2 lần/tuần,7.0,7.0,0
+140475,2021-2023,69,Nam,29.0,135.33333333333334,67.66666666666667,Không,Không,Không,Có,Không,Có,Có,Hiện không hút,180.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,9.5,9.5,0
+119365,2017-2020,56,Nữ,27.4,136.66666666666666,88.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,1 lần/tuần,4.0,1 lần/tuần,7.0,8.0,0
+136925,2021-2023,63,Nam,24.7,117.33333333333331,68.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,2.0,3–6 lần/năm,5.0,5.0,0
+134864,2021-2023,62,Nữ,37.6,120.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,9.0,9.0,0
+120203,2017-2020,41,Nữ,30.8,143.66666666666666,90.33333333333331,Không,Không,Có,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,10.0,10.0,0
+123412,2017-2020,52,Nam,47.0,147.66666666666666,107.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,7–11 lần/năm,4.0,Không lần nào trong năm qua,5.0,5.0,0
+118573,2017-2020,57,Nữ,26.2,134.33333333333334,82.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Gần như hằng ngày,2.0,2 lần/tuần,8.5,8.5,0
+124030,2017-2020,35,Nam,35.3,123.66666666666669,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,7–11 lần/năm,7.0,7–11 lần/năm,7.0,7.0,0
+139497,2021-2023,73,Nữ,28.1,103.66666666666669,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,7.5,0
+118722,2017-2020,62,Nữ,49.9,162.0,83.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tháng,1.0,3–6 lần/năm,9.5,9.5,0
+134894,2021-2023,39,Nam,28.8,111.33333333333331,75.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,10.0,9.0,0
+114911,2017-2020,43,Nữ,20.3,107.66666666666669,67.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,8.0,7.0,0
+134403,2021-2023,68,Nữ,35.0,137.33333333333334,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,7.0,7.0,0
+119082,2017-2020,72,Nam,25.0,104.66666666666669,59.66666666666666,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,2.0,Không lần nào trong năm qua,11.0,13.0,0
+120287,2017-2020,72,Nam,27.6,97.33333333333331,55.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.5,8.5,0
+137105,2021-2023,72,Nữ,37.6,144.33333333333334,87.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,9.0,11.0,0
+139888,2021-2023,70,Nữ,23.7,101.0,53.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,1
+136465,2021-2023,34,Nữ,17.8,92.66666666666669,59.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,2.0,1 lần/tháng,8.0,8.0,0
+137909,2021-2023,40,Nữ,51.7,119.66666666666669,76.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,1 lần/tháng,3.0,1–2 lần/năm,8.0,12.0,0
+141386,2021-2023,60,Nữ,30.7,104.66666666666669,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+131829,2021-2023,75,Nữ,35.2,137.33333333333334,75.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+114822,2017-2020,63,Nữ,38.6,149.66666666666666,76.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,2.0,7–11 lần/năm,6.5,7.5,0
+117114,2017-2020,35,Nữ,25.9,100.66666666666669,67.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,8.0,7.5,0
+112105,2017-2020,55,Nam,34.6,120.66666666666669,83.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+140752,2021-2023,77,Nữ,39.7,150.66666666666666,65.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,1.0,1–2 lần/năm,2.0,2.0,0
+113559,2017-2020,63,Nam,31.2,149.0,84.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,5.0,Hằng ngày,11.0,12.5,0
+109664,2017-2020,22,Nam,28.4,101.33333333333331,55.333333333333336,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,60.0,Có,2–3 lần/tháng,5.0,1 lần/tháng,12.0,7.0,0
+123021,2017-2020,60,Nữ,28.8,124.66666666666669,72.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,10.0,0
+136733,2021-2023,33,Nữ,21.6,122.0,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,10.0,10.0,0
+115294,2017-2020,34,Nữ,20.0,125.66666666666669,90.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,660.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,8.0,0
+139144,2021-2023,60,Nam,28.2,150.0,76.33333333333333,Có,Không,Có,Không,Không,Có,Có,Hằng ngày,240.0,Có,Gần như hằng ngày,1.0,2 lần/tuần,8.0,8.0,1
+136954,2021-2023,35,Nam,31.4,131.33333333333334,80.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,3.0,Gần như hằng ngày,6.0,9.5,0
+132502,2021-2023,69,Nam,26.1,130.66666666666666,74.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,7.0,0
+137547,2021-2023,61,Nam,33.0,130.0,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Gần như hằng ngày,3.0,1 lần/tháng,7.0,7.0,0
+118702,2017-2020,37,Nam,32.9,116.66666666666669,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2–3 lần/tháng,4.0,7–11 lần/năm,6.0,8.0,0
+140570,2021-2023,60,Nữ,64.7,154.0,90.33333333333331,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,3.0,1 lần/tháng,4.0,5.5,0
+136299,2021-2023,80,Nam,28.8,118.33333333333331,69.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,Hằng ngày,3.0,3–6 lần/năm,10.0,10.0,0
+139373,2021-2023,65,Nam,31.9,120.0,62.66666666666666,Không,Có,Không,Không,Không,Có,Có,Hằng ngày,600.0,Có,3–6 lần/năm,4.0,Không lần nào trong năm qua,8.0,8.0,0
+141736,2021-2023,42,Nữ,42.2,119.0,84.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tháng,2.0,3–6 lần/năm,5.0,10.0,0
+118352,2017-2020,62,Nữ,27.5,124.33333333333331,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.0,6.5,0
+123024,2017-2020,71,Nam,34.0,127.33333333333331,66.0,Không,Có,Không,Có,Không,Có,Có,Hiện không hút,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.0,7.0,0
+135738,2021-2023,48,Nam,26.8,123.66666666666669,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2 lần/tuần,2.0,1–2 lần/năm,8.0,8.0,0
+141612,2021-2023,32,Nữ,31.8,104.0,64.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,8.0,8.5,0
+109806,2017-2020,25,Nữ,47.5,112.0,81.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,420.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.0,9.0,0
+120991,2017-2020,27,Nam,25.1,129.33333333333334,74.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,3.0,3–4 lần/tuần,6.0,6.0,0
+131024,2021-2023,63,Nam,27.6,137.33333333333334,76.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,3.0,2–3 lần/tháng,7.0,9.0,0
+122540,2017-2020,56,Nam,27.4,123.66666666666669,74.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,2.0,3–6 lần/năm,7.0,9.0,0
+137623,2021-2023,66,Nam,33.7,120.33333333333331,68.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,2.0,1–2 lần/năm,8.5,12.0,0
+123526,2017-2020,75,Nữ,38.3,113.33333333333331,63.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,9.0,10.5,0
+114414,2017-2020,72,Nam,21.3,157.33333333333334,82.66666666666667,Không,Không,Không,Có,Có,Có,Có,Hiện không hút,300.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,6.0,6.0,0
+119142,2017-2020,69,Nam,29.0,131.0,82.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,6.0,6.0,0
+113211,2017-2020,51,Nam,20.4,102.33333333333331,61.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.5,8.0,0
+112720,2017-2020,29,Nữ,39.1,145.0,108.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,1 lần/tuần,4.0,2–3 lần/tháng,8.0,9.0,0
+113083,2017-2020,43,Nữ,42.1,114.0,69.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,11.0,0
+133131,2021-2023,55,Nữ,22.3,108.0,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2 lần/tuần,3.0,7–11 lần/năm,8.0,8.5,0
+118810,2017-2020,24,Nam,27.6,129.0,76.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,7–11 lần/năm,4.0,1–2 lần/năm,7.0,10.0,0
+115245,2017-2020,39,Nữ,30.2,121.66666666666669,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,3.0,1 lần/tháng,10.0,10.0,0
+138352,2021-2023,39,Nữ,35.7,106.0,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,3.0,3–6 lần/năm,3.0,3.0,0
+113371,2017-2020,62,Nữ,46.5,114.66666666666669,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1 lần/tháng,1.0,1–2 lần/năm,9.5,10.0,0
+119322,2017-2020,66,Nữ,37.2,114.33333333333331,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+140130,2021-2023,64,Nữ,22.5,98.66666666666669,61.333333333333336,Không,Không,Không,Không,Có,Không,Có,Hiện không hút,600.0,Có,Gần như hằng ngày,2.0,1 lần/tháng,8.5,8.5,1
+131856,2021-2023,65,Nữ,17.9,111.33333333333331,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,3–4 lần/tuần,3.0,1 lần/tháng,6.0,7.0,0
+135564,2021-2023,80,Nữ,19.4,159.0,58.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,8.0,0
+133318,2021-2023,63,Nam,23.7,115.0,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,8.0,8.0,0
+134327,2021-2023,80,Nam,26.8,112.0,67.33333333333333,Không,Có,Có,Có,Không,Có,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,8.0,0
+134109,2021-2023,37,Nam,27.2,128.0,85.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.5,7.5,0
+122443,2017-2020,26,Nam,25.5,111.33333333333331,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,6.0,7.0,0
+123983,2017-2020,65,Nam,23.6,113.33333333333331,63.333333333333336,Có,Có,Có,Không,Không,Có,Có,Hằng ngày,600.0,Có,2–3 lần/tháng,2.0,2–3 lần/tháng,8.0,8.5,0
+110201,2017-2020,37,Nam,40.8,118.0,86.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Hằng ngày,10.0,Hằng ngày,9.5,9.5,0
+111669,2017-2020,45,Nam,38.1,126.66666666666669,91.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,1
+121247,2017-2020,44,Nam,28.4,105.0,70.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,960.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,6.0,0
+110250,2017-2020,34,Nam,40.9,144.66666666666666,94.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,8.0,10.5,0
+122846,2017-2020,24,Nữ,22.5,112.66666666666669,63.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,9.5,9.5,0
+123231,2017-2020,67,Nam,32.2,143.33333333333334,60.0,Có,Có,Có,Có,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,5.0,5.0,1
+123128,2017-2020,58,Nam,25.1,184.66666666666663,120.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Gần như hằng ngày,3.0,Không lần nào trong năm qua,8.0,5.0,0
+141335,2021-2023,71,Nữ,26.3,130.66666666666666,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,9.0,9.0,0
+139004,2021-2023,59,Nữ,15.2,127.33333333333331,86.66666666666667,Không,Có,Có,Không,Không,Không,Có,Hằng ngày,360.0,Có,Gần như hằng ngày,15.0,1 lần/tuần,2.0,14.0,1
+124085,2017-2020,60,Nam,26.8,161.33333333333334,99.66666666666669,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,10.0,0
+117748,2017-2020,54,Nam,30.0,111.66666666666669,66.66666666666667,Không,Có,Không,Không,Có,Có,Có,Hằng ngày,180.0,Có,1 lần/tuần,5.0,1 lần/tuần,6.5,6.5,0
+133438,2021-2023,32,Nam,28.0,112.66666666666669,70.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,60.0,Có,1 lần/tháng,4.0,1 lần/tháng,6.0,11.0,0
+112977,2017-2020,80,Nam,28.4,140.0,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Hằng ngày,3.0,Không lần nào trong năm qua,6.0,6.0,0
+123918,2017-2020,54,Nữ,32.3,137.66666666666666,98.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,540.0,Có,2 lần/tuần,2.0,7–11 lần/năm,7.5,8.0,0
+112452,2017-2020,72,Nữ,35.8,102.33333333333331,60.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+139188,2021-2023,57,Nam,26.7,129.66666666666666,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,6.0,3–6 lần/năm,7.0,8.0,0
+132067,2021-2023,30,Nam,19.0,111.33333333333331,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,7.5,8.5,0
+138996,2021-2023,26,Nữ,26.8,108.0,67.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,420.0,Có,1 lần/tháng,4.0,1–2 lần/năm,10.5,13.0,0
+136806,2021-2023,68,Nam,40.3,114.0,62.333333333333336,Không,Không,Không,Có,Không,Không,Có,Hằng ngày,300.0,Có,1 lần/tháng,6.0,1 lần/tháng,6.5,6.5,0
+117785,2017-2020,39,Nữ,21.9,93.66666666666669,54.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,1 lần/tháng,9.0,9.5,0
+137979,2021-2023,44,Nam,37.5,128.33333333333334,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Hằng ngày,12.0,Hằng ngày,7.5,8.0,0
+111202,2017-2020,49,Nam,28.7,125.0,91.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,2.0,3–6 lần/năm,7.5,7.5,0
+140674,2021-2023,53,Nữ,42.7,99.0,66.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,6.0,10.5,1
+133487,2021-2023,77,Nam,30.5,74.66666666666667,44.333333333333336,Tiền đái tháo đường (borderline),Không,Có,Có,Có,Có,Có,Hiện không hút,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.5,9.5,0
+117169,2017-2020,77,Nữ,23.7,206.3333333333333,106.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,Gần như hằng ngày,3.0,2 lần/tuần,8.5,9.0,0
+130522,2021-2023,58,Nam,28.3,120.33333333333331,75.0,Không,Không,Có,Không biết,Không biết,Có,Có,Hằng ngày,420.0,Có,2 lần/tuần,3.0,Không lần nào trong năm qua,8.5,8.5,0
+119391,2017-2020,74,Nam,34.8,177.0,101.0,Không,Không,Không,Không,Không,Có,Có,Hiện không hút,600.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,4.5,6.0,0
+114626,2017-2020,53,Nữ,38.2,145.33333333333334,94.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,7–11 lần/năm,1.0,1–2 lần/năm,8.0,6.0,0
+117606,2017-2020,33,Nữ,33.9,96.66666666666669,57.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,11.0,0
+140559,2021-2023,24,Nữ,26.6,114.33333333333331,70.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,8.0,1 lần/tuần,9.0,9.0,0
+121816,2017-2020,78,Nam,28.4,139.0,67.33333333333333,Không,Không,Không,Có,Không,Không,Có,Hiện không hút,360.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+110692,2017-2020,27,Nam,18.9,127.0,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,3.0,1 lần/tuần,6.0,7.0,0
+137249,2021-2023,42,Nữ,24.0,100.33333333333331,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,2 lần/tuần,2.0,3–6 lần/năm,8.0,9.0,0
+139368,2021-2023,63,Nữ,25.6,116.0,73.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.5,10.5,0
+133694,2021-2023,56,Nam,25.3,128.0,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,1080.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,13.0,4.5,0
+113831,2017-2020,80,Nam,28.0,157.0,47.0,Có,Có,Có,Có,Có,Có,Có,Hiện không hút,480.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,5.0,8.0,0
+118104,2017-2020,65,Nữ,32.1,114.66666666666669,60.0,Có,Có,Có,Không,Có,Có,Có,Hiện không hút,300.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.5,5.5,0
+134211,2021-2023,62,Nam,38.7,127.0,77.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,3.0,3–6 lần/năm,7.0,8.0,0
+124090,2017-2020,65,Nữ,52.9,151.66666666666666,95.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,3.0,Không lần nào trong năm qua,6.5,6.5,0
+119230,2017-2020,61,Nữ,25.0,151.0,89.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,3–4 lần/tuần,6.0,1 lần/tháng,7.0,8.5,0
+114279,2017-2020,80,Nam,27.9,124.66666666666669,75.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,5.5,0
+109590,2017-2020,37,Nam,22.3,121.33333333333331,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,9.5,9.0,0
+136730,2021-2023,62,Nam,27.5,111.0,75.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+131082,2021-2023,31,Nữ,41.4,94.0,64.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,1 lần/tuần,4.0,3–6 lần/năm,8.5,8.0,0
+122501,2017-2020,40,Nam,39.8,138.33333333333334,83.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,Hằng ngày,6.0,Hằng ngày,8.0,8.0,0
+123947,2017-2020,67,Nữ,38.8,140.0,85.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,12.0,Hằng ngày,8.5,10.5,0
+115396,2017-2020,68,Nam,28.2,141.0,88.66666666666667,Không,Có,Không,Không,Có,Có,Có,Hiện không hút,180.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,8.5,0
+111904,2017-2020,53,Nữ,29.7,99.66666666666669,56.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,Gần như hằng ngày,4.0,3–4 lần/tuần,6.0,9.0,0
+122636,2017-2020,61,Nữ,29.3,131.0,74.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,8.5,8.5,0
+115807,2017-2020,65,Nam,30.0,150.0,82.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,8.5,8.5,0
+110981,2017-2020,39,Nữ,35.7,111.66666666666669,76.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+119645,2017-2020,47,Nữ,39.1,129.66666666666666,93.66666666666669,Không,Không,Không,Không,Có,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+141510,2021-2023,35,Nam,27.1,119.66666666666669,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,2.0,1 lần/tuần,9.0,10.5,0
+111452,2017-2020,62,Nam,23.8,120.66666666666669,72.0,Không,Có,Không,Có,Không,Có,Có,Hằng ngày,120.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,7.5,0
+120792,2017-2020,47,Nam,35.3,131.0,92.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Hằng ngày,3.0,2–3 lần/tháng,11.0,9.0,0
+115243,2017-2020,34,Nữ,36.4,106.0,70.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,7.0,7.5,0
+123539,2017-2020,60,Nam,38.3,146.33333333333334,95.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1 lần/tuần,5.0,1 lần/tháng,7.0,8.5,0
+121386,2017-2020,48,Nam,33.7,126.0,82.0,Có,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,900.0,Có,1–2 lần/năm,6.0,1–2 lần/năm,9.0,9.0,0
+120410,2017-2020,51,Nữ,22.4,106.66666666666669,75.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,3–6 lần/năm,6.5,11.0,0
+123842,2017-2020,71,Nam,27.3,113.0,65.0,Không,Có,Không,Không,Có,Có,Có,Hằng ngày,360.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,6.5,6.0,0
+122074,2017-2020,63,Nam,27.7,106.66666666666669,66.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,10.0,10.0,0
+112126,2017-2020,68,Nữ,29.9,141.33333333333334,77.66666666666667,Không,Có,Không,Có,Không,Có,Có,Thỉnh thoảng,600.0,Có,2 lần/tuần,4.0,2 lần/tuần,9.0,9.0,0
+137274,2021-2023,61,Nam,25.2,139.0,85.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,6.5,6.5,0
+142143,2021-2023,44,Nam,26.6,124.66666666666669,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,1.0,1–2 lần/năm,7.0,7.5,0
+138255,2021-2023,65,Nữ,34.5,97.0,60.333333333333336,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+120647,2017-2020,80,Nữ,34.6,116.33333333333331,44.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.0,7.0,0
+123355,2017-2020,32,Nam,40.2,121.33333333333331,73.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,5.0,7–11 lần/năm,7.0,7.0,0
+111171,2017-2020,35,Nữ,26.3,119.0,80.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,3.0,2–3 lần/tháng,9.0,9.0,0
+123252,2017-2020,37,Nữ,35.1,108.66666666666669,78.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,2–3 lần/tháng,8.0,2–3 lần/tháng,7.5,7.5,0
+114251,2017-2020,60,Nam,28.8,123.33333333333331,78.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–4 lần/tuần,3.0,2 lần/tuần,5.0,10.0,0
+121644,2017-2020,52,Nam,27.8,120.0,81.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Hằng ngày,4.0,1–2 lần/năm,5.0,6.0,0
+133846,2021-2023,54,Nam,32.9,154.66666666666666,95.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,2.0,Gần như hằng ngày,5.0,4.0,0
+112182,2017-2020,41,Nam,36.5,117.0,75.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.5,8.5,0
+120415,2017-2020,22,Nam,27.0,110.33333333333331,61.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,7–11 lần/năm,4.0,3–6 lần/năm,4.0,8.0,0
+112694,2017-2020,33,Nữ,22.3,102.33333333333331,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,8.5,7.0,0
+131411,2021-2023,53,Nữ,36.9,124.0,88.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,780.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.5,8.5,0
+121512,2017-2020,80,Nam,28.1,177.0,91.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,1.0,3–4 lần/tuần,7.0,7.0,0
+114068,2017-2020,32,Nữ,24.4,137.66666666666666,93.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Hằng ngày,12.0,Hằng ngày,5.5,5.5,0
+134980,2021-2023,65,Nữ,47.1,137.0,87.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,840.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+141295,2021-2023,61,Nữ,22.9,111.0,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,Gần như hằng ngày,4.0,3–4 lần/tuần,9.5,10.0,0
+116043,2017-2020,80,Nam,29.6,143.0,82.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,7.5,7.5,0
+119658,2017-2020,70,Nam,35.8,108.66666666666669,49.0,Có,Có,Có,Có,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,1
+121630,2017-2020,50,Nữ,47.1,116.33333333333331,80.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,7.5,0
+138392,2021-2023,70,Nam,25.6,115.33333333333331,64.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+124170,2017-2020,69,Nữ,29.3,107.66666666666669,56.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,,Có,3–4 lần/tuần,2.0,1 lần/tháng,10.0,11.0,0
+141628,2021-2023,58,Nữ,33.2,94.33333333333331,67.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.0,9.0,0
+136031,2021-2023,57,Nữ,32.7,149.33333333333334,105.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,2–3 lần/tháng,2.0,3–6 lần/năm,7.5,7.5,0
+132938,2021-2023,58,Nam,23.5,134.66666666666666,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Gần như hằng ngày,2.0,1–2 lần/năm,6.0,3.5,0
+111304,2017-2020,79,Nam,28.6,136.0,64.33333333333333,Không,Có,Không,Có,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,8.0,8.0,1
+135661,2021-2023,59,Nam,27.5,89.33333333333333,60.333333333333336,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Có,Có,Thỉnh thoảng,300.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,7.0,10.0,0
+134563,2021-2023,60,Nam,25.4,142.0,67.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,2.0,3–6 lần/năm,10.5,10.5,0
+123566,2017-2020,37,Nữ,34.0,123.66666666666669,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,5.0,1–2 lần/năm,7.0,9.0,0
+133287,2021-2023,71,Nam,35.5,106.66666666666669,59.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,1.0,1–2 lần/năm,8.0,8.0,0
+112123,2017-2020,79,Nam,32.1,141.33333333333334,74.33333333333333,Có,Có,Có,Có,Có,Có,Có,Hiện không hút,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+133461,2021-2023,67,Nữ,22.7,113.66666666666669,66.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,3.0,2–3 lần/tháng,10.0,9.0,0
+141110,2021-2023,65,Nữ,23.5,129.33333333333334,72.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,7–11 lần/năm,5.0,Không lần nào trong năm qua,7.0,7.5,0
+121918,2017-2020,63,Nam,21.1,119.33333333333331,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–4 lần/tuần,4.0,Không lần nào trong năm qua,9.0,13.0,0
+137567,2021-2023,36,Nữ,32.2,114.66666666666669,71.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,3.0,3–6 lần/năm,5.0,5.0,0
+121489,2017-2020,80,Nam,36.1,96.0,48.66666666666666,Có,Có,Không,Có,Có,Có,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,8.5,0
+135783,2021-2023,59,Nam,30.0,128.66666666666666,73.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,2 lần/tuần,12.0,2 lần/tuần,6.0,6.0,0
+136693,2021-2023,45,Nữ,35.0,104.33333333333331,70.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,6.5,8.0,0
+138502,2021-2023,58,Nữ,18.7,139.0,75.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.5,9.0,0
+113910,2017-2020,38,Nam,27.1,121.33333333333331,71.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,Hằng ngày,3.0,Gần như hằng ngày,3.0,8.0,0
+115359,2017-2020,30,Nam,18.3,119.33333333333331,61.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,8.5,11.0,0
+139700,2021-2023,57,Nữ,34.8,139.33333333333334,83.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Gần như hằng ngày,2.0,2–3 lần/tháng,6.0,9.5,0
+115354,2017-2020,34,Nữ,40.7,91.66666666666669,59.333333333333336,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,540.0,Có,1 lần/tuần,2.0,1 lần/tháng,7.0,8.0,0
+122063,2017-2020,44,Nữ,27.2,107.66666666666669,62.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+135407,2021-2023,60,Nữ,34.2,130.66666666666666,89.0,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Gần như hằng ngày,8.0,Gần như hằng ngày,10.5,10.5,0
+122346,2017-2020,33,Nam,26.4,100.33333333333331,63.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Gần như hằng ngày,1.0,1–2 lần/năm,6.0,10.0,0
+136385,2021-2023,63,Nam,28.1,138.66666666666666,62.333333333333336,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,3.0,3–6 lần/năm,11.0,11.0,0
+121585,2017-2020,44,Nam,19.7,104.0,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,4.0,1 lần/tuần,7.0,8.0,0
+142208,2021-2023,28,Nữ,34.8,105.33333333333331,66.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,3–6 lần/năm,1.0,1–2 lần/năm,9.0,9.0,0
+136634,2021-2023,69,Nam,18.6,133.66666666666666,83.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,Hằng ngày,2.0,Gần như hằng ngày,8.5,8.5,1
+121122,2017-2020,46,Nam,25.5,128.0,89.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,8.0,0
+109962,2017-2020,76,Nam,29.2,114.33333333333331,59.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+110353,2017-2020,71,Nam,26.7,127.66666666666669,65.33333333333333,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,20.0,Có,2 lần/tuần,2.0,2–3 lần/tháng,10.5,9.5,0
+112621,2017-2020,62,Nữ,29.5,122.33333333333331,81.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.0,8.0,0
+142091,2021-2023,35,Nữ,20.4,117.33333333333331,80.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,2.0,1–2 lần/năm,7.0,6.0,0
+121735,2017-2020,80,Nam,31.5,145.0,75.33333333333333,Không,Có,Không,Không,Có,Có,Có,Hiện không hút,300.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,1
+138812,2021-2023,64,Nữ,29.7,133.33333333333334,81.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,1.0,1 lần/tuần,7.0,7.0,0
+136408,2021-2023,63,Nam,30.2,127.66666666666669,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,3–4 lần/tuần,3.0,3–6 lần/năm,8.5,8.5,1
+115499,2017-2020,28,Nữ,26.3,84.33333333333333,55.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,1–2 lần/năm,7.5,8.0,0
+132373,2021-2023,80,Nữ,22.6,153.0,78.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,7.5,8.0,0
+140502,2021-2023,54,Nam,37.5,141.0,91.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,3.0,1 lần/tháng,6.5,14.0,0
+123619,2017-2020,61,Nam,32.6,110.33333333333331,61.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,8.0,8.0,0
+110851,2017-2020,26,Nữ,18.0,108.33333333333331,49.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,9.5,0
+111036,2017-2020,75,Nam,33.8,105.66666666666669,57.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.0,8.0,0
+116826,2017-2020,46,Nam,23.9,127.66666666666669,75.0,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,10.0,9.0,0
+140888,2021-2023,46,Nữ,26.5,125.66666666666669,80.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Gần như hằng ngày,3.0,3–4 lần/tuần,10.5,10.0,0
+141441,2021-2023,56,Nữ,27.0,150.66666666666666,95.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Gần như hằng ngày,4.0,Gần như hằng ngày,6.0,6.5,0
+112938,2017-2020,64,Nữ,29.9,107.66666666666669,67.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.0,8.0,0
+141428,2021-2023,32,Nam,44.4,125.0,97.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,8.0,8.0,0
+110833,2017-2020,68,Nữ,25.7,104.0,64.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+123059,2017-2020,68,Nữ,40.2,126.66666666666669,79.0,Không,Có,Có,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.5,5.5,0
+111257,2017-2020,70,Nam,31.5,126.66666666666669,77.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,6.5,8.0,0
+119504,2017-2020,44,Nam,30.6,123.33333333333331,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,4.0,1–2 lần/năm,6.5,7.0,0
+138046,2021-2023,58,Nữ,22.0,151.66666666666666,87.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,13.0,0
+141374,2021-2023,30,Nữ,25.8,107.33333333333331,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,2.0,2 lần/tuần,7.5,8.0,0
+130386,2021-2023,34,Nam,30.2,115.0,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,2.0,1–2 lần/năm,7.5,8.0,0
+130807,2021-2023,60,Nữ,20.9,197.3333333333333,108.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,4.0,2–3 lần/tháng,10.0,7.0,0
+132741,2021-2023,70,Nữ,35.6,120.0,68.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tháng,3.0,1–2 lần/năm,9.5,9.5,0
+120435,2017-2020,59,Nam,15.7,134.33333333333334,87.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,6.0,2–3 lần/tháng,4.0,5.0,0
+139173,2021-2023,65,Nữ,31.0,101.66666666666669,52.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–4 lần/tuần,2.0,7–11 lần/năm,8.0,8.0,0
+113669,2017-2020,63,Nam,26.3,123.66666666666669,69.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,7.5,0
+122369,2017-2020,26,Nữ,21.9,117.66666666666669,84.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,4.0,8.0,0
+133780,2021-2023,70,Nữ,24.3,116.66666666666669,75.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.0,0
+110027,2017-2020,22,Nữ,24.8,110.33333333333331,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,9.0,10.0,0
+117835,2017-2020,55,Nam,20.4,136.33333333333334,75.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,900.0,Có,2 lần/tuần,5.0,2 lần/tuần,4.0,7.5,0
+141922,2021-2023,74,Nữ,24.9,101.0,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+119508,2017-2020,37,Nữ,19.7,110.0,64.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,1 lần/tuần,4.0,Không lần nào trong năm qua,7.5,12.0,0
+120363,2017-2020,45,Nam,19.0,121.0,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.0,9.0,0
+132398,2021-2023,31,Nam,24.6,112.66666666666669,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,30.0,Có,3–4 lần/tuần,2.0,3–4 lần/tuần,8.0,9.0,0
+131800,2021-2023,54,Nữ,35.6,116.66666666666669,67.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.0,10.5,0
+136553,2021-2023,38,Nam,26.0,114.66666666666669,78.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,2.0,3–6 lần/năm,6.5,6.5,0
+137139,2021-2023,53,Nữ,38.5,103.66666666666669,61.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,10.0,0
+121255,2017-2020,33,Nữ,39.5,121.0,86.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,8.0,9.0,0
+133852,2021-2023,69,Nữ,41.0,103.66666666666669,70.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.5,7.0,1
+130703,2021-2023,51,Nữ,39.2,128.66666666666666,91.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,6.0,2 lần/tuần,6.0,5.0,0
+112593,2017-2020,42,Nam,34.5,116.0,81.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tuần,3.0,1–2 lần/năm,8.0,10.0,0
+140581,2021-2023,75,Nữ,37.1,125.0,58.66666666666666,Có,Có,Có,Có,Không,Không,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+123310,2017-2020,52,Nữ,50.4,124.66666666666669,69.66666666666667,Không,Không,Có,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,10.0,0
+130674,2021-2023,68,Nữ,21.7,113.66666666666669,70.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,7.5,9.5,0
+118900,2017-2020,45,Nam,22.1,159.0,104.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,4.0,7–11 lần/năm,7.5,10.0,0
+123571,2017-2020,54,Nam,29.6,130.33333333333334,86.33333333333333,Không,Không,Không,Không,Không biết,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+116426,2017-2020,43,Nữ,38.5,124.66666666666669,85.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,7.5,7.5,0
+134545,2021-2023,23,Nam,32.8,130.0,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,6.5,6.0,0
+123852,2017-2020,60,Nữ,19.1,130.33333333333334,81.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+140043,2021-2023,33,Nam,29.6,114.0,75.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.0,6.0,0
+130834,2021-2023,30,Nam,28.7,98.66666666666669,68.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–4 lần/tuần,3.0,3–6 lần/năm,9.0,9.0,0
+134965,2021-2023,66,Nữ,27.8,108.0,58.333333333333336,Không,Có,Có,Không,Không,Có,Có,Thỉnh thoảng,360.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,5.0,5.0,1
+113904,2017-2020,73,Nữ,40.7,125.33333333333331,79.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.5,0
+122654,2017-2020,55,Nam,31.5,133.0,83.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,Hằng ngày,2.0,2 lần/tuần,8.0,4.0,0
+124186,2017-2020,80,Nam,21.2,162.66666666666666,78.0,Không,Không,Có,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,9.5,8.5,0
+119105,2017-2020,57,Nam,30.4,139.66666666666666,78.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+114591,2017-2020,61,Nữ,34.0,120.0,68.0,Có,Có,Không,Có,Không,Có,Có,Hiện không hút,240.0,Có,7–11 lần/năm,3.0,1–2 lần/năm,7.5,7.0,0
+119166,2017-2020,42,Nam,28.2,151.0,94.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.0,8.0,0
+141032,2021-2023,45,Nam,24.2,110.33333333333331,63.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,Gần như hằng ngày,4.0,1 lần/tuần,9.0,8.0,0
+135809,2021-2023,45,Nam,31.4,115.33333333333331,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,3.0,1 lần/tuần,6.5,12.5,0
+122387,2017-2020,72,Nam,41.0,105.33333333333331,67.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,10.0,0
+123492,2017-2020,69,Nam,31.1,130.33333333333334,86.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+133511,2021-2023,62,Nữ,25.8,119.33333333333331,85.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+116247,2017-2020,27,Nữ,40.6,109.33333333333331,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,780.0,Có,2–3 lần/tháng,7.0,2–3 lần/tháng,6.5,7.0,0
+123775,2017-2020,80,Nữ,26.8,148.33333333333334,72.0,Không,Có,Không,Có,Có,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+120420,2017-2020,54,Nam,26.9,119.33333333333331,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,7.0,8.0,0
+119772,2017-2020,36,Nam,25.1,117.66666666666669,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,8.0,7.5,0
+116747,2017-2020,59,Nữ,23.1,116.33333333333331,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.0,7.5,0
+124240,2017-2020,75,Nam,25.2,153.66666666666666,85.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,8.0,0
+115569,2017-2020,48,Nam,31.3,127.0,81.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,12.0,1 lần/tháng,9.0,8.5,0
+141216,2021-2023,32,Nam,30.7,113.0,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,0
+112929,2017-2020,48,Nữ,47.8,144.0,91.0,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+119890,2017-2020,51,Nữ,32.9,104.66666666666669,70.66666666666667,Không,Không,Có,Không,Không,Có,Có,Hiện không hút,360.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.0,6.0,0
+114342,2017-2020,23,Nữ,23.5,91.33333333333331,60.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,1–2 lần/năm,3.0,1–2 lần/năm,12.0,12.0,0
+111930,2017-2020,73,Nam,34.0,102.0,56.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,4.0,Không lần nào trong năm qua,6.5,7.5,0
+110128,2017-2020,48,Nam,31.7,131.66666666666666,80.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,6.0,8.0,0
+134834,2021-2023,71,Nữ,30.2,123.66666666666669,61.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,12.0,Không lần nào trong năm qua,7.5,5.0,1
+111511,2017-2020,32,Nam,28.3,123.0,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,1 lần/tuần,1.0,1 lần/tuần,8.0,8.0,0
+135094,2021-2023,34,Nam,31.2,115.0,77.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,3–4 lần/tuần,3.0,2–3 lần/tháng,7.5,7.5,0
+120049,2017-2020,75,Nam,25.7,168.66666666666666,88.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+121582,2017-2020,31,Nữ,28.0,106.33333333333331,67.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,9.0,5.0,0
+109317,2017-2020,28,Nữ,30.1,110.0,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–4 lần/tuần,3.0,2 lần/tuần,7.5,9.5,0
+131803,2021-2023,46,Nữ,31.0,112.66666666666669,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,8.0,9.0,0
+139981,2021-2023,45,Nam,61.5,120.0,83.0,Có,Không,Có,Không,Không,Không,Có,Hiện không hút,180.0,Có,Gần như hằng ngày,3.0,1 lần/tháng,8.0,10.0,0
+139260,2021-2023,49,Nam,24.2,121.33333333333331,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,8.0,Hằng ngày,7.0,11.0,0
+141362,2021-2023,42,Nam,24.6,132.0,86.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,2 lần/tuần,3.0,1 lần/tháng,8.5,8.5,0
+137820,2021-2023,32,Nam,19.5,114.0,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,7–11 lần/năm,2.0,3–6 lần/năm,8.0,8.5,0
+122081,2017-2020,73,Nam,30.0,164.66666666666666,73.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,Hằng ngày,4.0,1 lần/tuần,10.0,10.0,0
+139728,2021-2023,31,Nữ,32.1,118.0,87.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,6.5,10.0,0
+120829,2017-2020,53,Nữ,52.8,107.33333333333331,74.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1–2 lần/năm,6.0,1–2 lần/năm,9.0,8.5,0
+114236,2017-2020,38,Nam,37.2,135.66666666666666,86.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,1 lần/tuần,15.0,1 lần/tuần,9.0,6.0,0
+112072,2017-2020,62,Nam,47.5,113.66666666666669,78.33333333333333,Không,Không,Có,Không,Không,Không,Có,Hằng ngày,840.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,3.5,0
+136490,2021-2023,61,Nam,29.7,113.33333333333331,76.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,8.5,8.5,0
+137339,2021-2023,49,Nam,23.8,118.33333333333331,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,7.0,0
+120899,2017-2020,60,Nữ,28.6,105.66666666666669,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,9.5,0
+120141,2017-2020,67,Nam,30.0,128.66666666666666,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.5,8.0,0
+136848,2021-2023,30,Nữ,31.2,109.66666666666669,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.0,9.0,0
+132851,2021-2023,43,Nữ,33.7,111.33333333333331,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,1 lần/tuần,2.0,3–6 lần/năm,7.5,7.5,0
+136101,2021-2023,67,Nữ,21.7,118.66666666666669,73.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,1080.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+112193,2017-2020,65,Nam,21.0,137.33333333333334,73.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,10.0,10.5,0
+117746,2017-2020,66,Nam,22.4,116.66666666666669,75.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,10.0,10.0,0
+141528,2021-2023,26,Nam,22.0,113.33333333333331,71.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,2 lần/tuần,12.0,1 lần/tuần,8.5,10.0,0
+130500,2021-2023,60,Nữ,30.6,139.66666666666666,83.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,6.0,0
+140841,2021-2023,54,Nam,21.2,105.66666666666669,62.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,900.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,6.0,5.0,0
+133035,2021-2023,29,Nữ,36.0,108.0,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,660.0,Có,1–2 lần/năm,12.0,1–2 lần/năm,6.0,9.0,0
+124559,2017-2020,74,Nam,29.6,96.0,63.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,9.0,8.0,0
+124618,2017-2020,69,Nam,19.9,124.0,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,2.0,2–3 lần/tháng,5.0,8.5,0
+113010,2017-2020,53,Nam,36.5,148.0,94.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,10.0,7–11 lần/năm,7.0,7.0,0
+130791,2021-2023,52,Nữ,36.8,148.0,94.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,6.0,7.5,0
+123123,2017-2020,58,Nam,40.9,143.0,75.0,Có,Có,Có,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+137670,2021-2023,63,Nữ,24.4,184.0,91.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,4.0,1–2 lần/năm,8.5,9.5,0
+135570,2021-2023,47,Nam,47.9,119.66666666666669,83.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+119810,2017-2020,20,Nữ,26.3,95.0,60.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.0,9.0,0
+131291,2021-2023,62,Nữ,27.7,112.0,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,9.0,9.0,0
+140875,2021-2023,25,Nữ,22.9,112.0,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,7.0,11.0,0
+139789,2021-2023,34,Nam,25.1,118.33333333333331,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,9.0,11.0,0
+115883,2017-2020,36,Nam,24.3,120.66666666666669,82.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,8.0,8.0,0
+116888,2017-2020,51,Nữ,21.5,107.33333333333331,69.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.0,10.0,0
+130450,2021-2023,54,Nam,36.3,104.0,70.0,Tiền đái tháo đường (borderline),Có,Có,Có,Không,Có,Có,Hiện không hút,240.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,8.0,8.0,1
+131569,2021-2023,39,Nữ,32.1,105.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,6.5,8.0,0
+116459,2017-2020,69,Nam,27.2,120.0,69.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+116807,2017-2020,78,Nam,23.8,189.0,62.333333333333336,Không,Có,Không,Có,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,9.0,9.0,0
+131108,2021-2023,68,Nữ,20.2,133.66666666666666,62.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,4.0,8.0,0
+122423,2017-2020,47,Nam,36.1,117.33333333333331,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,8.0,3–4 lần/tuần,8.5,9.0,0
+137581,2021-2023,39,Nam,25.2,122.33333333333331,67.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,8.0,8.5,0
+117807,2017-2020,67,Nữ,36.6,140.0,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.5,8.5,0
+133688,2021-2023,55,Nữ,18.0,138.66666666666666,94.66666666666669,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,6.0,6.0,1
+137067,2021-2023,58,Nam,32.5,115.66666666666669,87.66666666666667,Có,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,2 lần/tuần,9.0,2 lần/tuần,8.0,6.0,0
+118079,2017-2020,61,Nam,27.4,166.33333333333334,101.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2 lần/tuần,3.0,Không lần nào trong năm qua,4.0,4.0,0
+113637,2017-2020,35,Nữ,28.2,93.0,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,90.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,9.5,11.5,0
+117263,2017-2020,56,Nam,32.7,134.0,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,7.5,8.5,0
+122271,2017-2020,22,Nam,31.2,140.66666666666666,77.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,10.0,0
+114486,2017-2020,80,Nam,29.2,154.0,60.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+124815,2017-2020,52,Nam,29.5,140.0,86.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,6.0,6.0,0
+118609,2017-2020,53,Nữ,23.6,139.33333333333334,85.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Hằng ngày,3.0,1–2 lần/năm,9.5,4.0,0
+142060,2021-2023,43,Nữ,34.4,110.0,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,1 lần/tuần,1.0,1–2 lần/năm,6.5,11.0,0
+123038,2017-2020,75,Nam,34.1,121.33333333333331,70.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,5.0,1 lần/tháng,6.0,6.0,0
+117818,2017-2020,59,Nam,27.4,99.66666666666669,59.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,1 lần/tuần,4.0,2–3 lần/tháng,9.0,9.0,0
+141576,2021-2023,73,Nữ,43.9,111.66666666666669,76.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,10.0,10.0,0
+138257,2021-2023,72,Nữ,20.5,162.66666666666666,82.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+124401,2017-2020,54,Nữ,21.9,114.0,64.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,6.5,6.0,0
+139676,2021-2023,71,Nữ,30.3,132.66666666666666,66.0,Không,Có,Có,Có,Không,Có,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,15.0,3–6 lần/năm,10.0,11.5,0
+110136,2017-2020,38,Nam,23.0,116.33333333333331,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,3.0,1–2 lần/năm,9.0,9.0,0
+137655,2021-2023,48,Nam,23.1,137.33333333333334,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,12.0,Không lần nào trong năm qua,9.0,10.0,0
+118384,2017-2020,47,Nam,33.1,125.33333333333331,79.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–4 lần/tuần,4.0,2 lần/tuần,7.0,7.0,0
+135551,2021-2023,64,Nữ,35.8,138.0,85.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,5.5,6.0,0
+110226,2017-2020,26,Nữ,29.4,102.66666666666669,74.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,10.0,0
+131630,2021-2023,39,Nam,29.2,132.33333333333334,82.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,Gần như hằng ngày,2.0,1 lần/tháng,9.0,9.0,0
+136931,2021-2023,69,Nam,32.1,137.33333333333334,77.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,2 lần/tuần,3.0,1 lần/tuần,7.0,7.0,0
+109429,2017-2020,27,Nam,19.6,100.66666666666669,62.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,12.0,Không biết,6.0,8.0,0
+138387,2021-2023,51,Nam,29.7,124.33333333333331,85.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,1–2 lần/năm,14.0,14.0,0
+122339,2017-2020,68,Nam,27.4,91.0,45.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,4.0,2 lần/tuần,6.5,7.5,0
+131951,2021-2023,69,Nam,49.5,124.66666666666669,61.66666666666666,Có,Có,Không,Có,Có,Có,Có,Hiện không hút,600.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,9.0,0
+131455,2021-2023,65,Nữ,46.7,156.33333333333334,91.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,9.5,10.0,0
+140916,2021-2023,63,Nam,18.4,110.0,68.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,Hằng ngày,2.0,1 lần/tuần,9.0,9.0,0
+119809,2017-2020,50,Nữ,40.1,129.0,90.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,6.5,7.0,0
+121188,2017-2020,35,Nữ,24.2,89.66666666666667,49.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,9.0,10.0,0
+110744,2017-2020,80,Nam,25.8,148.66666666666666,71.0,Không,Không,Có,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,9.5,9.5,1
+131701,2021-2023,46,Nữ,42.1,121.33333333333331,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–4 lần/tuần,3.0,1 lần/tháng,6.5,8.0,0
+119234,2017-2020,41,Nữ,32.3,114.0,83.66666666666667,Không,Không,Không,Không,Có,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,7.0,9.0,0
+118279,2017-2020,65,Nữ,26.4,97.66666666666669,57.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,7.0,0
+118091,2017-2020,72,Nam,32.9,134.33333333333334,62.66666666666666,Không,Có,Có,Có,Không,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+123511,2017-2020,35,Nữ,29.6,117.33333333333331,83.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,3–4 lần/tuần,4.0,3–4 lần/tuần,8.0,9.0,0
+117026,2017-2020,32,Nữ,37.1,110.66666666666669,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,5.0,1 lần/tháng,6.0,9.0,0
+113840,2017-2020,62,Nam,23.6,131.66666666666666,81.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,8.0,8.0,0
+122536,2017-2020,54,Nam,26.1,96.66666666666669,62.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,Gần như hằng ngày,1.0,2–3 lần/tháng,6.0,6.0,0
+133858,2021-2023,49,Nữ,26.0,139.66666666666666,100.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–4 lần/tuần,2.0,7–11 lần/năm,7.0,8.0,0
+110028,2017-2020,23,Nữ,19.2,108.0,65.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,9.5,8.5,0
+121543,2017-2020,61,Nam,46.5,152.0,88.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,6.0,2 lần/tuần,3.0,3.0,0
+131618,2021-2023,45,Nam,36.8,123.33333333333331,92.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Gần như hằng ngày,1.0,1 lần/tháng,8.0,9.0,0
+135284,2021-2023,67,Nữ,49.4,144.66666666666666,60.0,Có,Có,Không,Không,Không,Có,Có,Hiện không hút,900.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,9.5,10.0,0
+115138,2017-2020,48,Nam,42.9,178.66666666666666,92.66666666666669,Có,Không,Có,Không,Không,Có,Có,Hiện không hút,,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,8.0,9.0,0
+113254,2017-2020,66,Nữ,22.1,113.0,56.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,10.5,0
+122212,2017-2020,36,Nam,25.4,110.0,66.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,5.0,14.0,0
+137801,2021-2023,68,Nam,29.6,139.33333333333334,90.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,1.0,7–11 lần/năm,7.0,11.0,0
+112609,2017-2020,62,Nữ,36.5,132.0,85.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.5,8.5,0
+137649,2021-2023,34,Nữ,23.8,119.33333333333331,82.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1 lần/tháng,5.0,1 lần/tháng,8.5,9.0,0
+117436,2017-2020,76,Nam,25.9,125.66666666666669,63.0,Tiền đái tháo đường (borderline),Không,Không,Có,Không,Không,Có,Hiện không hút,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,5.0,8.5,1
+132201,2021-2023,74,Nữ,33.5,134.33333333333334,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,8.0,8.0,0
+113233,2017-2020,41,Nữ,40.4,120.0,74.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,780.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.0,9.0,0
+117598,2017-2020,70,Nam,36.9,112.66666666666669,53.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,3.0,3–6 lần/năm,8.0,8.5,0
+110717,2017-2020,61,Nữ,18.8,128.0,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,Hằng ngày,5.0,Hằng ngày,7.0,6.0,0
+114199,2017-2020,34,Nữ,33.0,102.66666666666669,69.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,9.0,0
+120863,2017-2020,54,Nam,20.4,95.66666666666669,62.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tháng,4.0,1–2 lần/năm,6.0,9.0,0
+132540,2021-2023,67,Nam,24.7,129.0,62.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,8.0,Gần như hằng ngày,4.0,4.0,0
+113944,2017-2020,57,Nam,31.1,115.66666666666669,73.66666666666667,Không,Không,Có,Có,Không,Có,Có,Hiện không hút,480.0,Có,1 lần/tháng,5.0,1 lần/tháng,10.0,10.0,0
+135957,2021-2023,53,Nữ,37.2,123.33333333333331,92.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.5,8.0,0
+140430,2021-2023,48,Nữ,24.2,118.66666666666669,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,4.0,3–4 lần/tuần,7.0,10.0,0
+138600,2021-2023,34,Nữ,35.3,94.0,68.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,9.0,10.0,0
+115715,2017-2020,62,Nam,30.9,149.33333333333334,84.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,7.0,7.0,0
+122982,2017-2020,53,Nam,24.2,139.66666666666666,80.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.0,8.0,0
+122683,2017-2020,54,Nam,25.4,160.0,96.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,3.0,1–2 lần/năm,10.5,6.5,0
+111077,2017-2020,67,Nữ,27.9,173.33333333333334,87.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,1
+115144,2017-2020,56,Nam,22.4,114.0,84.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,10.0,8.0,0
+138034,2021-2023,29,Nam,29.6,119.0,92.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,3.0,1–2 lần/năm,6.5,10.0,0
+133690,2021-2023,72,Nam,29.4,171.0,93.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,150.0,Có,3–4 lần/tuần,3.0,2 lần/tuần,5.5,5.5,1
+136210,2021-2023,58,Nữ,38.9,105.66666666666669,75.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,4.5,5.5,0
+112200,2017-2020,80,Nam,35.3,141.66666666666666,77.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,8.0,8.0,0
+135504,2021-2023,27,Nữ,41.6,114.33333333333331,85.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,1–2 lần/năm,3.0,Không lần nào trong năm qua,10.0,12.0,0
+111789,2017-2020,38,Nữ,27.9,103.33333333333331,70.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tháng,1.0,1–2 lần/năm,8.0,8.0,0
+138377,2021-2023,33,Nam,23.5,134.0,83.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–4 lần/tuần,4.0,2–3 lần/tháng,5.0,6.0,0
+136040,2021-2023,41,Nữ,32.2,98.0,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.0,8.5,0
+135316,2021-2023,33,Nữ,18.7,104.66666666666669,58.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.5,0
+120251,2017-2020,64,Nữ,33.9,110.66666666666669,62.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+131414,2021-2023,43,Nam,24.3,119.33333333333331,82.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,2–3 lần/tháng,3.0,Không lần nào trong năm qua,8.0,8.5,0
+116079,2017-2020,38,Nam,32.8,130.66666666666666,81.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,10.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+133425,2021-2023,31,Nam,19.9,118.0,65.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,7.0,3–4 lần/tuần,10.0,11.0,0
+119053,2017-2020,49,Nữ,29.7,106.66666666666669,74.66666666666667,Không,Có,Không,Không,Có,Không,Có,Hiện không hút,150.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+116336,2017-2020,40,Nữ,32.0,106.66666666666669,77.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,4.0,3.0,0
+133715,2021-2023,70,Nam,36.5,136.0,77.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.5,8.0,0
+137534,2021-2023,48,Nam,29.1,131.66666666666666,85.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,2.0,1–2 lần/năm,4.0,4.0,0
+136771,2021-2023,21,Nam,24.4,112.66666666666669,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,5.0,8.0,0
+136451,2021-2023,80,Nam,29.2,121.66666666666669,56.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,7.5,0
+137808,2021-2023,66,Nữ,18.3,103.33333333333331,60.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.5,10.0,0
+121635,2017-2020,72,Nữ,26.2,105.33333333333331,60.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Hằng ngày,3.0,3–4 lần/tuần,9.0,9.0,1
+111625,2017-2020,80,Nam,26.9,146.33333333333334,67.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+124458,2017-2020,35,Nam,25.1,109.33333333333331,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,5.0,3–6 lần/năm,8.0,9.5,0
+111097,2017-2020,77,Nam,26.1,125.33333333333331,62.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,6.0,6.0,0
+134137,2021-2023,30,Nam,44.2,130.0,82.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,8.0,8.0,0
+137255,2021-2023,54,Nữ,32.3,112.66666666666669,75.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,1 lần/tuần,2.0,1–2 lần/năm,8.5,8.5,0
+115864,2017-2020,56,Nam,22.2,149.33333333333334,95.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+132623,2021-2023,75,Nữ,37.9,127.0,79.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,Hằng ngày,4.0,Hằng ngày,8.0,8.0,0
+132549,2021-2023,65,Nam,32.7,117.0,75.66666666666667,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+116387,2017-2020,56,Nữ,37.0,151.33333333333334,70.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,6.5,7.0,0
+112999,2017-2020,69,Nam,24.3,128.0,70.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+113370,2017-2020,67,Nam,24.6,149.66666666666666,80.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,4.0,3–4 lần/tuần,8.0,7.0,0
+141910,2021-2023,60,Nữ,23.6,137.66666666666666,65.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–4 lần/tuần,3.0,1 lần/tuần,7.5,8.5,0
+110223,2017-2020,71,Nam,31.1,109.33333333333331,65.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,7.5,7.5,1
+130457,2021-2023,38,Nữ,23.0,127.0,81.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,780.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,8.5,13.5,0
+112949,2017-2020,47,Nữ,40.6,140.33333333333334,91.66666666666669,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,2–3 lần/tháng,4.0,2–3 lần/tháng,6.5,4.5,0
+114893,2017-2020,53,Nam,25.4,123.66666666666669,85.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,3.5,6.0,0
+137932,2021-2023,59,Nữ,22.0,112.66666666666669,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Gần như hằng ngày,4.0,Gần như hằng ngày,7.5,10.0,0
+118135,2017-2020,49,Nữ,36.1,127.33333333333331,89.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,8.0,10.0,0
+140436,2021-2023,26,Nam,26.9,122.0,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Gần như hằng ngày,4.0,2 lần/tuần,7.0,7.0,0
+117964,2017-2020,60,Nam,25.0,142.33333333333334,90.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+116271,2017-2020,52,Nữ,23.6,130.0,95.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+117624,2017-2020,46,Nam,40.5,125.0,86.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,12.0,12.0,0
+131731,2021-2023,69,Nữ,24.7,136.33333333333334,73.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,2.0,1–2 lần/năm,6.0,8.0,0
+142241,2021-2023,51,Nam,34.0,120.66666666666669,79.0,Tiền đái tháo đường (borderline),Không,Có,Có,Không,Có,Có,Hằng ngày,720.0,Có,Hằng ngày,6.0,Gần như hằng ngày,7.5,8.5,0
+134896,2021-2023,34,Nữ,30.6,106.0,77.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,600.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,6.0,6.0,0
+109855,2017-2020,29,Nam,23.2,118.33333333333331,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,1–2 lần/năm,9.0,8.5,0
+118306,2017-2020,24,Nữ,25.2,109.66666666666669,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.0,9.0,0
+110865,2017-2020,24,Nam,25.5,119.33333333333331,56.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2–3 lần/tháng,3.0,Không lần nào trong năm qua,8.5,7.5,0
+114963,2017-2020,74,Nam,24.2,154.66666666666666,84.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,10.0,11.0,0
+140161,2021-2023,73,Nam,30.9,150.33333333333334,94.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,5.0,5.0,0
+117839,2017-2020,33,Nam,50.0,127.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,6.0,5.5,0
+140584,2021-2023,62,Nữ,31.2,100.66666666666669,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,9.0,0
+118994,2017-2020,23,Nam,36.2,136.66666666666666,80.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–4 lần/tuần,4.0,2 lần/tuần,7.5,9.5,0
+122502,2017-2020,60,Nữ,37.2,145.66666666666666,87.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.5,10.0,0
+135344,2021-2023,43,Nữ,22.6,108.0,70.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,2.0,3–6 lần/năm,8.5,8.0,0
+112646,2017-2020,70,Nam,27.9,87.0,62.66666666666666,Không,Không,Không,Có,Không,Có,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,4.0,3–6 lần/năm,8.0,8.0,0
+139939,2021-2023,34,Nam,23.9,122.0,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Hằng ngày,6.0,Hằng ngày,7.5,8.5,0
+137564,2021-2023,51,Nam,33.8,131.66666666666666,82.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,8.0,Hằng ngày,7.0,10.0,0
+136521,2021-2023,41,Nam,24.2,142.33333333333334,97.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,660.0,Có,1 lần/tuần,3.0,1–2 lần/năm,10.0,10.0,0
+119340,2017-2020,31,Nam,30.4,114.33333333333331,66.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,2 lần/tuần,6.0,2 lần/tuần,7.0,9.0,0
+111980,2017-2020,47,Nữ,43.6,112.0,77.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,9.0,9.5,0
+119194,2017-2020,41,Nam,25.3,112.0,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,90.0,Có,1 lần/tuần,5.0,1 lần/tuần,7.0,10.0,0
+133343,2021-2023,59,Nam,28.6,128.0,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2 lần/tuần,2.0,1–2 lần/năm,5.5,6.5,0
+140697,2021-2023,49,Nữ,28.0,100.0,61.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,2 lần/tuần,2.0,1 lần/tuần,8.0,11.0,0
+116045,2017-2020,30,Nam,26.4,109.33333333333331,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,9.0,7.0,0
+110374,2017-2020,45,Nữ,49.7,119.0,83.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,0
+133946,2021-2023,80,Nam,30.3,153.0,87.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+112861,2017-2020,48,Nam,30.5,106.66666666666669,64.0,Không,Có,Có,Có,Không,Có,Có,Hiện không hút,840.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,0
+116873,2017-2020,33,Nữ,25.6,124.33333333333331,83.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,3–4 lần/tuần,1.0,1–2 lần/năm,8.0,13.5,0
+133666,2021-2023,33,Nam,28.9,123.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2 lần/tuần,2.0,3–6 lần/năm,7.5,8.0,0
+140718,2021-2023,61,Nữ,41.5,107.0,75.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+120992,2017-2020,69,Nữ,27.8,139.66666666666666,83.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,6.0,10.5,0
+113527,2017-2020,40,Nam,34.3,140.33333333333334,95.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,6.5,8.0,0
+115634,2017-2020,32,Nam,23.5,124.66666666666669,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,7–11 lần/năm,5.0,7–11 lần/năm,6.5,9.0,0
+111781,2017-2020,72,Nữ,46.0,137.33333333333334,70.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,8.5,9.0,1
+110232,2017-2020,62,Nam,51.2,124.0,73.33333333333333,Có,Có,Có,Không,Không,Không,Có,Hằng ngày,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.0,7.0,0
+141415,2021-2023,68,Nam,32.2,141.66666666666666,83.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,960.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.5,6.5,0
+118862,2017-2020,60,Nữ,20.8,143.33333333333334,76.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,1–2 lần/năm,7.0,7.0,0
+112492,2017-2020,65,Nam,30.4,106.66666666666669,70.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,3.0,Không lần nào trong năm qua,7.0,7.0,0
+118552,2017-2020,39,Nam,33.4,122.33333333333331,91.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,3–4 lần/tuần,4.0,2 lần/tuần,9.0,7.5,0
+138467,2021-2023,59,Nam,30.2,130.33333333333334,79.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,9.0,2–3 lần/tháng,7.5,6.5,0
+116745,2017-2020,46,Nam,30.6,109.0,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+131808,2021-2023,72,Nam,43.9,115.66666666666669,77.0,Không,Không,Không,Có,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,7.5,0
+139692,2021-2023,57,Nữ,29.0,129.0,72.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,9.5,0
+124264,2017-2020,26,Nam,21.2,114.33333333333331,60.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,3.0,7–11 lần/năm,11.0,10.0,0
+121789,2017-2020,35,Nam,21.9,112.0,57.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1 lần/tuần,6.0,1 lần/tuần,7.0,8.0,0
+138280,2021-2023,65,Nữ,52.5,131.66666666666666,78.33333333333333,Không,Không,Có,Không,Không,Không,Có,Hiện không hút,840.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+114859,2017-2020,68,Nam,33.4,124.0,77.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,5.0,2–3 lần/tháng,3.5,3.5,0
+120770,2017-2020,54,Nam,18.4,146.0,93.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,10.5,10.5,0
+138517,2021-2023,30,Nam,22.3,134.0,94.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–4 lần/tuần,7.0,3–4 lần/tuần,5.0,4.5,0
+142095,2021-2023,60,Nam,23.5,120.33333333333331,70.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,7.0,7.0,0
+120607,2017-2020,49,Nữ,40.1,111.0,81.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tháng,4.0,1 lần/tháng,8.0,8.0,0
+132121,2021-2023,80,Nữ,26.2,113.0,71.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1 lần/tháng,,1 lần/tháng,9.0,9.0,0
+109346,2017-2020,23,Nữ,55.1,112.0,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2 lần/tuần,2.0,1 lần/tuần,7.5,5.0,0
+132885,2021-2023,61,Nam,38.6,184.66666666666663,115.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1 lần/tuần,2.0,2–3 lần/tháng,10.0,9.0,0
+117648,2017-2020,43,Nữ,64.2,121.66666666666669,93.66666666666669,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,900.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,5.5,0
+137545,2021-2023,59,Nữ,30.9,113.66666666666669,81.33333333333333,Có,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,180.0,Có,1–2 lần/năm,1.0,1 lần/tháng,12.5,12.5,0
+123518,2017-2020,61,Nam,27.6,123.33333333333331,83.66666666666667,Có,Không,Không biết,Không biết,Có,Không,Có,Hiện không hút,300.0,Có,Hằng ngày,5.0,Hằng ngày,8.0,8.0,0
+119964,2017-2020,54,Nam,18.8,125.66666666666669,76.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2 lần/tuần,3.0,1–2 lần/năm,7.0,8.0,0
+136025,2021-2023,42,Nữ,24.0,110.33333333333331,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.5,10.0,0
+136407,2021-2023,58,Nam,26.0,135.0,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,600.0,Có,Gần như hằng ngày,2.0,Từ chối trả lời,11.0,11.0,0
+138081,2021-2023,57,Nữ,31.1,124.66666666666669,78.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,2.0,1–2 lần/năm,6.5,8.0,0
+112282,2017-2020,50,Nữ,30.6,117.33333333333331,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,2 lần/tuần,2.0,7–11 lần/năm,8.5,9.0,0
+136073,2021-2023,70,Nữ,34.0,130.0,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,,Không lần nào trong năm qua,7.0,7.0,0
+131457,2021-2023,73,Nữ,32.7,78.33333333333333,54.66666666666666,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.5,8.5,1
+110611,2017-2020,67,Nữ,28.7,133.33333333333334,83.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,7.5,9.0,0
+121114,2017-2020,29,Nữ,35.4,110.66666666666669,77.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,3.0,2–3 lần/tháng,8.0,9.0,0
+138141,2021-2023,67,Nữ,29.8,202.3333333333333,83.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,8.0,0
+113768,2017-2020,66,Nữ,15.4,153.33333333333334,100.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,8.0,8.0,1
+123416,2017-2020,61,Nam,32.2,124.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,3.0,Không lần nào trong năm qua,7.0,7.0,0
+120119,2017-2020,62,Nam,25.8,103.66666666666669,54.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+134511,2021-2023,34,Nữ,39.2,120.66666666666669,74.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,8.0,8.0,0
+117893,2017-2020,55,Nữ,27.6,112.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tuần,6.0,2–3 lần/tháng,7.0,6.5,0
+124284,2017-2020,55,Nữ,38.5,133.33333333333334,81.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,6.0,9.0,0
+136849,2021-2023,53,Nam,30.5,118.0,72.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.5,0
+140421,2021-2023,80,Nam,27.3,108.0,72.66666666666667,Không,Không,Không,Có,Có,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,3.0,7–11 lần/năm,8.0,9.0,0
+133059,2021-2023,63,Nam,24.8,129.0,78.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.0,7.0,0
+120388,2017-2020,61,Nữ,26.0,118.0,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,7.0,9.0,0
+114276,2017-2020,42,Nam,30.9,116.66666666666669,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,1–2 lần/năm,8.0,8.0,0
+130508,2021-2023,69,Nữ,22.9,110.33333333333331,61.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+132352,2021-2023,42,Nữ,30.8,102.66666666666669,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,3.0,2–3 lần/tháng,9.0,6.0,1
+115770,2017-2020,42,Nam,33.4,124.0,85.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,6.5,9.5,0
+118450,2017-2020,21,Nam,26.6,125.0,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,7.0,7.5,0
+115791,2017-2020,63,Nam,27.7,125.66666666666669,68.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,2 lần/tuần,4.0,Không lần nào trong năm qua,7.0,7.0,0
+110468,2017-2020,62,Nam,44.7,117.0,61.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+119672,2017-2020,24,Nữ,38.8,108.0,80.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2 lần/tuần,5.0,2 lần/tuần,7.0,7.5,0
+115803,2017-2020,40,Nam,30.3,125.0,85.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,7.5,0
+141636,2021-2023,75,Nam,24.0,130.0,66.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,210.0,Có,Gần như hằng ngày,1.0,1–2 lần/năm,7.5,6.5,0
+122743,2017-2020,75,Nam,28.8,178.33333333333334,66.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,9.5,11.0,1
+116283,2017-2020,52,Nam,25.2,111.0,76.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.5,8.0,0
+137043,2021-2023,60,Nữ,34.0,121.0,89.33333333333333,Không,Không,Không,Có,Không,Không,Có,Hằng ngày,360.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,4.0,5.0,1
+115542,2017-2020,56,Nam,23.5,146.0,69.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–4 lần/tuần,3.0,Không lần nào trong năm qua,3.5,2.0,0
+140904,2021-2023,59,Nữ,37.2,122.0,80.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Từ chối trả lời,4.0,Hằng ngày,10.0,10.0,1
+112277,2017-2020,37,Nam,32.5,128.33333333333334,86.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,15.0,Không biết,8.0,7.0,0
+123728,2017-2020,58,Nữ,26.4,108.33333333333331,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–4 lần/tuần,2.0,7–11 lần/năm,8.5,9.0,0
+137215,2021-2023,56,Nữ,36.1,114.33333333333331,71.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,30.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.0,8.0,0
+123235,2017-2020,73,Nữ,27.5,154.0,73.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.5,8.5,0
+137886,2021-2023,67,Nữ,20.2,171.33333333333334,73.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,6.5,6.5,0
+122611,2017-2020,44,Nam,40.6,112.33333333333331,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,3.0,Không lần nào trong năm qua,8.0,10.0,0
+110318,2017-2020,61,Nam,27.2,120.0,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,6.0,0
+115710,2017-2020,53,Nam,29.6,134.66666666666666,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,1–2 lần/năm,5.0,1–2 lần/năm,7.0,6.0,0
+110208,2017-2020,57,Nữ,37.9,138.0,95.66666666666669,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,10.5,12.0,0
+123347,2017-2020,66,Nam,34.3,140.33333333333334,87.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,6.5,7.0,0
+116420,2017-2020,25,Nam,38.7,124.66666666666669,83.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,6.5,8.0,0
+133451,2021-2023,48,Nam,27.9,112.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.0,0
+117108,2017-2020,69,Nam,24.6,165.0,91.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2 lần/tuần,2.0,3–6 lần/năm,9.0,9.0,0
+141573,2021-2023,37,Nữ,45.1,98.0,67.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,1140.0,Có,3–6 lần/năm,5.0,3–6 lần/năm,4.5,12.0,0
+116929,2017-2020,51,Nữ,22.6,115.66666666666669,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,8.5,9.0,0
+113501,2017-2020,56,Nam,45.1,125.0,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,6.0,1–2 lần/năm,7.5,7.5,0
+135022,2021-2023,58,Nam,34.1,106.0,57.66666666666666,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,660.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,8.5,10.5,1
+138311,2021-2023,31,Nam,44.4,137.0,94.33333333333331,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,Gần như hằng ngày,6.0,3–4 lần/tuần,11.5,9.5,0
+114542,2017-2020,45,Nữ,23.9,136.66666666666666,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,60.0,Có,Hằng ngày,6.0,Hằng ngày,7.0,7.0,0
+122227,2017-2020,66,Nam,21.2,164.0,77.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,1200.0,Có,Gần như hằng ngày,3.0,Gần như hằng ngày,6.0,6.0,0
+132877,2021-2023,79,Nam,24.6,120.0,68.66666666666667,Tiền đái tháo đường (borderline),Có,Có,Không,Không,Có,Có,Hiện không hút,360.0,Có,1 lần/tháng,3.0,1 lần/tháng,6.0,6.0,0
+112359,2017-2020,62,Nam,31.1,152.66666666666666,95.66666666666669,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,8.0,10.0,0
+112942,2017-2020,39,Nam,22.8,103.0,72.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2 lần/tuần,3.0,7–11 lần/năm,6.0,6.0,0
+138658,2021-2023,67,Nữ,27.1,113.0,71.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.5,8.5,0
+133399,2021-2023,58,Nữ,24.7,119.66666666666669,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.5,8.0,0
+124423,2017-2020,52,Nam,28.9,107.0,62.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2 lần/tuần,2.0,3–6 lần/năm,7.0,8.0,0
+120601,2017-2020,24,Nam,32.4,107.33333333333331,71.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,2 lần/tuần,8.0,1 lần/tuần,8.5,8.5,0
+124062,2017-2020,59,Nữ,30.7,112.66666666666669,80.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Hằng ngày,3.0,3–6 lần/năm,8.0,8.5,0
+136750,2021-2023,62,Nam,33.4,116.33333333333331,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,2.0,3–6 lần/năm,5.0,5.0,0
+110520,2017-2020,25,Nam,23.8,119.66666666666669,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,10.5,0
+120029,2017-2020,28,Nam,23.7,105.33333333333331,56.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.5,9.0,0
+140794,2021-2023,23,Nữ,32.1,99.66666666666669,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1–2 lần/năm,3.0,1–2 lần/năm,7.0,6.5,0
+112212,2017-2020,65,Nam,31.9,122.33333333333331,72.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,11.0,11.0,0
+135443,2021-2023,58,Nam,42.3,109.33333333333331,65.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,2.0,1 lần/tháng,8.0,10.5,0
+114161,2017-2020,62,Nam,37.5,122.33333333333331,78.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,3.0,1–2 lần/năm,8.0,6.5,0
+119675,2017-2020,71,Nam,37.1,104.0,57.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,3.0,Không lần nào trong năm qua,7.0,7.5,0
+139473,2021-2023,61,Nữ,24.6,116.66666666666669,73.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,3.0,1 lần/tháng,7.5,7.5,0
+114410,2017-2020,68,Nam,24.9,127.66666666666669,60.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,900.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,5.5,5.5,0
+114034,2017-2020,45,Nữ,45.4,98.0,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,9.0,9.0,0
+137974,2021-2023,37,Nữ,22.8,102.66666666666669,62.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,90.0,Có,1 lần/tháng,2.0,1 lần/tháng,7.0,8.0,0
+117577,2017-2020,43,Nam,19.0,142.0,88.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2 lần/tuần,5.0,2 lần/tuần,7.5,10.0,0
+119642,2017-2020,59,Nữ,37.9,112.0,72.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,540.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,6.0,6.0,0
+114143,2017-2020,43,Nam,31.0,171.33333333333334,117.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,6.0,6.0,0
+140053,2021-2023,69,Nam,29.4,90.33333333333331,57.0,Có,Có,Không,Có,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.0,9.0,0
+124073,2017-2020,30,Nam,44.2,160.0,116.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,5.0,10.0,0
+138719,2021-2023,32,Nam,29.1,125.66666666666669,82.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,8.5,8.5,0
+141040,2021-2023,28,Nam,38.2,133.66666666666666,90.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,Gần như hằng ngày,4.0,2 lần/tuần,6.0,8.0,0
+133422,2021-2023,37,Nam,32.4,144.0,88.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,2.0,2.0,0
+113331,2017-2020,43,Nam,26.9,127.66666666666669,90.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,6.0,0
+120097,2017-2020,70,Nữ,24.0,132.33333333333334,69.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+140580,2021-2023,70,Nữ,32.2,120.66666666666669,66.0,Không,Có,Không,Không,Có,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,6.5,8.0,0
+110296,2017-2020,48,Nam,20.8,123.0,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Hằng ngày,2.0,Không lần nào trong năm qua,7.5,7.5,0
+118480,2017-2020,47,Nam,41.0,134.66666666666666,91.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,6.5,6.0,0
+134544,2021-2023,62,Nam,29.0,140.66666666666666,66.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2 lần/tuần,4.0,Không lần nào trong năm qua,7.0,7.0,0
+139658,2021-2023,39,Nữ,56.1,138.0,93.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.0,11.0,0
+109897,2017-2020,80,Nam,37.1,123.66666666666669,71.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,9.0,8.0,0
+111221,2017-2020,80,Nam,28.3,123.66666666666669,69.33333333333333,Không,Không,Không,Có,Không,Có,Có,Hiện không hút,720.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,7.0,7.0,0
+132554,2021-2023,29,Nữ,29.2,84.0,55.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,7.0,8.0,0
+130745,2021-2023,38,Nữ,30.5,98.66666666666669,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tuần,10.0,1 lần/tuần,6.0,8.0,0
+139150,2021-2023,75,Nam,24.0,130.33333333333334,80.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,7.0,7.0,0
+117400,2017-2020,60,Nam,22.5,128.33333333333334,74.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,Hằng ngày,2.0,Không lần nào trong năm qua,6.5,6.5,0
+114554,2017-2020,80,Nam,34.3,133.0,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,9.0,9.0,0
+115203,2017-2020,60,Nam,29.1,131.33333333333334,75.66666666666667,Có,Không,Không,Không,Không,Có,Có,Hiện không hút,840.0,Có,1 lần/tuần,4.0,7–11 lần/năm,8.0,10.0,0
+136341,2021-2023,38,Nam,26.5,114.33333333333331,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,1 lần/tuần,6.0,1 lần/tuần,6.5,7.5,0
+120994,2017-2020,55,Nữ,38.8,128.0,86.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,0
+111510,2017-2020,39,Nam,25.6,106.33333333333331,70.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,1–2 lần/năm,15.0,1–2 lần/năm,8.0,7.0,0
+112142,2017-2020,55,Nữ,30.7,96.66666666666669,57.66666666666666,Có,Không,Không,Có,Không,Có,Có,Hiện không hút,720.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,11.0,0
+138765,2021-2023,55,Nữ,25.2,117.0,76.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,9.0,9.0,0
+117873,2017-2020,57,Nam,29.1,162.0,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,75.0,Có,Hằng ngày,7.0,2 lần/tuần,7.0,8.0,0
+137440,2021-2023,50,Nữ,33.7,86.66666666666667,61.333333333333336,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.0,7.0,1
+118796,2017-2020,77,Nam,29.2,142.33333333333334,74.0,Có,Có,Có,Có,Không,Có,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+133489,2021-2023,54,Nữ,28.4,109.0,66.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,7.5,8.0,0
+114194,2017-2020,42,Nam,23.1,123.0,80.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+113820,2017-2020,35,Nữ,39.1,106.33333333333331,73.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,7–11 lần/năm,5.0,3–6 lần/năm,6.5,9.0,0
+113824,2017-2020,36,Nam,28.6,107.33333333333331,66.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,1.0,1–2 lần/năm,7.0,7.0,0
+110706,2017-2020,51,Nam,27.3,123.66666666666669,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tuần,6.0,1 lần/tuần,8.5,8.5,0
+124237,2017-2020,43,Nam,26.7,114.0,65.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,Gần như hằng ngày,2.0,1 lần/tháng,7.0,7.0,0
+110067,2017-2020,25,Nam,22.8,120.66666666666669,64.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,7.0,6.0,0
+131799,2021-2023,49,Nữ,28.0,104.0,64.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+113812,2017-2020,32,Nữ,22.2,114.33333333333331,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,9.0,0
+135804,2021-2023,78,Nam,31.2,140.0,71.0,Không,Không,Có,Có,Không,Có,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,1–2 lần/năm,11.0,11.0,0
+139402,2021-2023,65,Nam,29.7,127.33333333333331,87.66666666666667,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,7.0,7.0,0
+138175,2021-2023,40,Nam,28.3,140.66666666666666,96.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,3.0,1–2 lần/năm,9.0,7.0,0
+120522,2017-2020,62,Nam,24.7,126.0,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,4.0,Không lần nào trong năm qua,8.0,8.0,0
+138624,2021-2023,72,Nam,31.6,135.33333333333334,85.33333333333333,Không,Có,Có,Có,Không,Có,Có,Hằng ngày,360.0,Có,1 lần/tuần,2.0,1–2 lần/năm,8.5,10.0,0
+135189,2021-2023,67,Nữ,28.9,121.66666666666669,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+140970,2021-2023,66,Nam,27.9,141.33333333333334,73.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,3–4 lần/tuần,3.0,2 lần/tuần,3.0,6.0,0
+118735,2017-2020,80,Nữ,27.3,143.66666666666666,60.66666666666666,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.0,0
+120188,2017-2020,30,Nam,30.4,105.66666666666669,69.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,12.0,12.5,0
+123079,2017-2020,40,Nữ,26.5,110.0,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,2–3 lần/tháng,4.0,2–3 lần/tháng,8.0,9.0,0
+122774,2017-2020,66,Nữ,21.7,112.66666666666669,71.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+141213,2021-2023,41,Nam,33.6,113.33333333333331,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,8.5,10.0,0
+110995,2017-2020,28,Nữ,21.3,108.66666666666669,66.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,2.0,2–3 lần/tháng,7.0,10.5,0
+140129,2021-2023,42,Nữ,22.0,116.0,71.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+110726,2017-2020,62,Nam,25.4,109.66666666666669,65.33333333333333,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,2–3 lần/tháng,3.0,Không lần nào trong năm qua,7.5,6.5,1
+134962,2021-2023,33,Nữ,28.3,107.66666666666669,75.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,10.0,10.0,0
+114739,2017-2020,61,Nữ,36.2,144.33333333333334,82.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,3.0,3–4 lần/tuần,9.0,9.5,0
+112585,2017-2020,75,Nam,32.6,126.66666666666669,64.66666666666667,Không,Không,Không,Không,Không,Có,Có,Hiện không hút,480.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,7.0,7.0,1
+112769,2017-2020,42,Nam,25.6,118.33333333333331,75.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,3.0,1–2 lần/năm,7.5,8.0,0
+113231,2017-2020,62,Nữ,32.2,98.66666666666669,66.66666666666667,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,1–2 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+140433,2021-2023,68,Nữ,23.7,131.33333333333334,76.0,Không,Có,Có,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,8.0,9.0,0
+115611,2017-2020,59,Nữ,31.3,112.33333333333331,69.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,5.0,6.5,0
+138481,2021-2023,76,Nữ,22.2,111.66666666666669,65.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Gần như hằng ngày,1.0,Không lần nào trong năm qua,5.5,5.5,0
+139450,2021-2023,33,Nữ,25.2,101.0,67.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,2–3 lần/tháng,6.0,7–11 lần/năm,9.0,10.0,0
+130579,2021-2023,80,Nam,27.1,121.66666666666669,74.33333333333333,Không,Có,Có,Có,Không,Không,Có,Hiện không hút,90.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+138984,2021-2023,69,Nam,29.0,132.66666666666666,76.66666666666667,Có,Không,Có,Không,Có,Không,Có,Hiện không hút,300.0,Có,1–2 lần/năm,1.0,Không biết,6.0,11.0,0
+137200,2021-2023,40,Nam,31.7,127.0,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,6.0,2–3 lần/tháng,4.5,5.0,0
+124215,2017-2020,52,Nam,30.4,142.0,71.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,720.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,6.0,8.0,0
+135262,2021-2023,34,Nam,32.5,121.33333333333331,76.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.0,10.0,0
+138078,2021-2023,73,Nam,22.1,93.33333333333331,53.0,Không,Không,Có,Không,Không,Có,Có,Hiện không hút,420.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,9.0,0
+131366,2021-2023,44,Nữ,22.2,122.66666666666669,66.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,720.0,Có,2 lần/tuần,3.0,3–6 lần/năm,9.0,11.0,0
+142105,2021-2023,71,Nữ,34.0,118.33333333333331,61.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,5.5,5.0,0
+132417,2021-2023,64,Nữ,38.0,108.66666666666669,63.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.0,7.0,0
+117806,2017-2020,62,Nam,34.7,135.0,80.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,6.0,2 lần/tuần,8.5,8.0,0
+131536,2021-2023,59,Nữ,31.9,119.66666666666669,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,2.0,1–2 lần/năm,9.0,9.0,0
+115744,2017-2020,67,Nam,28.9,156.66666666666666,93.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Hằng ngày,5.0,Hằng ngày,7.0,9.0,1
+119556,2017-2020,52,Nữ,19.2,131.66666666666666,71.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–6 lần/năm,2.0,3–6 lần/năm,6.0,6.0,0
+119855,2017-2020,50,Nam,25.9,115.0,75.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.0,8.0,0
+122946,2017-2020,36,Nữ,26.9,98.66666666666669,53.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.0,0
+138013,2021-2023,58,Nữ,30.6,132.33333333333334,84.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.0,4.0,0
+115678,2017-2020,48,Nam,22.7,146.33333333333334,86.0,Có,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,8.0,6.5,0
+120212,2017-2020,61,Nam,29.9,138.33333333333334,93.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,9.0,7.5,0
+122665,2017-2020,61,Nữ,34.6,137.66666666666666,73.33333333333333,Có,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,420.0,Có,7–11 lần/năm,2.0,1–2 lần/năm,8.0,8.0,0
+114922,2017-2020,64,Nam,34.1,130.0,74.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Hằng ngày,1.0,Không lần nào trong năm qua,9.0,8.0,0
+110800,2017-2020,22,Nam,25.3,119.66666666666669,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,8.5,8.5,0
+141328,2021-2023,61,Nữ,22.6,114.0,67.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,150.0,Có,3–4 lần/tuần,1.0,1–2 lần/năm,7.0,7.5,0
+118308,2017-2020,65,Nam,23.9,149.66666666666666,98.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,540.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,6.5,6.0,0
+115035,2017-2020,40,Nam,30.5,131.66666666666666,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Hằng ngày,5.0,Không lần nào trong năm qua,2.0,3.0,0
+131495,2021-2023,70,Nữ,26.0,140.0,73.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,8.0,8.0,0
+113177,2017-2020,29,Nam,21.7,124.66666666666669,81.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2 lần/tuần,3.0,1 lần/tháng,7.5,10.0,0
+132124,2021-2023,42,Nữ,34.8,129.66666666666666,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,5.0,3–6 lần/năm,7.0,7.0,0
+138167,2021-2023,57,Nữ,32.2,122.66666666666669,94.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,6.0,3–4 lần/tuần,6.5,6.0,0
+118520,2017-2020,64,Nữ,28.5,131.33333333333334,72.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.5,11.0,0
+124631,2017-2020,28,Nữ,33.6,102.33333333333331,73.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.5,7.0,0
+110390,2017-2020,61,Nam,30.1,117.0,73.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,3.0,3–6 lần/năm,6.5,6.5,0
+117775,2017-2020,49,Nam,24.8,120.33333333333331,76.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,10.0,9.5,0
+140556,2021-2023,69,Nam,29.5,111.66666666666669,77.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Gần như hằng ngày,3.0,2 lần/tuần,8.0,9.0,0
+118263,2017-2020,38,Nữ,20.7,98.66666666666669,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,7.0,8.0,0
+131249,2021-2023,52,Nữ,19.4,114.33333333333331,74.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Gần như hằng ngày,2.0,1–2 lần/năm,7.0,7.0,0
+122108,2017-2020,73,Nữ,26.5,132.0,66.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,8.0,8.0,0
+121249,2017-2020,77,Nam,28.8,119.66666666666669,62.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,3–6 lần/năm,2.0,1–2 lần/năm,9.0,9.0,0
+118834,2017-2020,41,Nam,27.8,120.0,77.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,8.0,9.0,0
+141869,2021-2023,44,Nữ,27.9,123.0,89.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,540.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,8.5,8.5,0
+111792,2017-2020,69,Nữ,22.3,125.66666666666669,80.66666666666667,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,Gần như hằng ngày,2.0,7–11 lần/năm,8.0,8.0,0
+112073,2017-2020,28,Nam,21.6,110.66666666666669,62.333333333333336,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,1 lần/tuần,3.0,1 lần/tháng,7.0,9.0,0
+132900,2021-2023,77,Nam,30.1,107.33333333333331,62.0,Không,Có,Không,Có,Không,Có,Có,Hiện không hút,120.0,Có,1 lần/tháng,1.0,7–11 lần/năm,8.5,8.5,0
+138191,2021-2023,55,Nam,24.2,135.66666666666666,84.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2 lần/tuần,2.0,7–11 lần/năm,7.5,8.5,0
+130497,2021-2023,74,Nam,32.4,115.0,78.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,3.0,3–6 lần/năm,5.0,5.0,0
+132994,2021-2023,65,Nữ,31.1,148.33333333333334,85.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,3–4 lần/tuần,2.0,3–6 lần/năm,8.0,8.0,0
+114802,2017-2020,41,Nữ,31.6,106.66666666666669,72.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,4.0,Không lần nào trong năm qua,5.0,9.0,0
+115766,2017-2020,29,Nam,23.8,120.66666666666669,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,Gần như hằng ngày,6.0,Gần như hằng ngày,6.5,10.0,0
+121420,2017-2020,69,Nam,26.8,137.66666666666666,70.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.0,6.0,0
+112047,2017-2020,63,Nam,37.1,139.66666666666666,83.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tuần,6.0,1 lần/tuần,7.5,7.0,0
+124642,2017-2020,55,Nam,27.4,107.0,66.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,7–11 lần/năm,4.0,1–2 lần/năm,5.0,5.0,0
+137064,2021-2023,58,Nam,22.1,133.33333333333334,76.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,Hằng ngày,4.0,Hằng ngày,7.5,7.5,0
+112034,2017-2020,21,Nữ,19.0,99.66666666666669,62.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,2.0,Có,1 lần/tháng,3.0,1–2 lần/năm,8.0,9.0,0
+109520,2017-2020,80,Nam,29.0,135.0,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,5.5,4.0,0
+121339,2017-2020,46,Nam,26.6,121.0,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,6.0,6.0,0
+114487,2017-2020,55,Nam,33.5,163.33333333333334,99.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,4.0,Không lần nào trong năm qua,8.0,10.0,0
+121201,2017-2020,36,Nam,37.2,126.0,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,240.0,Có,2–3 lần/tháng,4.0,1 lần/tháng,4.5,9.0,0
+114187,2017-2020,24,Nữ,17.7,98.0,51.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,10.0,8.0,0
+118471,2017-2020,61,Nam,23.8,157.66666666666666,101.0,Tiền đái tháo đường (borderline),Có,Không,Không,Không biết,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,3.5,3.5,0
+119184,2017-2020,35,Nam,24.8,169.33333333333334,108.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,30.0,Có,3–4 lần/tuần,2.0,1 lần/tuần,7.0,8.0,0
+134939,2021-2023,66,Nữ,19.5,189.66666666666663,95.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–6 lần/năm,2.0,3–6 lần/năm,13.0,10.0,1
+120413,2017-2020,28,Nam,38.4,118.0,86.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,300.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,7.0,9.0,0
+135023,2021-2023,64,Nữ,23.9,118.0,84.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,Gần như hằng ngày,2.0,2–3 lần/tháng,7.0,9.0,0
+116988,2017-2020,31,Nam,24.3,96.0,49.66666666666666,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,7–11 lần/năm,3.0,1–2 lần/năm,8.0,8.0,0
+138150,2021-2023,30,Nữ,21.0,119.0,68.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,7.0,13.5,0
+109335,2017-2020,55,Nữ,39.6,105.66666666666669,76.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tháng,6.0,1 lần/tháng,9.0,9.0,0
+136972,2021-2023,78,Nữ,27.7,84.66666666666667,41.333333333333336,Không,Không,Không,Có,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,1.0,Không lần nào trong năm qua,8.0,8.0,0
+134025,2021-2023,65,Nữ,28.3,144.0,84.0,Không,Có,Có,Có,Có,Có,Có,Hiện không hút,720.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.5,7.5,1
+111610,2017-2020,63,Nam,20.1,134.33333333333334,68.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,2 lần/tuần,2.0,3–6 lần/năm,11.0,12.0,1
+122094,2017-2020,54,Nam,28.5,116.0,83.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+124579,2017-2020,21,Nữ,19.8,99.66666666666669,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,3.0,1 lần/tháng,9.0,8.5,0
+118628,2017-2020,44,Nữ,34.0,110.33333333333331,76.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,2–3 lần/tháng,2.0,1–2 lần/năm,8.0,9.0,0
+136489,2021-2023,41,Nam,24.2,117.33333333333331,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,4.0,2–3 lần/tháng,6.5,7.0,0
+131453,2021-2023,27,Nam,27.9,114.33333333333331,64.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,7–11 lần/năm,5.0,1–2 lần/năm,8.0,7.0,0
+122985,2017-2020,26,Nam,25.6,111.66666666666669,73.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,4.0,2–3 lần/tháng,7.5,9.0,0
+140951,2021-2023,73,Nữ,31.6,151.33333333333334,75.0,Không,Có,Không,Không,Không,Có,Có,Hiện không hút,420.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,6.5,6.5,0
+121747,2017-2020,56,Nữ,27.2,134.0,84.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,360.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,7.5,7.5,0
+134721,2021-2023,47,Nữ,29.0,123.33333333333331,79.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Gần như hằng ngày,2.0,1–2 lần/năm,7.0,6.0,0
+139796,2021-2023,43,Nữ,28.5,97.33333333333331,73.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.5,9.5,0
+121444,2017-2020,44,Nam,36.3,103.33333333333331,72.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,10.0,0
+130590,2021-2023,51,Nữ,29.7,131.66666666666666,82.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1–2 lần/năm,1.0,1–2 lần/năm,7.0,6.5,0
+117286,2017-2020,46,Nữ,24.9,108.66666666666669,68.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Gần như hằng ngày,2.0,3–6 lần/năm,7.0,9.0,0
+116562,2017-2020,69,Nam,28.8,127.0,69.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,7–11 lần/năm,6.0,7–11 lần/năm,9.0,8.0,0
+122601,2017-2020,80,Nữ,29.9,173.0,70.0,Tiền đái tháo đường (borderline),Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.5,0
+137551,2021-2023,61,Nữ,36.0,127.33333333333331,75.66666666666667,Tiền đái tháo đường (borderline),Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,8.0,9.5,0
+120576,2017-2020,28,Nữ,27.1,108.33333333333331,64.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,1.0,1 lần/tháng,7.5,9.0,0
+110254,2017-2020,60,Nam,22.3,114.0,78.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,Hằng ngày,6.0,3–4 lần/tuần,4.0,4.0,0
+118491,2017-2020,72,Nam,27.6,118.33333333333331,60.333333333333336,Không,Không,Không,Có,Không,Có,Có,Hiện không hút,300.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,7.0,7.0,0
+110417,2017-2020,64,Nữ,36.1,104.0,70.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,8.0,10.0,0
+140086,2021-2023,73,Nam,35.1,111.66666666666669,57.333333333333336,Không,Không,Không,Có,Có,Có,Có,Hiện không hút,300.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,2.0,2.0,0
+115950,2017-2020,44,Nữ,38.8,113.33333333333331,79.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,6.5,7.0,1
+109867,2017-2020,55,Nam,26.9,110.0,55.333333333333336,Có,Có,Không,Không,Không,Có,Có,Hằng ngày,600.0,Có,2 lần/tuần,10.0,2 lần/tuần,8.5,4.5,0
+137635,2021-2023,75,Nữ,30.0,140.66666666666666,83.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,7.5,7.5,0
+117767,2017-2020,66,Nam,26.1,110.0,65.0,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,3.0,Không lần nào trong năm qua,8.5,8.0,0
+130495,2021-2023,60,Nam,32.2,124.66666666666669,82.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,60.0,Có,3–6 lần/năm,3.0,1–2 lần/năm,10.0,11.0,0
+122222,2017-2020,25,Nam,30.6,133.33333333333334,72.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,Gần như hằng ngày,12.0,3–4 lần/tuần,6.0,7.0,0
+120211,2017-2020,52,Nữ,28.7,136.0,74.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.5,9.5,0
+113936,2017-2020,80,Nam,31.7,130.0,65.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,2.0,Không lần nào trong năm qua,7.0,7.0,0
+111642,2017-2020,80,Nam,21.8,165.0,81.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.0,7.0,0
+117858,2017-2020,60,Nữ,31.5,187.3333333333333,93.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2 lần/tuần,6.0,2–3 lần/tháng,8.0,8.0,0
+138324,2021-2023,71,Nữ,20.8,133.0,69.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+117652,2017-2020,62,Nam,24.5,126.33333333333331,77.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tuần,8.0,1 lần/tuần,6.5,8.0,0
+111638,2017-2020,33,Nam,29.2,120.0,70.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,90.0,Có,2 lần/tuần,5.0,2 lần/tuần,6.0,9.0,0
+120959,2017-2020,69,Nam,34.7,161.66666666666666,88.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,6.0,2–3 lần/tháng,8.5,8.5,0
+110387,2017-2020,54,Nam,42.8,114.33333333333331,75.66666666666667,Có,Có,Có,Có,Có,Có,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,1–2 lần/năm,5.5,10.0,0
+111378,2017-2020,63,Nữ,32.6,97.66666666666669,62.333333333333336,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,960.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,7.0,7.0,0
+133414,2021-2023,45,Nữ,50.2,123.0,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,540.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,9.5,9.5,0
+110408,2017-2020,35,Nữ,25.2,114.0,69.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,3.0,2–3 lần/tháng,9.0,9.0,0
+112847,2017-2020,23,Nữ,30.8,99.33333333333331,64.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,1 lần/tháng,6.0,1 lần/tháng,7.0,10.0,0
+113998,2017-2020,53,Nữ,27.6,111.66666666666669,75.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,7.5,8.5,0
+136956,2021-2023,62,Nữ,22.0,108.33333333333331,68.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,360.0,Có,3–4 lần/tuần,3.0,1 lần/tuần,7.0,7.0,0
+121697,2017-2020,68,Nam,37.0,125.66666666666669,67.66666666666667,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,7.0,6.5,0
+113776,2017-2020,53,Nam,47.5,110.0,60.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,8.0,0
+123440,2017-2020,39,Nữ,38.8,119.66666666666669,80.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1 lần/tuần,2.0,3–6 lần/năm,7.5,7.5,0
+136675,2021-2023,65,Nữ,18.7,112.33333333333331,78.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Hằng ngày,5.0,3–4 lần/tuần,10.5,10.5,0
+135643,2021-2023,56,Nữ,27.3,111.33333333333331,49.66666666666666,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,9.5,10.0,0
+118944,2017-2020,51,Nam,18.2,127.66666666666669,78.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,3.0,9.0,0
+133270,2021-2023,60,Nam,39.7,162.66666666666666,90.66666666666669,Không,Có,Có,Không,Không,Có,Có,Hằng ngày,240.0,Có,7–11 lần/năm,2.0,3–6 lần/năm,7.0,14.0,0
+138103,2021-2023,60,Nam,32.1,128.0,92.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,1.0,Không lần nào trong năm qua,9.0,9.0,0
+112028,2017-2020,55,Nữ,30.4,118.33333333333331,69.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,8.0,8.0,0
+132425,2021-2023,55,Nữ,34.2,121.33333333333331,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,1.0,Không lần nào trong năm qua,6.5,7.0,0
+141511,2021-2023,73,Nữ,30.5,134.33333333333334,90.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.0,8.0,0
+112183,2017-2020,34,Nữ,33.3,121.66666666666669,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,Hằng ngày,8.0,Hằng ngày,9.0,8.0,0
+110834,2017-2020,72,Nam,49.7,99.66666666666669,54.0,Có,Có,Có,Có,Có,Có,Có,Hiện không hút,900.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,6.5,6.5,0
+114101,2017-2020,46,Nam,27.9,139.33333333333334,94.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,90.0,Có,Hằng ngày,3.0,Không lần nào trong năm qua,5.0,5.0,0
+135571,2021-2023,65,Nam,29.5,215.0,117.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,1.0,1–2 lần/năm,7.0,7.0,0
+117200,2017-2020,33,Nam,36.0,121.66666666666669,74.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.5,7.0,0
+142162,2021-2023,78,Nam,28.5,129.33333333333334,57.66666666666666,Có,Có,Không,Có,Không,Không,Có,Hiện không hút,300.0,Có,Gần như hằng ngày,2.0,3–6 lần/năm,8.0,8.0,0
+117450,2017-2020,56,Nam,24.6,150.0,103.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,Hằng ngày,1.0,1 lần/tuần,6.5,9.5,0
+110287,2017-2020,68,Nam,26.5,133.33333333333334,78.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,Hằng ngày,4.0,2 lần/tuần,9.0,9.0,0
+120003,2017-2020,53,Nam,34.7,117.0,74.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,Gần như hằng ngày,3.0,1 lần/tuần,7.0,8.0,0
+114865,2017-2020,41,Nam,28.7,128.66666666666666,82.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,2.0,Không lần nào trong năm qua,5.0,6.0,0
+120911,2017-2020,41,Nam,41.7,118.66666666666669,68.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,7.0,8.5,0
+113279,2017-2020,71,Nam,30.7,109.66666666666669,79.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,11.0,9.0,0
+120356,2017-2020,59,Nam,18.2,180.0,106.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,30.0,Có,3–4 lần/tuần,3.0,Không lần nào trong năm qua,4.0,4.0,0
+119960,2017-2020,45,Nữ,27.7,109.0,68.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,420.0,Có,2–3 lần/tháng,1.0,Không lần nào trong năm qua,6.5,7.0,0
+110118,2017-2020,37,Nam,21.8,112.33333333333331,68.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,2 lần/tuần,3.0,1 lần/tháng,7.0,8.0,0
+119852,2017-2020,42,Nam,27.6,116.0,68.0,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,480.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,9.0,9.0,0
+110548,2017-2020,55,Nữ,36.0,196.3333333333333,105.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,1 lần/tháng,3.0,Không lần nào trong năm qua,3.0,9.0,0
+110258,2017-2020,70,Nam,19.1,148.0,81.33333333333333,Không,Có,Có,Không,Không,Có,Có,Hằng ngày,180.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,1
+133576,2021-2023,40,Nam,26.4,107.0,72.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,3–4 lần/tuần,1.0,1–2 lần/năm,8.0,8.0,0
+135048,2021-2023,22,Nam,19.5,113.33333333333331,69.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,2–3 lần/tháng,3.0,1 lần/tháng,8.0,11.0,0
+115159,2017-2020,80,Nam,28.9,166.33333333333334,74.33333333333333,Không,Có,Có,Có,Không,Không,Có,Hiện không hút,240.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,6.5,0
+114340,2017-2020,30,Nam,34.9,109.33333333333331,78.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,20.0,Có,2 lần/tuần,3.0,7–11 lần/năm,5.0,9.0,0
+113695,2017-2020,25,Nam,34.4,133.0,89.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,60.0,Có,2 lần/tuần,3.0,3–6 lần/năm,6.5,7.0,0
+121291,2017-2020,65,Nam,30.4,153.0,78.33333333333333,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,1 lần/tháng,2.0,Không lần nào trong năm qua,7.5,7.5,0
+135891,2021-2023,37,Nam,28.7,119.66666666666669,85.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,6.5,9.5,0
+112902,2017-2020,35,Nữ,35.9,104.0,76.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2–3 lần/tháng,5.0,2–3 lần/tháng,5.0,7.5,0
+120782,2017-2020,21,Nam,32.9,128.33333333333334,82.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1 lần/tuần,6.0,1 lần/tuần,7.5,10.0,0
+122684,2017-2020,26,Nữ,35.2,125.66666666666669,80.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2–3 lần/tháng,4.0,2–3 lần/tháng,9.0,9.0,0
+123578,2017-2020,68,Nam,30.9,127.0,80.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.5,7.5,0
+124477,2017-2020,59,Nam,18.5,124.0,83.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,840.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,9.0,9.0,0
+139515,2021-2023,62,Nam,20.4,145.33333333333334,95.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,3–4 lần/tuần,3.0,7–11 lần/năm,9.0,9.0,0
+135188,2021-2023,77,Nam,24.2,144.33333333333334,92.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,600.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,9.0,9.0,0
+137423,2021-2023,44,Nam,30.2,135.33333333333334,89.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,10.0,Có,3–4 lần/tuần,5.0,3–4 lần/tuần,5.0,9.5,0
+116574,2017-2020,73,Nữ,33.2,119.33333333333331,68.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,6.5,10.0,0
+132518,2021-2023,37,Nữ,39.4,98.0,71.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,1080.0,Có,1–2 lần/năm,4.0,1–2 lần/năm,8.5,10.0,0
+137113,2021-2023,65,Nam,27.4,121.33333333333331,82.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,7.5,8.0,0
+122482,2017-2020,69,Nữ,23.3,131.33333333333334,70.66666666666667,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,720.0,Có,3–4 lần/tuần,2.0,Không lần nào trong năm qua,8.0,8.5,0
+131100,2021-2023,70,Nữ,29.5,105.0,67.0,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,300.0,Có,2 lần/tuần,12.0,1 lần/tuần,6.5,8.0,0
+115554,2017-2020,58,Nữ,21.8,129.66666666666666,67.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,420.0,Có,3–4 lần/tuần,3.0,7–11 lần/năm,12.0,10.5,0
+116725,2017-2020,24,Nam,34.2,118.0,62.333333333333336,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,120.0,Có,2–3 lần/tháng,3.0,3–6 lần/năm,5.0,8.0,0
+141003,2021-2023,30,Nữ,41.8,97.33333333333331,67.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,840.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,7.0,9.0,0
+122048,2017-2020,66,Nữ,36.3,122.33333333333331,84.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,10.5,10.5,0
+124000,2017-2020,59,Nam,32.4,124.0,80.33333333333333,Không,Không,Có,Không,Có,Có,Có,Hiện không hút,120.0,Có,1 lần/tuần,2.0,1–2 lần/năm,6.0,8.0,0
+117129,2017-2020,23,Nữ,14.8,92.0,61.0,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,300.0,Có,2–3 lần/tháng,2.0,1 lần/tháng,9.0,9.0,0
+118940,2017-2020,64,Nam,23.1,128.33333333333334,79.0,Không,Có,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,1 lần/tuần,12.0,1 lần/tuần,4.5,6.0,0
+138447,2021-2023,59,Nữ,42.4,156.0,90.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,7.0,7.0,0
+111733,2017-2020,31,Nam,29.6,135.33333333333334,93.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,7–11 lần/năm,3.0,Không lần nào trong năm qua,8.0,8.0,0
+121714,2017-2020,27,Nữ,33.8,107.66666666666669,72.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,120.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.0,8.0,0
+122301,2017-2020,39,Nữ,24.8,98.33333333333331,55.333333333333336,Không,Không,Không,Có,Có,Có,Có,Hiện không hút,180.0,Có,2–3 lần/tháng,3.0,1–2 lần/năm,5.0,5.0,0
+141079,2021-2023,77,Nữ,26.9,115.33333333333331,65.33333333333333,Có,Có,Không,Không,Không,Không,Có,Hiện không hút,240.0,Có,2 lần/tuần,2.0,3–6 lần/năm,9.5,9.5,0
+135823,2021-2023,77,Nữ,24.9,141.0,81.33333333333333,Tiền đái tháo đường (borderline),Có,Không,Không biết,Không,Không,Có,Hiện không hút,360.0,Có,3–6 lần/năm,1.0,Không lần nào trong năm qua,8.5,8.5,0
+130847,2021-2023,74,Nam,33.7,112.33333333333331,74.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,2 lần/tuần,2.0,1–2 lần/năm,6.5,6.5,0
+141176,2021-2023,73,Nam,29.9,101.0,54.333333333333336,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,7–11 lần/năm,3.0,1–2 lần/năm,7.0,8.5,0
+118285,2017-2020,70,Nam,26.7,144.0,81.33333333333333,Không,Có,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,Gần như hằng ngày,2.0,Không lần nào trong năm qua,8.0,8.0,0
+134421,2021-2023,69,Nam,29.5,123.0,77.0,Có,Không,Không,Không,Không,Không,Có,Hiện không hút,420.0,Có,7–11 lần/năm,6.0,3–6 lần/năm,9.0,9.0,0
+113119,2017-2020,52,Nam,31.9,111.33333333333331,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,Gần như hằng ngày,5.0,Gần như hằng ngày,7.0,9.0,0
+138567,2021-2023,33,Nam,21.7,128.66666666666666,81.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,3–6 lần/năm,3.0,Không lần nào trong năm qua,6.0,8.5,0
+124742,2017-2020,56,Nam,24.9,127.66666666666669,79.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,360.0,Có,2–3 lần/tháng,2.0,Không lần nào trong năm qua,9.0,10.0,0
+111938,2017-2020,57,Nữ,22.5,108.66666666666669,67.0,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,180.0,Có,1 lần/tuần,2.0,Không lần nào trong năm qua,7.0,7.0,0
+116434,2017-2020,30,Nữ,23.8,120.66666666666669,69.66666666666667,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,600.0,Có,2 lần/tuần,4.0,2–3 lần/tháng,9.5,8.0,0
+123435,2017-2020,35,Nữ,46.8,134.33333333333334,110.33333333333331,Không,Có,Không,Không,Không,Không,Có,Hằng ngày,5.0,Có,Gần như hằng ngày,3.0,3–4 lần/tuần,7.0,7.0,0
+112760,2017-2020,24,Nam,25.7,112.66666666666669,65.33333333333333,Không,Không,Không,Không,Không,Không,Có,Thỉnh thoảng,120.0,Có,1 lần/tháng,1.0,Không lần nào trong năm qua,8.0,9.0,0
+111138,2017-2020,57,Nữ,74.8,116.33333333333331,71.0,Có,Có,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,7–11 lần/năm,1.0,Không lần nào trong năm qua,7.5,8.5,0
+110264,2017-2020,63,Nam,25.1,172.0,107.66666666666669,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,1–2 lần/năm,1.0,Không lần nào trong năm qua,5.0,5.0,0
+136607,2021-2023,59,Nam,27.6,120.66666666666669,67.33333333333333,Không,Có,Có,Không,Không,Có,Có,Hằng ngày,240.0,Có,2 lần/tuần,4.0,1 lần/tuần,2.0,2.0,0
+121207,2017-2020,65,Nam,17.7,109.33333333333331,68.33333333333333,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,240.0,Có,1 lần/tuần,3.0,Không lần nào trong năm qua,6.0,10.0,0
+138565,2021-2023,48,Nữ,24.0,121.66666666666669,93.33333333333331,Không,Không,Không,Không,Không,Không,Có,Hiện không hút,480.0,Có,7–11 lần/năm,2.0,Không lần nào trong năm qua,8.5,8.0,0
+109450,2017-2020,29,Nam,21.5,117.0,56.0,Không,Không,Không,Không,Không,Không,Có,Hằng ngày,180.0,Có,7–11 lần/năm,4.0,1–2 lần/năm,7.0,7.0,0
+133218,2021-2023,65,Nam,24.8,134.0,80.0,Có,Không,Không,Không,Không,Không,Có,Hằng ngày,480.0,Có,2 lần/tuần,2.0,3–6 lần/năm,8.0,8.0,0
